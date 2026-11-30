@@ -1,115 +1,15 @@
 {
-  "generatedAt": "2026-11-30T13:37:54+00:00",
+  "generatedAt": "2026-11-30T15:43:47+00:00",
   "news": [
     {
-      "id": "news-37b00ab11d4c",
+      "id": "news-783aba42d1dd",
       "brand": "Boyner",
-      "title": "Boyner — %60'a varan indirim",
-      "description": "Tommy Hilfiger %60'a Varan İndirim; Calvin Klein %60'a Varan İndirim; Steve Madden %60'a Varan İndirim; U.S Polo Assn. %60'a Varan İndirime Ek Süpriz İndirimler; …",
+      "title": "Boyner — %30'a varan indirim",
+      "description": "%30'a Varan İndirimler",
       "source": "Boyner",
       "url": "https://www.boyner.com.tr/kampanyalar",
       "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-64c8d09220dc",
-      "brand": "Boyner",
-      "title": "Boyner — %50'ye varan indirim",
-      "description": "Guess %50'ye Varan İndirim; Valmenti %50'ye Varan İndirim; Gizia %50'ye Varan İndirimler; Tamer Tanca %50'ye Varan İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-c7353fa0fc78",
-      "brand": "Boyner",
-      "title": "Boyner — %25 indirim",
-      "description": "Mavi Yeni Sezonda %25 İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-83df03f240dc",
-      "brand": "Boyner",
-      "title": "Boyner — %10 indirim",
-      "description": "DeriMarket %10 İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-5f67e7c5ab3d",
-      "brand": "Boyner",
-      "title": "Boyner — %45 indirim",
-      "description": "Boss %45 İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-89600079cdde",
-      "brand": "Boyner",
-      "title": "Boyner — 3. ürüne %30 indirim",
-      "description": "Desa 3.Ürüne %30 İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-a899f3018aa0",
-      "brand": "Boyner",
-      "title": "Boyner — %25'e varan indirim",
-      "description": "National Geographic %25'e Varan İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-025cf391a045",
-      "brand": "Boyner",
-      "title": "Boyner — %20'ye varan indirim",
-      "description": "Sebago %20'ye Varan İndirim; LTB %20'ye Varan İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-d08ec65ed6d2",
-      "brand": "Boyner",
-      "title": "Boyner — %65'e varan indirim",
-      "description": "Shade %65'e Varan İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-7cd70060f84b",
-      "brand": "Boyner",
-      "title": "Boyner — %45'e varan indirim",
-      "description": "ONLY %45'e Varan İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-d414b6b19e6a",
-      "brand": "Boyner",
-      "title": "Boyner — %15 indirim",
-      "description": "Hopililere Özel 3000 TL Ve Üzeri %15 İndirim",
-      "source": "Boyner",
-      "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
+      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "news-4143bf72c783",
@@ -132,6 +32,16 @@
       "firstSeenAt": "2026-11-26"
     },
     {
+      "id": "news-01fcf247765d",
+      "brand": "Boyner",
+      "title": "Boyner — %40'a varan indirim",
+      "description": "Seçili Ürünlerde %40'a Varan İndirim",
+      "source": "Boyner",
+      "url": "https://www.boyner.com.tr/kampanyalar",
+      "verifiedAt": "2026-11-30",
+      "firstSeenAt": "2026-11-30"
+    },
+    {
       "id": "news-8b6f4c587b8e",
       "brand": "Rossmann",
       "title": "Rossmann — 1 alana 1 bedava",
@@ -152,20 +62,10 @@
       "firstSeenAt": "2026-11-26"
     },
     {
-      "id": "news-b4b009ece33d",
-      "brand": "Rossmann",
-      "title": "Rossmann — 3 al 1 öde",
-      "description": "Seçili Loreal Paris ve Garnier Maskelerde 3 Al 1 Öde",
-      "source": "Rossmann",
-      "url": "https://www.rossmann.com.tr/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
       "id": "news-5edcc7f0788a",
       "brand": "Rossmann",
       "title": "Rossmann — 2. ürüne %50 indirim",
-      "description": "Gillette Venüs Bıçaklarda 2. Ürüne %50 İndirim; Seçili Gillette Ürünlerinde 2. Ürüne %50 İndirim; Seçili Bepanthol Ürünlerinde 2. Ürüne %50 İndirim; F&S 2.Ürüne %50 İndirim; …",
+      "description": "Gillette Venüs Bıçaklarda 2. Ürüne %50 İndirim; Domol 2.Ürüne %50 İndirim",
       "source": "Rossmann",
       "url": "https://www.rossmann.com.tr/kampanyalar",
       "verifiedAt": "2026-11-30",
@@ -315,29 +215,6 @@
       "firstSeenAt": "2026-11-28"
     },
     {
-      "id": "news-6612182f3cb3",
-      "brand": "Sarar",
-      "title": "Sarar — 3 adet ve üzerine %30 indirim",
-      "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 Adet ve Üzeri %30 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-ec54057a9c09",
-      "brand": "Sarar",
-      "title": "Sarar — %20 indirim",
-      "description": "SEÇİLİ SAREV PİKE ÜRÜNLERİNDE %20 İNDİRİM",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "channel": "both",
-      "startsAt": "2026-08-01",
-      "endsAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
       "id": "news-559af969ca65",
       "brand": "Sarar",
       "title": "Sarar — %20 indirim",
@@ -349,6 +226,19 @@
       "startsAt": "2026-11-24",
       "endsAt": "2026-11-30",
       "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-a7ed10bb24f8",
+      "brand": "Sarar",
+      "title": "Sarar — %20 indirim",
+      "description": "SEÇİLİ SAREV PİKE ÜRÜNLERİNDE %20 İNDİRİM",
+      "source": "Sarar",
+      "url": "https://www.sarar.com/kampanyalar",
+      "verifiedAt": "2026-11-30",
+      "channel": "both",
+      "startsAt": "2026-08-01",
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "news-7797c5507d2e",
@@ -364,7 +254,20 @@
       "firstSeenAt": "2026-11-26"
     },
     {
-      "id": "news-438f4be79c25",
+      "id": "news-b04b34f1db6d",
+      "brand": "Sarar",
+      "title": "Sarar — %30 indirim",
+      "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 ve Üzeri Alımlarda %30 İndirim",
+      "source": "Sarar",
+      "url": "https://www.sarar.com/kampanyalar",
+      "verifiedAt": "2026-11-30",
+      "channel": "both",
+      "startsAt": "2026-06-19",
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-11-30"
+    },
+    {
+      "id": "news-2b9ec85ac484",
       "brand": "Sarar",
       "title": "Sarar — %30 indirim",
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
@@ -373,11 +276,11 @@
       "verifiedAt": "2026-11-30",
       "channel": "both",
       "startsAt": "2026-08-01",
-      "endsAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-11-30"
     },
     {
-      "id": "news-00721a67b9a8",
+      "id": "news-0134aad21dd3",
       "brand": "Sarar",
       "title": "Sarar — %30 indirim",
       "description": "SEÇİLİ CEKET AYAKKABI ÜRÜNLERİNDE %30 İNDİRİM",
@@ -386,8 +289,8 @@
       "verifiedAt": "2026-11-30",
       "channel": "both",
       "startsAt": "2026-07-01",
-      "endsAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "news-339992165c7f",
@@ -401,6 +304,32 @@
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-da68fd3a3505",
+      "brand": "Sarar",
+      "title": "Sarar — 2. ürüne %50 indirim",
+      "description": "Robin Yayla Koleksiyonunda Seçili Ürünlerde Sepette 2. Üründe %50 İndirim",
+      "source": "Sarar",
+      "url": "https://www.sarar.com/kampanyalar",
+      "verifiedAt": "2026-11-30",
+      "channel": "both",
+      "startsAt": "2025-12-08",
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-11-30"
+    },
+    {
+      "id": "news-9eed308f1c61",
+      "brand": "Sarar",
+      "title": "Sarar — %50 indirim",
+      "description": "Robin Yayla Koleksiyonunda %50 İndirim",
+      "source": "Sarar",
+      "url": "https://www.sarar.com/kampanyalar",
+      "verifiedAt": "2026-11-30",
+      "channel": "both",
+      "startsAt": "2025-02-06",
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "news-b9d3e9db5eef",
@@ -575,17 +504,7 @@
       "id": "news-9e4878fcddb7",
       "brand": "GS Store",
       "title": "GS Store — 3 al 2 öde",
-      "description": "Kış Aksesuarları  3 Al 2 Öde; Kış Aksesuarlarında 3 Al 2 Öde",
-      "source": "GS Store",
-      "url": "https://www.gsstore.org/kampanyalar",
-      "verifiedAt": "2026-11-30",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-00e7c2a0d6b1",
-      "brand": "GS Store",
-      "title": "GS Store — 2 al 1 öde",
-      "description": "Shop By Player  2 Al 1 Öde; Shop by Player Ürünlerinde 2 Al 1 Öde",
+      "description": "Kış Aksesuarlarında 3 Al 2 Öde",
       "source": "GS Store",
       "url": "https://www.gsstore.org/kampanyalar",
       "verifiedAt": "2026-11-30",
@@ -596,6 +515,16 @@
       "brand": "GS Store",
       "title": "GS Store — %50 indirim",
       "description": "Seçili Kış Ürünlerinde %50 İndirim",
+      "source": "GS Store",
+      "url": "https://www.gsstore.org/kampanyalar",
+      "verifiedAt": "2026-11-30",
+      "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-00e7c2a0d6b1",
+      "brand": "GS Store",
+      "title": "GS Store — 2 al 1 öde",
+      "description": "Shop by Player Ürünlerinde 2 Al 1 Öde",
       "source": "GS Store",
       "url": "https://www.gsstore.org/kampanyalar",
       "verifiedAt": "2026-11-30",
@@ -726,7 +655,7 @@
       "id": "news-54ec9d20e3c9",
       "brand": "İgs",
       "title": "İgs — 2 al 1 öde",
-      "description": "2 Al 1 Öde Montlar",
+      "description": "2 Al 1 Öde Montlar; Parfümde 2 Al 1 Öde",
       "source": "İgs",
       "url": "https://www.igs.com.tr/kampanyalar",
       "verifiedAt": "2026-11-30",
@@ -1286,34 +1215,15 @@
   ],
   "firstSeenAt": {
     "Boyner": {
-      "news-37b00ab11d4c": "2026-11-26",
-      "news-64c8d09220dc": "2026-11-26",
-      "news-c7353fa0fc78": "2026-11-26",
-      "news-e4873d0c4185": "2026-11-27",
-      "news-1e54f67827b4": "2026-11-27",
-      "news-83df03f240dc": "2026-11-26",
-      "news-5f67e7c5ab3d": "2026-11-26",
-      "news-f44a6a9312f0": "2026-11-27",
-      "news-89600079cdde": "2026-11-26",
-      "news-a899f3018aa0": "2026-11-26",
-      "news-2d05b884be57": "2026-11-27",
-      "news-7866239ccbbf": "2026-11-27",
-      "news-025cf391a045": "2026-11-26",
-      "news-14600e4def36": "2026-11-27",
-      "news-89799592e418": "2026-11-27",
-      "news-0e2d25574ee2": "2026-11-27",
-      "news-f2101a858a93": "2026-11-27",
-      "news-d08ec65ed6d2": "2026-11-26",
-      "news-7cd70060f84b": "2026-11-26",
-      "news-d414b6b19e6a": "2026-11-26",
+      "news-783aba42d1dd": "2026-11-30",
       "news-4143bf72c783": "2026-11-26",
       "news-4a89119a775a": "2026-11-27",
-      "news-9af4ae080e72": "2026-11-26"
+      "news-9af4ae080e72": "2026-11-26",
+      "news-01fcf247765d": "2026-11-30"
     },
     "Rossmann": {
       "news-8b6f4c587b8e": "2026-11-26",
       "news-3c905ca1fe34": "2026-11-26",
-      "news-b4b009ece33d": "2026-11-26",
       "news-5edcc7f0788a": "2026-11-26",
       "news-6d2fc331a4e4": "2026-11-26",
       "news-00808b6d3c34": "2026-11-27"
@@ -1362,13 +1272,15 @@
     },
     "Pierre Cardin": {},
     "Sarar": {
-      "news-6612182f3cb3": "2026-11-26",
-      "news-ec54057a9c09": "2026-11-26",
       "news-559af969ca65": "2026-11-26",
+      "news-a7ed10bb24f8": "2026-11-30",
       "news-7797c5507d2e": "2026-11-26",
-      "news-438f4be79c25": "2026-11-26",
-      "news-00721a67b9a8": "2026-11-26",
-      "news-339992165c7f": "2026-11-26"
+      "news-b04b34f1db6d": "2026-11-30",
+      "news-2b9ec85ac484": "2026-11-30",
+      "news-0134aad21dd3": "2026-11-30",
+      "news-339992165c7f": "2026-11-26",
+      "news-da68fd3a3505": "2026-11-30",
+      "news-9eed308f1c61": "2026-11-30"
     },
     "B&G Store": {
       "news-413b00c7be63": "2026-11-27",
@@ -1400,10 +1312,10 @@
       "news-2746626d2f71": "2026-11-26"
     },
     "GS Store": {
-      "news-9e4878fcddb7": "2026-11-26",
-      "news-00e7c2a0d6b1": "2026-11-26",
       "news-212fd159ebd6": "2026-11-27",
+      "news-9e4878fcddb7": "2026-11-26",
       "news-0f23bf24acf1": "2026-11-26",
+      "news-00e7c2a0d6b1": "2026-11-26",
       "news-846cbe0501dd": "2026-11-27"
     },
     "W Collection": {
@@ -1523,8 +1435,8 @@
       "news-645e00f66b42": "2026-11-27"
     },
     "Bella Maison": {
-      "news-da4954254652": "2026-11-27",
-      "news-fbca8d35a9aa": "2026-11-27"
+      "news-3593f7853b84": "2026-11-30",
+      "news-3387325c3bfe": "2026-11-30"
     },
     "Macro Center": {
       "news-b1539aa4cd3f": "2026-11-28",
