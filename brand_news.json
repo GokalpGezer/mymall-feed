@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:52:43+00:00",
+  "generatedAt": "2026-12-03T04:05:06+00:00",
   "news": [
     {
       "id": "news-783aba42d1dd",
@@ -8,7 +8,7 @@
       "description": "%30'a Varan İndirimler",
       "source": "Boyner",
       "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-30"
     },
     {
@@ -18,7 +18,7 @@
       "description": "2. Ürüne %50 İndirim",
       "source": "Boyner",
       "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -28,7 +28,7 @@
       "description": "2 Ürüne %20, 3 Adet ve Üzerine %25 İndirim",
       "source": "Boyner",
       "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -38,7 +38,7 @@
       "description": "Seçili Ürünlerde %40'a Varan İndirim",
       "source": "Boyner",
       "url": "https://www.boyner.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-30"
     },
     {
@@ -48,7 +48,7 @@
       "description": "Seçili Makyaj Kalemlerinde 1 Alana 1 Bedava; Seçili Ojelerde 1 Alana 1 Bedava; Seçili Mini Islak Mendil Çeşitlerinde 1 Alana 1 Bedava; Selpak Sofia Maylo Marka Kağıt Ürünlerinde 1 Alana 1 Bedava; …",
       "source": "Rossmann",
       "url": "https://www.rossmann.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -58,17 +58,27 @@
       "description": "Yüz Makyaj Ürünlerinde %60 a varan indirim",
       "source": "Rossmann",
       "url": "https://www.rossmann.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-b4b009ece33d",
+      "brand": "Rossmann",
+      "title": "Rossmann — 3 al 1 öde",
+      "description": "Seçili Loreal Paris ve Garnier Maskelerde 3 Al 1 Öde",
+      "source": "Rossmann",
+      "url": "https://www.rossmann.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-5edcc7f0788a",
       "brand": "Rossmann",
       "title": "Rossmann — 2. ürüne %50 indirim",
-      "description": "Gillette Venüs Bıçaklarda 2. Ürüne %50 İndirim; Domol 2.Ürüne %50 İndirim",
+      "description": "Gillette Venüs Bıçaklarda 2. Ürüne %50 İndirim; Seçili Gillette Ürünlerinde 2. Ürüne %50 İndirim; Seçili Bepanthol Ürünlerinde 2. Ürüne %50 İndirim; F&S 2.Ürüne %50 İndirim; …",
       "source": "Rossmann",
       "url": "https://www.rossmann.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -78,18 +88,18 @@
       "description": "Makyaj Aksesuarlarında 3 al 2 Öde Fırsatı; Tüm Kağıt Maskelerde 3 Al 2 Öde; Seçili Gillette Venüs Ürünlerinde 3 al 2 öde; Tüm Kişisel Islak Mendillerde 3 Al 2 Öde Fırsatı; …",
       "source": "Rossmann",
       "url": "https://www.rossmann.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
-      "id": "news-6bffe9990691",
+      "id": "news-277e6b95232b",
       "brand": "Karaca",
-      "title": "Karaca — %50 indirim",
-      "description": "Net %50 İndirim",
+      "title": "Karaca — %50'ye varan indirim",
+      "description": "Net %50'ye Varan İndirim",
       "source": "Karaca",
       "url": "https://www.karaca.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-a80c3855eb8f",
@@ -98,7 +108,7 @@
       "description": "Bella Maison Seçili Ürünlerde %25'e Varan İndirim",
       "source": "Karaca",
       "url": "https://www.karaca.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-28"
     },
     {
@@ -108,7 +118,7 @@
       "description": "Seçili Ürünlerde 2 Al 1 Öde",
       "source": "Karaca",
       "url": "https://www.karaca.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -118,18 +128,8 @@
       "description": "Delonghi Seçili Ürünlerde %25 İndirim",
       "source": "Karaca",
       "url": "https://www.karaca.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-86297dd3550b",
-      "brand": "Karaca",
-      "title": "Karaca — %60'a varan indirim",
-      "description": "Karcher Seçili Ürünlerde %60'a Varan İndirimler",
-      "source": "Karaca",
-      "url": "https://www.karaca.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "news-007d5105ed8d",
@@ -138,7 +138,7 @@
       "description": "Bernardo Seçili Ürünlerde %45'e Varan İndirimler",
       "source": "Karaca",
       "url": "https://www.karaca.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -148,21 +148,20 @@
       "description": "Seçili Lisanslı Marka Ürünlerinde 2. Ürüne %50 İndirim",
       "source": "Linens",
       "url": "https://www.linens.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-10-05",
       "endsAt": "2026-12-15",
       "firstSeenAt": "2026-12-02"
     },
     {
-      "id": "news-abd5539e8160",
+      "id": "news-cb1ff79bb855",
       "brand": "D'S Damat",
-      "title": "D'S Damat — %40 indirim",
-      "description": "Outlet %40 İndirim",
+      "title": "D'S Damat — 2 al 1 öde",
+      "description": "AKSESUAR  2 AL 1 ÖDE",
       "source": "D'S Damat",
       "url": "https://www.dsdamat.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "channel": "both",
-      "firstSeenAt": "2026-11-26"
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-6c98079d9646",
@@ -171,20 +170,20 @@
       "description": "5000 TL ve üzeri Alışverişe 1500 TL İndirim",
       "source": "English Home",
       "url": "https://www.englishhome.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-15",
       "firstSeenAt": "2026-12-02"
     },
     {
-      "id": "news-afc68159196a",
+      "id": "news-6c4c3d4b4ad0",
       "brand": "Suwen",
-      "title": "Suwen — %60'a varan indirim",
-      "description": "Ev Giyimde %60'a Varan İndirim",
+      "title": "Suwen — %70 indirim",
+      "description": "Ev Giyimde Net %70 İndirim",
       "source": "Suwen",
       "url": "https://www.suwen.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-b6a2e50692fd",
@@ -193,7 +192,7 @@
       "description": "Erkek Ürünlerinde 1 Alana 1 Hediye",
       "source": "Penti",
       "url": "https://www.penti.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-30"
     },
     {
@@ -203,7 +202,7 @@
       "description": "Ev Patikleri ve Çoraplarda 3 Al 2 Öde",
       "source": "Penti",
       "url": "https://www.penti.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -213,8 +212,18 @@
       "description": "Seçili ürünlerde %50' ye Varan İndirim",
       "source": "İpekyol",
       "url": "https://www.ipekyol.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-30"
+    },
+    {
+      "id": "news-fde91e47a84e",
+      "brand": "Flormar",
+      "title": "Flormar — %30 indirim",
+      "description": "999 TL üzerine EK %30 İNDİRİM",
+      "source": "Flormar",
+      "url": "https://www.flormar.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-ba0e390a4a41",
@@ -223,7 +232,7 @@
       "description": "499 TL Üzeri Alışverişlerde %50 İndirim",
       "source": "Flormar",
       "url": "https://www.flormar.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-09",
       "firstSeenAt": "2026-12-02"
@@ -235,7 +244,7 @@
       "description": "Erkek İç Giyimde Net %50 İndirim",
       "source": "Dagi",
       "url": "https://www.dagi.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-28"
     },
     {
@@ -245,7 +254,7 @@
       "description": "SEÇİLİ SAREV PİKE ÜRÜNLERİNDE %20 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-08-01",
       "endsAt": "2026-12-31",
@@ -258,7 +267,7 @@
       "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 ve Üzeri Alımlarda %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-06-19",
       "endsAt": "2026-12-31",
@@ -271,7 +280,7 @@
       "description": "Begüm Salihoğlu Seçili Ürünlerde %20, 2 ve Üzeri Alımlarda %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-08-15",
       "endsAt": "2026-12-31",
@@ -284,7 +293,7 @@
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-08-01",
       "endsAt": "2026-12-31",
@@ -297,7 +306,7 @@
       "description": "SEÇİLİ CEKET AYAKKABI ÜRÜNLERİNDE %30 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-07-01",
       "endsAt": "2026-12-31",
@@ -310,7 +319,7 @@
       "description": "SEÇİLİ KADIN ÜRÜNLERİNDE %50 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31",
@@ -323,7 +332,7 @@
       "description": "Robin Yayla Koleksiyonunda Seçili Ürünlerde Sepette 2. Üründe %50 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2025-12-08",
       "endsAt": "2026-12-31",
@@ -336,7 +345,7 @@
       "description": "Robin Yayla Koleksiyonunda %50 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2025-02-06",
       "endsAt": "2026-12-31",
@@ -349,7 +358,7 @@
       "description": "4 Mevsim Gömleklerde 1 Alana 1 Bedava; Yazlık Gömleklerde 1 Alana 1 Bedava; Tişörtlerde 1 Alana 1 Bedava; Polo Yaka Tişörtlerde 1 Alana 1 Bedava",
       "source": "Tudors",
       "url": "https://www.tudors.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -359,7 +368,7 @@
       "description": "2 ve Üzeri Gömleklerde %20 İndirim; 2 Ve Üzeri Denim Gömleklerde %20 İndirim; 2 Ve Üzeri Exclusive Gömleklerde %20 İndirim; 2 Ve Üzeri Baskılı Tişörtlerde %20 İndirim; …",
       "source": "Tudors",
       "url": "https://www.tudors.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -369,7 +378,7 @@
       "description": "Seçili Ürünlerde Sepette %30 İndirim; 2. Üründe Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -382,7 +391,7 @@
       "description": "Sepette Sürpriz %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -395,7 +404,7 @@
       "description": "SEÇİLİ OUTLET ÜRÜNLERİNDE %50'YE VARAN İNDİRİM",
       "source": "Puma",
       "url": "https://tr.puma.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -405,7 +414,7 @@
       "description": "Ayakkabı %30, 2. Ürüne %50 İndirim; Çanta %30, 2. Ürüne %50 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -415,7 +424,7 @@
       "description": "Deri Ceket %30 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-30"
     },
     {
@@ -425,7 +434,7 @@
       "description": "Seçili Bot, Çizme ve Ayakkabılarda 1. Ürüne %30, 2. 3. 4. Ürüne %50 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -437,7 +446,7 @@
       "description": "Seçili Çanta ve Ayakkabılarda 1. Ürüne %30, 2. Ürüne %50 İndirim; Seçili İtalyan Luca Grossi Ayakkabılarda 1. Ürüne %30, 2. Ürüne %50 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -449,7 +458,7 @@
       "description": "Seçili Deri Ceketlerde %30'a Varan İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -461,7 +470,7 @@
       "description": "Seçili deri aksesuarlarda birinci ürüne %10, İkinci ürüne %30 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -473,7 +482,7 @@
       "description": "20.000 TL üzeri deri giyim alışverişine seçili ayakkabı veya çantalarda %50 indirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-11-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -485,7 +494,7 @@
       "description": "Seçili Seyahat Ürünlerinde %20 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-11-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -497,40 +506,10 @@
       "description": "Seyahat Ürünlerinde İkinci Ürüne %30 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-11-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
-    },
-    {
-      "id": "news-9e4878fcddb7",
-      "brand": "GS Store",
-      "title": "GS Store — 3 al 2 öde",
-      "description": "Kış Aksesuarlarında 3 Al 2 Öde",
-      "source": "GS Store",
-      "url": "https://www.gsstore.org/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-0f23bf24acf1",
-      "brand": "GS Store",
-      "title": "GS Store — %50 indirim",
-      "description": "Seçili Kış Ürünlerinde %50 İndirim",
-      "source": "GS Store",
-      "url": "https://www.gsstore.org/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-00e7c2a0d6b1",
-      "brand": "GS Store",
-      "title": "GS Store — 2 al 1 öde",
-      "description": "Shop by Player Ürünlerinde 2 Al 1 Öde",
-      "source": "GS Store",
-      "url": "https://www.gsstore.org/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
     },
     {
       "id": "news-2491bd5cb21c",
@@ -539,7 +518,7 @@
       "description": "Sonbahar / Kış Ürünlerinde %40 İndirim",
       "source": "W Collection",
       "url": "https://www.wcollection.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -549,8 +528,28 @@
       "description": "2 ve Üzerine %30 İndirim",
       "source": "W Collection",
       "url": "https://www.wcollection.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-8354ad604c76",
+      "brand": "Hummel",
+      "title": "Hummel — 3 al 2 öde",
+      "description": "Tüm İndirimlere Ek 3 Al 2 Öde",
+      "source": "Hummel",
+      "url": "https://www.hummel.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
+    },
+    {
+      "id": "news-a51f75dd0bb0",
+      "brand": "Armine",
+      "title": "Armine — %30 indirim",
+      "description": "GİYİM ÜRÜNLERİNDE NET %30 İNDİRİM",
+      "source": "Armine",
+      "url": "https://www.armine.com/kampanyalar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-8393889ab9a6",
@@ -559,7 +558,7 @@
       "description": "Anne Penye Ürünlerinde 3 Al 2 Öde Kampanyası",
       "source": "Armine",
       "url": "https://www.armine.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -570,7 +569,7 @@
       "description": "2 VE ÜZERİ ÜRÜNE %30 İNDİRİM",
       "source": "Vakko",
       "url": "https://www.vakko.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -580,38 +579,28 @@
       "description": "Fınal Edıt! Seçili Ürünlerde Ekstra %10 İndirim",
       "source": "Kip",
       "url": "https://www.kip.com.tr/kampanya",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-28"
-    },
-    {
-      "id": "news-31f9021bbb0c",
-      "brand": "Hemington",
-      "title": "Hemington — %40 indirim",
-      "description": "Yeni Sezon'da Net %40 İndirim; Black Week Yeni Sezon'da Net %40 İndirim",
-      "source": "Hemington",
-      "url": "https://www.hemington.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
     },
     {
       "id": "news-cf674ae6656e",
       "brand": "Hemington",
       "title": "Hemington — 2. ürüne %50 indirim",
-      "description": "2. Ürüne %50 İndirim; Atkı & Bere 2. Ürüne %50 İndirim; Çocuk Giyim Ürünlerinde 2. Ürüne %50 İndirim",
+      "description": "2. Ürüne %50 İndirim; Atkı & Bere 2. Ürüne %50 İndirim; Çocuk Giyim Ürünlerinde 2. Ürüne %50 İndirim; Yeni Sezon Çocuk Koleksiyonu 2. Ürüne %50 İndirim",
       "source": "Hemington",
       "url": "https://www.hemington.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
-      "id": "news-f5628727ea30",
+      "id": "news-aec17c4c3175",
       "brand": "Hemington",
-      "title": "Hemington — 2.500 TL indirim",
-      "description": "Her 10.000 TL'ye 2.500 TL İndirim; HER 12.500 TL VE ÜZERİNE 2.500 TL İNDİRİM",
+      "title": "Hemington — 2.000 TL indirim",
+      "description": "Her 10.000 TL'ye 2.000 TL İndirim",
       "source": "Hemington",
       "url": "https://www.hemington.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-8070b23a8c2a",
@@ -620,7 +609,7 @@
       "description": "Essentials T-Shirtlerde 3 Al 2 Öde; Çorap ve İç Giyimde 3 Al 2 Öde; Kravat ve Mendil Modellerinde 3 Al 2 Öde",
       "source": "Hemington",
       "url": "https://www.hemington.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -630,7 +619,17 @@
       "description": "2 ÜRÜNE NET %50 İNDİRİME EK 3 VE ÜZERİNE + %10",
       "source": "Hemington",
       "url": "https://www.hemington.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-f5628727ea30",
+      "brand": "Hemington",
+      "title": "Hemington — 2.500 TL indirim",
+      "description": "HER 12.500 TL VE ÜZERİNE 2.500 TL İNDİRİM",
+      "source": "Hemington",
+      "url": "https://www.hemington.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -640,7 +639,7 @@
       "description": "2.ÜRÜNE % 50 İNDİRİM",
       "source": "İgs",
       "url": "https://www.igs.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-01",
       "firstSeenAt": "2026-12-02"
@@ -652,7 +651,7 @@
       "description": "2.ÜRÜNE % 50 İNDİRİM",
       "source": "İgs",
       "url": "https://www.igs.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-06-03",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
@@ -664,7 +663,7 @@
       "description": "Parfümde 2 Al 1 Öde",
       "source": "İgs",
       "url": "https://www.igs.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -674,9 +673,19 @@
       "description": "Harcama Alt Limiti 5.000 TL ve üzeri alışverişlerde 500 TL indirim sağlar",
       "source": "INTERSPORT",
       "url": "https://www.intersport.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
+    },
+    {
+      "id": "news-6dda0067ec0a",
+      "brand": "Tamer Tanca",
+      "title": "Tamer Tanca — 1. ürüne %40'a varan indirim",
+      "description": "1. ÜRÜNE %40'A VARAN İNDİRİM",
+      "source": "Tamer Tanca",
+      "url": "https://www.tamertanca.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-cb836ab42dd3",
@@ -685,7 +694,7 @@
       "description": "Promo 5 AL 4 ÖDE; Çorap Modu 5 Al 4 Öde",
       "source": "Calzedonia",
       "url": "https://www.calzedonia.com/tr",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -695,7 +704,7 @@
       "description": "VSX Spor Koleksiyonunda 1 alana 2.'si %50 İndirimli; Fragrance Sprey & Losyonlarda 1 Alana 2.'si %50 İndirimli",
       "source": "Victoria's Secret",
       "url": "https://www.victoriassecret.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-30"
     },
     {
@@ -705,7 +714,7 @@
       "description": "Seyahat Boyu & Dudak Ürünlerinde 3 Al 2 Öde",
       "source": "Victoria's Secret",
       "url": "https://www.victoriassecret.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -715,7 +724,7 @@
       "description": "5.000 TL altı alışverişte 2. üründe 500 TL indirim",
       "source": "Atasun Optik",
       "url": "https://www.atasunoptik.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -725,22 +734,10 @@
       "description": "5.000 TL ve üzeri alışverişte 2. üründe %10 indirim",
       "source": "Atasun Optik",
       "url": "https://www.atasunoptik.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-01-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-2be21ee0d664",
-      "brand": "Kiko",
-      "title": "Kiko — %50 indirim",
-      "description": "Glossy Lip Set'te 50% İndirim",
-      "source": "Kiko",
-      "url": "https://www.kikomilano.com.tr/kampanyalar/",
-      "verifiedAt": "2026-12-02",
-      "startsAt": "2026-10-27",
-      "endsAt": "2026-12-02",
-      "firstSeenAt": "2026-12-02"
     },
     {
       "id": "news-4c77cc35b90b",
@@ -749,7 +746,7 @@
       "description": "Her 3.000 TL alışverişe 500 TL indirim; 3.000 TL ve üzeri - 500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -759,7 +756,7 @@
       "description": "6.000 TL ve üzeri - 1.000 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -769,11 +766,21 @@
       "description": "9.000 TL ve üzeri - 1.500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-02"
+    },
+    {
+      "id": "news-1e6a618558f9",
+      "brand": "Bambi",
+      "title": "Bambi — 1. ürüne %30 indirim · 2. ürüne %50 indirim",
+      "description": "İlk Üründe %30, İkinci Üründe %50 İndirim",
+      "source": "Bambi",
+      "url": "https://www.bambiayakkabi.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-3ff84b77cbd1",
@@ -782,7 +789,7 @@
       "description": "2. Ürüne %40 İndirim",
       "source": "Bambi",
       "url": "https://www.bambiayakkabi.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -792,7 +799,7 @@
       "description": "Büyük Fırsat Günleri Tüm Pırlantalarda Net %50 İndirim",
       "source": "D DIAMOND",
       "url": "https://www.ddiamond.com.tr/firsatlar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -802,7 +809,7 @@
       "description": "Seri Sonu Fırsatları - %40 İndirimli Ürünler  Twigy",
       "source": "Twigy",
       "url": "https://www.twigy.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -812,7 +819,7 @@
       "description": "Hassas ciltlere uygun, hareket özgürlüğü sunan çocuk giyim ürünlerinde %50'ye varan indirim",
       "source": "Blackspade",
       "url": "https://www.blackspade.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -822,7 +829,7 @@
       "description": "Seçili Notebooklarla Birlikte MICROSOFT Office 365 %40 İndirimli",
       "source": "Media Markt",
       "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -832,7 +839,7 @@
       "description": "Paribu Cineverse Büfelerinde Film Arasında %25 İndirim",
       "source": "Paribu Cineverse",
       "url": "https://www.paribucineverse.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -842,7 +849,7 @@
       "description": "Tüm Parfümlerde 2. Ürüne %30, 3. Ürüne %40 İndirim Kampanyası",
       "source": "Mad Parfumeur",
       "url": "https://www.madparfum.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-11-30",
       "endsAt": "2026-12-20",
       "firstSeenAt": "2026-11-30"
@@ -854,7 +861,7 @@
       "description": "Tüm Ev Ürünlerinde %30 İndirim",
       "source": "Mad Parfumeur",
       "url": "https://www.madparfum.com/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-11-30",
       "endsAt": "2026-12-20",
       "firstSeenAt": "2026-12-02"
@@ -866,27 +873,17 @@
       "description": "3 Al 2 Öde Kupalar; 3 Al 2 Öde Kupa Kampanyası",
       "source": "Korkmaz",
       "url": "https://www.korkmazstore.com.tr/3-al-2-ode-kupalar",
-      "verifiedAt": "2026-12-02",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-5611806a552e",
-      "brand": "Vestel",
-      "title": "Vestel — 20.000 TL indirim",
-      "description": "Seçili Beyaz Eşya veya Ankastre Fırın alımlarında Kurutma Makineleri veya Klimalarda 20.000 TL indirim",
-      "source": "Vestel",
-      "url": "https://www.vestel.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
       "id": "news-21b2ebc7fcf4",
       "brand": "Tchibo",
       "title": "Tchibo — %50 indirim",
-      "description": "Tüm Kategorilerdeki Seçili Ürünlerde %50 İndirim",
+      "description": "Tüm Kategorilerdeki Seçili Ürünlerde %50 İndirim; Ayın Fırsat Ürünü - %50 İndirimli",
       "source": "Tchibo",
       "url": "https://www.tchibo.com.tr/c/guncel-kampanya-firsatlar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -896,8 +893,18 @@
       "description": "2 ve Üzeri Led Dekorasyon Ürün Alımına %20 İndirim",
       "source": "Tchibo",
       "url": "https://www.tchibo.com.tr/c/guncel-kampanya-firsatlar",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
+    },
+    {
+      "id": "news-423bb171bc3d",
+      "brand": "Tchibo",
+      "title": "Tchibo — %15 indirim",
+      "description": "Haftanın Fırsat Ürünü - %15 İndirimli",
+      "source": "Tchibo",
+      "url": "https://www.tchibo.com.tr/c/guncel-kampanya-firsatlar",
+      "verifiedAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-c7e656932b4c",
@@ -907,7 +914,7 @@
       "source": "McDonald's",
       "url": "https://www.mcdonalds.com.tr/kampanyalar/saat_11-30_secili_burger",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -918,7 +925,7 @@
       "source": "McDonald's",
       "url": "https://www.mcdonalds.com.tr/kampanyalar/saat_11-30_secili_kahvaltilikler",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -929,7 +936,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-8",
       "channel": "both",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-10",
       "firstSeenAt": "2026-12-02"
@@ -942,7 +949,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-9",
       "channel": "both",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -953,10 +960,62 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-6",
       "channel": "both",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-04",
       "firstSeenAt": "2026-12-02"
+    },
+    {
+      "id": "news-88ba9fb3f767",
+      "brand": "Siemens",
+      "title": "Siemens — 15.000 TL indirim",
+      "description": "Seçili 11 KG çamaşır makinesi alımlarında, kurutma makinesinde geçerli 15.000 TL indirim fırsatını kaçırma!\nIntelligentDry teknolojisi sayesinde birbiriyle konuşan Siemens'in akıllı çamaşır ve kurutma makinelerinde kaçırılmayacak fırsat. Seçili 11 KG çamaşır makinesi birlikte kurutma makinesi alımında geçerli 15.000 TL indirim fırsatı 15 Aralık'a kadar seni bekliyor.\nKampanya 1 - 15 Aralık 2026 tarihleri arasında yetkili Siemens fiziki mağazalarında geçerlidir.",
+      "source": "Siemens",
+      "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
+      "channel": "instore",
+      "verifiedAt": "2026-12-03",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-15",
+      "firstSeenAt": "2026-12-03"
+    },
+    {
+      "id": "news-5eb06452745b",
+      "brand": "Siemens",
+      "title": "Siemens — %50 indirim",
+      "description": "Beyaz eşya alımlarında kahve keyfi %50 indirimli\nSeçili beyaz eşya ürünlerinde (buzdolabı, derin dondurucu, çamaşır, kurutma, bulaşık makineleri ve ankastre ürün grupları) yapılan 150.000 TL ve üstü alışverişlerde\nTP551E19 kodlu kahve makinesinde geçerli %50 indirim fırsatını kaçırma. Son gün 15 Aralık!\nKampanya 1 - 15 Aralık 2026 tarihleri arasında yetkili Siemens fiziki mağazalarında geçerlidir.",
+      "source": "Siemens",
+      "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
+      "channel": "instore",
+      "verifiedAt": "2026-12-03",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-15",
+      "firstSeenAt": "2026-12-03"
+    },
+    {
+      "id": "news-bcadc4b73c72",
+      "brand": "Siemens",
+      "title": "Siemens — 10.000 TL indirim",
+      "description": "Seçili beyaz eşya ile birlikte kurutma makinesi alımlarında 10.000 TL indirim\nAlman mühendisliğinin üstün teknolojisini yaşam alanına taşı. Seçili beyaz eşya birlikte kurutma makinesi alımında geçerli 10.000 TL indirim fırsatını kaçırma! 15 Aralık'a kadar geçerli bu fırsat seni bekliyor.\nKampanya 1 - 15 Aralık 2026 tarihleri arasında yetkili Siemens fiziki mağazalarında geçerlidir.",
+      "source": "Siemens",
+      "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
+      "channel": "instore",
+      "verifiedAt": "2026-12-03",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-15",
+      "firstSeenAt": "2026-12-03"
+    },
+    {
+      "id": "news-3e69fa5ffff3",
+      "brand": "Siemens",
+      "title": "Siemens — 5.000 TL indirim",
+      "description": "Seçili ankastre setlerde 5.000 TL indirim fırsatı\nZamansız tasarım, yenilikçi teknoloji ve kusursuz uyum bir arada. Siemens ankastre setlerinde geçerli 5.000 TL indirim fırsatını kaçırma! Son gün 15 Aralık!\nKampanya 1 - 15 Aralık 2026 tarihleri arasında yetkili Siemens fiziki mağazalarında geçerlidir.",
+      "source": "Siemens",
+      "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
+      "channel": "instore",
+      "verifiedAt": "2026-12-03",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-15",
+      "firstSeenAt": "2026-12-03"
     },
     {
       "id": "news-42de7c54d168",
@@ -966,7 +1025,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/efsaneler-karmasi-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -977,7 +1036,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/beraber-yiyelim-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -988,7 +1047,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/dort-dortluk-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -999,7 +1058,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/citira-doy-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -1010,7 +1069,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/tek-kisilik-dev-kadro",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -1021,7 +1080,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/secim-senin-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -1032,7 +1091,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/mega-gurme-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-03",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -1056,16 +1115,16 @@
     "Rossmann": {
       "news-8b6f4c587b8e": "2026-11-26",
       "news-3c905ca1fe34": "2026-11-26",
+      "news-b4b009ece33d": "2026-12-03",
       "news-5edcc7f0788a": "2026-11-26",
       "news-6d2fc331a4e4": "2026-11-26",
       "news-00808b6d3c34": "2026-11-27"
     },
     "Karaca": {
-      "news-6bffe9990691": "2026-11-26",
+      "news-277e6b95232b": "2026-12-03",
       "news-a80c3855eb8f": "2026-11-28",
       "news-f52e98e05a45": "2026-12-02",
       "news-05e7860eb40f": "2026-11-26",
-      "news-86297dd3550b": "2026-12-02",
       "news-007d5105ed8d": "2026-12-02"
     },
     "Linens": {
@@ -1074,8 +1133,7 @@
     },
     "Süvari": {},
     "D'S Damat": {
-      "news-8bee53eead47": "2026-12-02",
-      "news-abd5539e8160": "2026-11-26"
+      "news-cb1ff79bb855": "2026-12-03"
     },
     "Sportive": {
       "news-bb822264d242": "2026-11-27",
@@ -1086,7 +1144,7 @@
       "news-6c98079d9646": "2026-12-02"
     },
     "Suwen": {
-      "news-afc68159196a": "2026-11-26"
+      "news-6c4c3d4b4ad0": "2026-12-03"
     },
     "Penti": {
       "news-b6a2e50692fd": "2026-11-30",
@@ -1096,8 +1154,8 @@
       "news-686b5fdc86c8": "2026-11-30"
     },
     "Flormar": {
-      "news-ba0e390a4a41": "2026-12-02",
-      "news-7c80fe56bf46": "2026-12-02"
+      "news-fde91e47a84e": "2026-12-03",
+      "news-ba0e390a4a41": "2026-12-02"
     },
     "Hotiç": {
       "news-90555faf6abf": "2026-12-02"
@@ -1145,22 +1203,21 @@
       "news-902c3009da56": "2026-12-02"
     },
     "GS Store": {
-      "news-212fd159ebd6": "2026-11-27",
-      "news-9e4878fcddb7": "2026-11-26",
-      "news-0f23bf24acf1": "2026-11-26",
-      "news-00e7c2a0d6b1": "2026-11-26",
       "news-846cbe0501dd": "2026-11-27"
     },
     "W Collection": {
       "news-2491bd5cb21c": "2026-11-26",
       "news-f04276d62279": "2026-11-26"
     },
-    "Hummel": {},
+    "Hummel": {
+      "news-8354ad604c76": "2026-12-03"
+    },
     "Vicco": {
       "news-03db7911cf77": "2026-11-27",
       "news-bb846f5fb6fa": "2026-11-30"
     },
     "Armine": {
+      "news-a51f75dd0bb0": "2026-12-03",
       "news-1011b336c3a8": "2026-11-27",
       "news-d1fda866373d": "2026-11-27",
       "news-1f7269772692": "2026-11-27",
@@ -1172,12 +1229,13 @@
     "MUDO": {},
     "Hatemoğlu": {},
     "Hemington": {
-      "news-31f9021bbb0c": "2026-11-26",
+      "news-0775edfc96e1": "2026-12-03",
       "news-cf674ae6656e": "2026-11-26",
-      "news-f5628727ea30": "2026-11-26",
+      "news-aec17c4c3175": "2026-12-03",
       "news-e9511a709e38": "2026-11-27",
       "news-8070b23a8c2a": "2026-11-26",
-      "news-912f8ca7f55e": "2026-11-26"
+      "news-912f8ca7f55e": "2026-11-26",
+      "news-f5628727ea30": "2026-11-26"
     },
     "Roman": {},
     "İgs": {
@@ -1193,8 +1251,7 @@
       "news-5b909f5b1bf0": "2026-12-02"
     },
     "Tamer Tanca": {
-      "news-17934497c918": "2026-11-27",
-      "news-b5a5f5bf11a7": "2026-11-27",
+      "news-6dda0067ec0a": "2026-12-03",
       "news-5b633998cd4c": "2026-11-27"
     },
     "Calzedonia": {
@@ -1208,11 +1265,11 @@
       "news-0017869095b9": "2026-11-26",
       "news-303f88ce1298": "2026-11-26"
     },
-    "Kiko": {
-      "news-2be21ee0d664": "2026-12-02"
-    },
+    "Kiko": {},
     "Bambi": {
-      "news-3ff84b77cbd1": "2026-11-26"
+      "news-1e6a618558f9": "2026-12-03",
+      "news-3ff84b77cbd1": "2026-11-26",
+      "news-0e636e8bb088": "2026-12-03"
     },
     "D DIAMOND": {
       "news-571db09a572f": "2026-11-26"
@@ -1251,12 +1308,11 @@
     "Korkmaz": {
       "news-bb9063c929ac": "2026-11-26"
     },
-    "Vestel": {
-      "news-5611806a552e": "2026-11-26"
-    },
+    "Vestel": {},
     "Tchibo": {
       "news-21b2ebc7fcf4": "2026-11-26",
-      "news-44d3291d0a19": "2026-12-02"
+      "news-44d3291d0a19": "2026-12-02",
+      "news-423bb171bc3d": "2026-12-03"
     },
     "Evidea": {
       "news-7167a92ab925": "2026-11-27"
@@ -1275,7 +1331,12 @@
       "news-99f937256233": "2026-12-02",
       "news-0b34fad7a5b6": "2026-12-02"
     },
-    "Siemens": {},
+    "Siemens": {
+      "news-88ba9fb3f767": "2026-12-03",
+      "news-5eb06452745b": "2026-12-03",
+      "news-bcadc4b73c72": "2026-12-03",
+      "news-3e69fa5ffff3": "2026-12-03"
+    },
     "Nautica": {},
     "Altınyıldız Classics": {},
     "Burger Yiyelim": {
@@ -1309,7 +1370,10 @@
       "news-cd77003b3821": "2026-11-28",
       "news-22f6b297c6cf": "2026-11-28"
     },
-    "Loris Parfum": {},
+    "Loris Parfum": {
+      "news-b0d433f6efd4": "2026-12-03",
+      "news-3c748418f714": "2026-12-03"
+    },
     "Xenon Smart": {}
   }
 }
