@@ -847,6 +847,17 @@
         "lng": 29.10941445
       },
       "logo": "assets/mall_logos/istanbul-avm.png"
+    },
+    {
+      "id": "atlaspark",
+      "name": "Atlaspark",
+      "city": "Sultanbeyli",
+      "active": true,
+      "location": {
+        "lat": 40.9694951,
+        "lng": 29.2553643
+      },
+      "logo": "assets/mall_logos/atlaspark.png"
     }
   ]
 }
