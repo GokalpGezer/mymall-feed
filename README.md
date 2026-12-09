@@ -44,7 +44,7 @@ Her kayıtta `source`, `url`, olgulardan yazılan `title`, katılım koşulları
 Günlük iş tarayıcı açmaz: son doğrulamadan itibaren 30 günü dolduran veya
 `feed_policy.py` ile kapatılan kayıtları çıkarır, kalan JSON'u yayımlar.
 Tekrar doğrulama, ana depoda açıkça
-`python scraper/scrape_brand_discounts.py --headless --write-asset`
+`python scraper/besleme/scrape_brand_discounts.py --headless --write-asset`
 ile yapılır (Playwright ve kurulu Chrome gerekir). Günlük yayına taşınmak
 için değişen `assets/discounts.json` ile `scraper/out/feed/discounts.json`
 birlikte depoya alınmalıdır. Uygulamanın `DISCOUNTS_URL` adresi bu dosyaya
