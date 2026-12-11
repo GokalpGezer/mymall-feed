@@ -1,29 +1,17 @@
 {
-  "generatedAt": "2026-12-10T19:56:59+00:00",
+  "generatedAt": "2026-12-11T21:09:24+00:00",
   "discounts": [
     {
-      "id": "gratis-stores-60-20261209",
+      "id": "gratis-stores-60-20261211",
       "brand": "Gratis",
       "title": "Gratis — %60 indirim",
       "source": "Gratis",
       "url": "https://www.gratis.com/kampanyalar",
       "channel": "both",
-      "condition": "Gratis mağazalarında 9–10 Aralık; kapsam: Gratis’e Özel Makyaj Ürünlerinde",
-      "startsAt": "2026-12-10",
-      "endsAt": "2026-12-10",
-      "verifiedAt": "2026-12-10"
-    },
-    {
-      "id": "gratis-stores-50-20261209",
-      "brand": "Gratis",
-      "title": "Gratis — %50 indirim",
-      "source": "Gratis",
-      "url": "https://www.gratis.com/kampanyalar",
-      "channel": "both",
-      "condition": "Gratis mağazalarında 9–10 Aralık; kapsam: Nivea Markalı Ürünlerde",
-      "startsAt": "2026-12-10",
-      "endsAt": "2026-12-10",
-      "verifiedAt": "2026-12-10"
+      "condition": "Gratis mağazalarında 11–12 Aralık; kapsam: Herkese Efsane",
+      "startsAt": "2026-12-12",
+      "endsAt": "2026-12-12",
+      "verifiedAt": "2026-12-12"
     },
     {
       "id": "news-a7ed10bb24f8",
@@ -32,7 +20,7 @@
       "description": "SEÇİLİ SAREV PİKE ÜRÜNLERİNDE %20 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-08-01",
       "endsAt": "2026-12-31",
@@ -45,7 +33,7 @@
       "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 ve Üzeri Alımlarda %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-06-19",
       "endsAt": "2026-12-31",
@@ -58,7 +46,7 @@
       "description": "Begüm Salihoğlu Seçili Ürünlerde %20, 2 ve Üzeri Alımlarda %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-08-15",
       "endsAt": "2026-12-31",
@@ -71,7 +59,7 @@
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-08-01",
       "endsAt": "2026-12-31",
@@ -84,7 +72,7 @@
       "description": "SEÇİLİ CEKET AYAKKABI ÜRÜNLERİNDE %30 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-07-01",
       "endsAt": "2026-12-31",
@@ -97,7 +85,7 @@
       "description": "SEÇİLİ KADIN ÜRÜNLERİNDE %50 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31",
@@ -110,7 +98,7 @@
       "description": "Robin Yayla Koleksiyonunda Seçili Ürünlerde Sepette 2. Üründe %50 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2025-12-08",
       "endsAt": "2026-12-31",
@@ -123,7 +111,7 @@
       "description": "Robin Yayla Koleksiyonunda %50 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2025-02-06",
       "endsAt": "2026-12-31",
@@ -136,7 +124,7 @@
       "description": "Seçili Ürünlerde Sepette %30 İndirim; 2. Üründe Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -149,7 +137,7 @@
       "description": "Sepette Sürpriz %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -162,7 +150,7 @@
       "description": "Anne Penye Ürünlerinde 3 Al 2 Öde Kampanyası",
       "source": "Armine",
       "url": "https://www.armine.com/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -173,7 +161,7 @@
       "description": "Harcama Alt Limiti 5.000 TL ve üzeri alışverişlerde 500 TL indirim sağlar",
       "source": "INTERSPORT",
       "url": "https://www.intersport.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -184,7 +172,7 @@
       "description": "9.000 TL ve üzeri - 1.500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -197,7 +185,7 @@
       "description": "Sepette Net %50 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "channel": "both",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-07"
@@ -210,7 +198,7 @@
       "source": "McDonald's",
       "url": "https://www.mcdonalds.com.tr/kampanyalar/saat_11-30_secili_burger",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -221,7 +209,7 @@
       "source": "McDonald's",
       "url": "https://www.mcdonalds.com.tr/kampanyalar/saat_11-30_secili_kahvaltilikler",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -232,7 +220,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-2",
       "channel": "both",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-12-05"
     },
     {
@@ -243,7 +231,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-8",
       "channel": "both",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-12-05"
     },
     {
@@ -254,7 +242,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-9",
       "channel": "both",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -265,7 +253,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-6",
       "channel": "both",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-12-05"
     },
     {
@@ -276,7 +264,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-15",
       "firstSeenAt": "2026-12-04"
@@ -289,7 +277,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-15",
       "firstSeenAt": "2026-12-03"
@@ -302,7 +290,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-15",
       "firstSeenAt": "2026-12-03"
@@ -315,23 +303,23 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-15",
       "firstSeenAt": "2026-12-03"
     },
     {
-      "id": "news-a5c374941f06",
+      "id": "news-0b5be11a6998",
       "brand": "Altınyıldız Classics",
-      "title": "Altınyıldız Classics — %50 indirim",
-      "description": "Net %50 İndirim!\nKampanya Detayları\nBelirtilen kampanya; 3 Aralık 2026 ile 30 Ocak 2027 tarihleri arasında Aksesuar, Fırsat ürünleri, Çorap ve Outlet ürünler hariç tüm ürünlerde etiket fiyatı üzerinden geçerlidir. BR Mağazacılık Tic. A.Ş kampanya içeriği ve süresi ile ilgili değişiklik yapma hakkına sahiptir.",
+      "title": "Altınyıldız Classics — %50 + ek %20 indirim",
+      "description": "Net %50 + 3 ve Üzeri Alışverişlerde %20 İndirim!\nKampanya Detayları\nBelirtilen kampanya; 3 Aralık 2026 ile 30 Ocak 2027 tarihleri arasında Aksesuar, Fırsat ürünleri, Çorap ve Outlet ürünler hariç tüm ürünlerde etiket fiyatı üzerinden geçerlidir. BR Mağazacılık Tic. A.Ş kampanya içeriği ve süresi ile ilgili değişiklik yapma hakkına sahiptir.",
       "source": "Altınyıldız Classics",
       "url": "https://www.altinyildizclassics.com/magaza-kampanyalari-s",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "startsAt": "2026-12-03",
       "endsAt": "2027-01-30",
-      "firstSeenAt": "2026-12-05"
+      "firstSeenAt": "2026-12-12"
     },
     {
       "id": "news-42de7c54d168",
@@ -341,7 +329,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/efsaneler-karmasi-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -352,7 +340,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/beraber-yiyelim-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -363,7 +351,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/dort-dortluk-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -374,7 +362,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/citira-doy-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -385,7 +373,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/tek-kisilik-dev-kadro",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -396,7 +384,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/secim-senin-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -407,7 +395,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/mega-gurme-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-12",
       "firstSeenAt": "2026-11-27"
     }
   ]
