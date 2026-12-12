@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:09:24+00:00",
+  "generatedAt": "2026-12-12T20:00:11+00:00",
   "discounts": [
     {
       "id": "gratis-stores-60-20261211",
@@ -309,15 +309,15 @@
       "firstSeenAt": "2026-12-03"
     },
     {
-      "id": "news-0b5be11a6998",
+      "id": "news-1e0a8f18cdca",
       "brand": "Altınyıldız Classics",
       "title": "Altınyıldız Classics — %50 + ek %20 indirim",
-      "description": "Net %50 + 3 ve Üzeri Alışverişlerde %20 İndirim!\nKampanya Detayları\nBelirtilen kampanya; 3 Aralık 2026 ile 30 Ocak 2027 tarihleri arasında Aksesuar, Fırsat ürünleri, Çorap ve Outlet ürünler hariç tüm ürünlerde etiket fiyatı üzerinden geçerlidir. BR Mağazacılık Tic. A.Ş kampanya içeriği ve süresi ile ilgili değişiklik yapma hakkına sahiptir.",
+      "description": "Net %50 + 3 ve Üzeri Alışverişlerde %20 İndirim!\nKampanya Detayları\nBelirtilen kampanya; 10 Aralık 2026 ile 30 Ocak 2027 tarihleri arasında Aksesuar, Fırsat ürünleri, Çorap ve Outlet ürünler hariç tüm ürünlerde etiket fiyatı üzerinden geçerlidir. BR Mağazacılık Tic. A.Ş kampanya içeriği ve süresi ile ilgili değişiklik yapma hakkına sahiptir.",
       "source": "Altınyıldız Classics",
       "url": "https://www.altinyildizclassics.com/magaza-kampanyalari-s",
       "channel": "instore",
       "verifiedAt": "2026-12-12",
-      "startsAt": "2026-12-03",
+      "startsAt": "2026-12-10",
       "endsAt": "2027-01-30",
       "firstSeenAt": "2026-12-12"
     },
