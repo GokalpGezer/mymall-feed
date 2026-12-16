@@ -858,6 +858,94 @@
         "lng": 29.2553643
       },
       "logo": "assets/mall_logos/atlaspark.png"
+    },
+    {
+      "id": "tekira",
+      "name": "Tekira",
+      "city": "Süleymanpaşa",
+      "province": "Tekirdağ",
+      "active": true,
+      "location": {
+        "lat": 40.9781835,
+        "lng": 27.5039962
+      },
+      "logo": "assets/mall_logos/tekira.png",
+      "operator": "Klépierre"
+    },
+    {
+      "id": "hilltown-karsiyaka",
+      "name": "Hilltown Karşıyaka",
+      "city": "Karşıyaka",
+      "province": "İzmir",
+      "active": true,
+      "location": {
+        "lat": 38.4792411,
+        "lng": 27.0746984
+      },
+      "logo": "assets/mall_logos/hilltown-karsiyaka.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "izmir-optimum",
+      "name": "İzmir Optimum",
+      "city": "Gaziemir",
+      "province": "İzmir",
+      "active": true,
+      "location": {
+        "lat": 38.3378556,
+        "lng": 27.1348158
+      },
+      "logo": "assets/mall_logos/izmir-optimum.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "ankara-optimum",
+      "name": "Ankara Optimum",
+      "city": "Etimesgut",
+      "province": "Ankara",
+      "active": true,
+      "location": {
+        "lat": 39.9650044,
+        "lng": 32.6328276
+      },
+      "logo": "assets/mall_logos/ankara-optimum.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "kent-meydani-bursa",
+      "name": "Kent Meydanı",
+      "city": "Osmangazi",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.1964808,
+        "lng": 29.0603983
+      },
+      "logo": "assets/mall_logos/kent-meydani-bursa.png"
+    },
+    {
+      "id": "armada",
+      "name": "Armada",
+      "city": "Yenimahalle",
+      "province": "Ankara",
+      "active": true,
+      "location": {
+        "lat": 39.9126591,
+        "lng": 32.8089255
+      },
+      "logo": "assets/mall_logos/armada.png"
+    },
+    {
+      "id": "agora-adapazari",
+      "name": "Agora Adapazarı",
+      "city": "Serdivan",
+      "province": "Sakarya",
+      "active": true,
+      "location": {
+        "lat": 40.776089,
+        "lng": 30.3811613
+      },
+      "logo": "assets/mall_logos/agora-adapazari.png"
     }
   ]
 }

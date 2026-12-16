@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:44:16+00:00",
+  "generatedAt": "2026-12-16T15:40:47+00:00",
   "news": [
     {
       "id": "news-783aba42d1dd",
@@ -152,6 +152,16 @@
       "firstSeenAt": "2026-12-12"
     },
     {
+      "id": "news-cb1ff79bb855",
+      "brand": "D'S Damat",
+      "title": "D'S Damat — 2 al 1 öde",
+      "description": "AKSESUAR  2 AL 1 ÖDE",
+      "source": "D'S Damat",
+      "url": "https://www.dsdamat.com/kampanyalar",
+      "verifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
       "id": "news-c6a46b8f677c",
       "brand": "English Home",
       "title": "English Home — 1 alana 1 bedava",
@@ -202,6 +212,18 @@
       "url": "https://www.flormar.com.tr/kampanyalar",
       "verifiedAt": "2026-12-16",
       "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "news-8fdb5f830aa4",
+      "brand": "Yataş",
+      "title": "Yataş — %50 indirim",
+      "description": "Seçili Yatak Alımlarında Seçili Yastıklarda %50 İndirim",
+      "source": "Yataş",
+      "url": "https://www.yatasbedding.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-16",
+      "startsAt": "2026-12-03",
+      "endsAt": "2026-12-31",
+      "firstSeenAt": "2026-12-04"
     },
     {
       "id": "news-c1fa77d88a8f",
@@ -882,14 +904,15 @@
       "firstSeenAt": "2026-12-02"
     },
     {
-      "id": "news-c286a4ca24e7",
-      "brand": "Paribu Cineverse",
-      "title": "Paribu Cineverse — %25 indirim",
-      "description": "Paribu Cineverse Büfelerinde Film Arasında %25 İndirim",
-      "source": "Paribu Cineverse",
-      "url": "https://www.paribucineverse.com/kampanyalar",
+      "id": "news-25220a9f947e",
+      "brand": "Media Markt",
+      "title": "Media Markt — %10 indirim",
+      "description": "%10 İndirim Kuponu",
+      "source": "Media Markt",
+      "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
       "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-26"
+      "endsAt": "2026-12-18",
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "news-78d9efdc8bb9",
@@ -1246,16 +1269,14 @@
       "firstSeenAt": "2026-11-27"
     },
     {
-      "id": "news-8fdb5f830aa4",
-      "brand": "Yataş",
-      "title": "Yataş — %50 indirim",
-      "description": "Seçili Yatak Alımlarında Seçili Yastıklarda %50 İndirim",
-      "source": "Yataş",
-      "url": "https://www.yatasbedding.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-08",
-      "startsAt": "2026-12-03",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-12-04"
+      "id": "news-c286a4ca24e7",
+      "brand": "Paribu Cineverse",
+      "title": "Paribu Cineverse — %25 indirim",
+      "description": "Paribu Cineverse Büfelerinde Film Arasında %25 İndirim",
+      "source": "Paribu Cineverse",
+      "url": "https://www.paribucineverse.com/kampanyalar",
+      "verifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-11-26"
     },
     {
       "id": "news-ea6ff280566b",
@@ -1297,7 +1318,7 @@
       "news-681c04d88c64": "2026-12-04"
     },
     "D'S Damat": {
-      "news-8bee53eead47": "2026-12-05"
+      "news-cb1ff79bb855": "2026-12-16"
     },
     "Sportive": {
       "news-bb822264d242": "2026-11-27",
@@ -1420,7 +1441,8 @@
       "news-8a65b4f400b1": "2026-11-27"
     },
     "Tergan": {
-      "news-7d8c16683c01": "2026-12-16"
+      "news-7d8c16683c01": "2026-12-16",
+      "news-00c7cdedea33": "2026-12-16"
     },
     "Tamer Tanca": {
       "news-1699b097bab7": "2026-12-04",
@@ -1469,7 +1491,8 @@
       "news-cc0c15018545": "2026-12-15"
     },
     "Media Markt": {
-      "news-7c6a35fc2f94": "2026-12-02"
+      "news-7c6a35fc2f94": "2026-12-02",
+      "news-25220a9f947e": "2026-12-16"
     },
     "Paribu Cineverse": {
       "news-c286a4ca24e7": "2026-11-26"
