@@ -50,6 +50,70 @@
       }
     },
     {
+      "id": "panel-sephora-500-tl-uzeri-secili-urunlerde-50-ye-varan--mxpwhv1d",
+      "title": "Sephora — 500 TL üzeri seçili ürünlerde %50'ye varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "Sephora",
+      "url": "https://www.sephora.com.tr/sephora-kampanyalar.html",
+      "description": "500 TL ve üzeri alışverişte seçili ürünlerde ürüne göre %20, %30, %40 veya %50. Mağazalarda ve online geçerli.",
+      "startsAt": "2026-11-26",
+      "endsAt": "2026-12-31",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:01:02.871Z"
+      }
+    },
+    {
+      "id": "panel-arcelik-secili-beyaz-esya-alana-klimada-50-ye-vara-mxpwi9xf",
+      "title": "Arçelik — Seçili beyaz eşya alana klimada %50'ye varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "Arçelik",
+      "url": "https://www.arcelik.com.tr/kampanyalar/beyaz-esya-kampanyalari/arcelikten-secili-beyaz-esya-veya-ankastre-set-alimina-klimalarda-yuzde-50-varan-indirim-firsati",
+      "description": "Seçili 70 cm ve üzeri buzdolabı, çamaşır, kurutma, bulaşık makinesi ya da ankastre set alımında; %50 indirim 09605 klima modelinde. Arçelik mağazalarında geçerli.",
+      "startsAt": "2026-12-16",
+      "endsAt": "2026-12-31",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:01:22.106Z"
+      }
+    },
+    {
+      "id": "panel-mudo-mobilya-tamamlayicilarinda-30-indirim-mxpwicrr",
+      "title": "MUDO — Mobilya tamamlayıcılarında %30 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "MUDO",
+      "url": "https://www.mudo.com.tr/mobilya-tamamlayicilari-kampanyasi/",
+      "description": "Duvar dekorasyonu, aydınlatma, şömine aksesuarı, halı, saksı ve ağaç ürünlerinde 5.000 TL ve üzeri alışverişte. Oyun grubu hariç; başka kampanyayla birleşmez.",
+      "startsAt": "2026-11-16",
+      "endsAt": "2027-01-04",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:01:25.799Z"
+      }
+    },
+    {
+      "id": "panel-mudo-mobilyalarda-30-indirim-mxpwifme",
+      "title": "MUDO — Mobilyalarda %30 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "MUDO",
+      "url": "https://www.mudo.com.tr/mobilya-kampanyalari/",
+      "description": "50.000 TL ve üzeri mobilya alışverişinde. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-11-05",
+      "endsAt": "2027-01-04",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:01:29.495Z"
+      }
+    },
+    {
       "id": "news-a7ed10bb24f8",
       "brand": "Sarar",
       "title": "Sarar — %20 indirim",
