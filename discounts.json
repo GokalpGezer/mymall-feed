@@ -2,6 +2,54 @@
   "generatedAt": "2026-12-16T00:38:29+00:00",
   "discounts": [
     {
+      "id": "panel-mavi-secili-yeni-sezon-urunlerinde-50-ye-varan-ind-mxpwhb91",
+      "title": "Mavi — Seçili yeni sezon ürünlerinde %50'ye varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "Mavi",
+      "url": "https://www.mavi.com/kampanyalar",
+      "description": "Havalimanı mağazaları hariç bütün Mavi mağazalarında, seçili Sonbahar-Kış 2026 ürünlerinde. Mağazadaki bitiş tarihi farklı olabilir; stoklarla sınırlı.",
+      "startsAt": "2026-12-10",
+      "endsAt": "2027-03-16",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:00:37.232Z"
+      }
+    },
+    {
+      "id": "panel-h-m-secili-urunlerde-50-ye-varan-indirim-mxpwhq3q",
+      "title": "H&M — Seçili ürünlerde %50'ye varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "H&M",
+      "url": "https://www2.hm.com/tr_tr/index.html",
+      "description": "Mağazalarda 31 Ocak'a kadar, yalnız seçili ürünlerde. Başka kampanyalarla birleşmez; stoklarla sınırlı.",
+      "startsAt": "2026-12-15",
+      "endsAt": "2027-01-31",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:00:56.458Z"
+      }
+    },
+    {
+      "id": "panel-sephora-secili-urunlerde-40-a-varan-indirim-mxpwhskj",
+      "title": "Sephora — Seçili ürünlerde %40'a varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-16",
+      "brand": "Sephora",
+      "url": "https://www.sephora.com.tr/sephora-kampanyalar.html",
+      "description": "Sephora Kart üyelerine; yeni kart açanlar da yararlanır. Oran ürüne göre %15 ile %40 arasında, mağazada kasada uygulanır.",
+      "startsAt": "2026-12-11",
+      "endsAt": "2026-12-31",
+      "panel": {
+        "kim": "gokalp.gezerr@gmail.com",
+        "zaman": "2026-12-16T09:00:59.628Z"
+      }
+    },
+    {
       "id": "news-a7ed10bb24f8",
       "brand": "Sarar",
       "title": "Sarar — %20 indirim",
