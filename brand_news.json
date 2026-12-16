@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:38:29+00:00",
+  "generatedAt": "2026-12-16T09:44:16+00:00",
   "news": [
     {
       "id": "news-783aba42d1dd",
@@ -194,6 +194,16 @@
       "firstSeenAt": "2026-11-30"
     },
     {
+      "id": "news-fde91e47a84e",
+      "brand": "Flormar",
+      "title": "Flormar — %30 indirim",
+      "description": "999 TL üzerine EK %30 İNDİRİM",
+      "source": "Flormar",
+      "url": "https://www.flormar.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
       "id": "news-c1fa77d88a8f",
       "brand": "Hotiç",
       "title": "Hotiç — %40 indirim",
@@ -215,46 +225,47 @@
       "firstSeenAt": "2026-11-28"
     },
     {
-      "id": "news-a7ed10bb24f8",
+      "id": "news-0cb622d617bb",
       "brand": "Sarar",
       "title": "Sarar — %20 indirim",
-      "description": "SEÇİLİ SAREV PİKE ÜRÜNLERİNDE %20 İNDİRİM",
+      "description": "Seçili Sarev Pike Ürünlerinde %20 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
       "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-08-01",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
+      "firstSeenAt": "2026-12-16"
     },
     {
-      "id": "news-b04b34f1db6d",
+      "id": "news-9ccd593c8fed",
       "brand": "Sarar",
-      "title": "Sarar — %30 indirim",
-      "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 ve Üzeri Alımlarda %30 İndirim",
+      "title": "Sarar — %30'a varan indirim",
+      "description": "%30’a Varan İndirimi Keşfedin",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
       "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-06-19",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
+      "firstSeenAt": "2026-12-16"
     },
     {
-      "id": "news-7797c5507d2e",
+      "id": "news-6612182f3cb3",
       "brand": "Sarar",
-      "title": "Sarar — %30 indirim",
-      "description": "Begüm Salihoğlu Seçili Ürünlerde %20, 2 ve Üzeri Alımlarda %30 İndirim",
+      "title": "Sarar — 3 adet ve üzerine %30 indirim",
+      "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 Adet ve Üzeri %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
       "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-08-15",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-26"
+      "firstSeenAt": "2026-12-16"
     },
     {
-      "id": "news-2b9ec85ac484",
+      "id": "news-7714cdf90a8c",
+      "brand": "Sarar",
+      "title": "Sarar — 2. ürüne %50 indirim",
+      "description": "Seçili Robin Yayla Ürünlerinde 2. Üründe %50 İndirim",
+      "source": "Sarar",
+      "url": "https://www.sarar.com/kampanyalar",
+      "verifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "news-19ea16381f45",
       "brand": "Sarar",
       "title": "Sarar — %30 indirim",
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
@@ -262,22 +273,7 @@
       "url": "https://www.sarar.com/kampanyalar",
       "verifiedAt": "2026-12-16",
       "channel": "both",
-      "startsAt": "2026-08-01",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
-    },
-    {
-      "id": "news-0134aad21dd3",
-      "brand": "Sarar",
-      "title": "Sarar — %30 indirim",
-      "description": "SEÇİLİ CEKET AYAKKABI ÜRÜNLERİNDE %30 İNDİRİM",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-07-01",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "news-339992165c7f",
@@ -291,32 +287,6 @@
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-da68fd3a3505",
-      "brand": "Sarar",
-      "title": "Sarar — 2. ürüne %50 indirim",
-      "description": "Robin Yayla Koleksiyonunda Seçili Ürünlerde Sepette 2. Üründe %50 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2025-12-08",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
-    },
-    {
-      "id": "news-9eed308f1c61",
-      "brand": "Sarar",
-      "title": "Sarar — %50 indirim",
-      "description": "Robin Yayla Koleksiyonunda %50 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2025-02-06",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "news-b9d3e9db5eef",
@@ -418,6 +388,16 @@
       "firstSeenAt": "2026-11-30"
     },
     {
+      "id": "news-0b3c61e30938",
+      "brand": "Desa",
+      "title": "Desa — 2. ürüne %40 indirim",
+      "description": "Aksesuar %20, 2. Ürüne %40",
+      "source": "Desa",
+      "url": "https://www.desa.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
       "id": "news-9d08978fa65d",
       "brand": "Desa",
       "title": "Desa — 1. ürüne %30 indirim · %50 indirim",
@@ -454,16 +434,16 @@
       "firstSeenAt": "2026-12-02"
     },
     {
-      "id": "news-cf5d8b50bee2",
+      "id": "news-e18e679aefae",
       "brand": "Desa",
-      "title": "Desa — 1. ürüne %10 indirim · 2. ürüne %30 indirim",
-      "description": "Seçili deri aksesuarlarda birinci ürüne %10, İkinci ürüne %30 İndirim",
+      "title": "Desa — 1. ürüne %20 indirim · 2. ürüne %40 indirim",
+      "description": "Seçili deri aksesuarlarda birinci ürüne %20, İkinci ürüne %40 İndirim",
       "source": "Desa",
       "url": "https://www.desa.com.tr/kampanyalar",
       "verifiedAt": "2026-12-16",
-      "startsAt": "2026-12-01",
+      "startsAt": "2026-12-14",
       "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-12-02"
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "news-89dad0c7a783",
@@ -720,24 +700,26 @@
       "firstSeenAt": "2026-11-26"
     },
     {
-      "id": "news-cb836ab42dd3",
+      "id": "news-baac002e7025",
       "brand": "Calzedonia",
       "title": "Calzedonia — 5 al 4 öde",
-      "description": "Promo 5 AL 4 ÖDE",
+      "description": "Çorap Mevsimi 5 Al 4 Öde",
       "source": "Calzedonia",
       "url": "https://www.calzedonia.com/tr",
       "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-26"
+      "endsAt": "2026-12-25",
+      "firstSeenAt": "2026-12-16"
     },
     {
-      "id": "news-a6bebb154bde",
+      "id": "news-f6fdb63b7a7a",
       "brand": "Calzedonia",
       "title": "Calzedonia — %50 indirim",
       "description": "3. ürüne özel %50 indirim",
       "source": "Calzedonia",
       "url": "https://www.calzedonia.com/tr",
       "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-12-12"
+      "endsAt": "2026-12-25",
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "news-e72bea520c46",
@@ -1334,7 +1316,9 @@
       "news-686b5fdc86c8": "2026-11-30"
     },
     "Flormar": {
-      "news-52bad9a75206": "2026-12-09"
+      "news-fde91e47a84e": "2026-12-16",
+      "news-aa69280d2382": "2026-12-16",
+      "news-1365c1df79e3": "2026-12-16"
     },
     "Hotiç": {
       "news-c1fa77d88a8f": "2026-12-16"
@@ -1345,14 +1329,13 @@
     },
     "Pierre Cardin": {},
     "Sarar": {
-      "news-a7ed10bb24f8": "2026-11-30",
-      "news-b04b34f1db6d": "2026-11-30",
-      "news-7797c5507d2e": "2026-11-26",
-      "news-2b9ec85ac484": "2026-11-30",
-      "news-0134aad21dd3": "2026-11-30",
-      "news-339992165c7f": "2026-11-26",
-      "news-da68fd3a3505": "2026-11-30",
-      "news-9eed308f1c61": "2026-11-30"
+      "news-0cb622d617bb": "2026-12-16",
+      "news-9ccd593c8fed": "2026-12-16",
+      "news-6612182f3cb3": "2026-12-16",
+      "news-7714cdf90a8c": "2026-12-16",
+      "news-65386955854c": "2026-12-16",
+      "news-19ea16381f45": "2026-12-16",
+      "news-339992165c7f": "2026-11-26"
     },
     "B&G Store": {
       "news-76429a7f602b": "2026-12-02",
@@ -1374,10 +1357,11 @@
     "Desa": {
       "news-d6fbdd8f9250": "2026-11-26",
       "news-5392210be89c": "2026-11-30",
+      "news-0b3c61e30938": "2026-12-16",
       "news-9d08978fa65d": "2026-12-08",
       "news-2829b7efb628": "2026-12-02",
       "news-1290d1800091": "2026-12-02",
-      "news-cf5d8b50bee2": "2026-12-02",
+      "news-e18e679aefae": "2026-12-16",
       "news-becfcdef7207": "2026-12-10",
       "news-89dad0c7a783": "2026-12-02",
       "news-95f150e39a21": "2026-12-02",
@@ -1444,8 +1428,8 @@
       "news-5b633998cd4c": "2026-11-27"
     },
     "Calzedonia": {
-      "news-cb836ab42dd3": "2026-11-26",
-      "news-a6bebb154bde": "2026-12-12"
+      "news-baac002e7025": "2026-12-16",
+      "news-f6fdb63b7a7a": "2026-12-16"
     },
     "Victoria's Secret": {
       "news-e72bea520c46": "2026-11-30",

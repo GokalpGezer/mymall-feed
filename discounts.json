@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:38:29+00:00",
+  "generatedAt": "2026-12-16T09:44:16+00:00",
   "discounts": [
     {
       "id": "panel-mavi-secili-yeni-sezon-urunlerinde-50-ye-varan-ind-mxpwhb91",
@@ -114,46 +114,7 @@
       }
     },
     {
-      "id": "news-a7ed10bb24f8",
-      "brand": "Sarar",
-      "title": "Sarar — %20 indirim",
-      "description": "SEÇİLİ SAREV PİKE ÜRÜNLERİNDE %20 İNDİRİM",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-08-01",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
-    },
-    {
-      "id": "news-b04b34f1db6d",
-      "brand": "Sarar",
-      "title": "Sarar — %30 indirim",
-      "description": "Seçili Robin Yayla Ürünlerinde 2 Adet %20, 3 ve Üzeri Alımlarda %30 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-06-19",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
-    },
-    {
-      "id": "news-7797c5507d2e",
-      "brand": "Sarar",
-      "title": "Sarar — %30 indirim",
-      "description": "Begüm Salihoğlu Seçili Ürünlerde %20, 2 ve Üzeri Alımlarda %30 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-08-15",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-2b9ec85ac484",
+      "id": "news-19ea16381f45",
       "brand": "Sarar",
       "title": "Sarar — %30 indirim",
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
@@ -161,22 +122,7 @@
       "url": "https://www.sarar.com/kampanyalar",
       "verifiedAt": "2026-12-16",
       "channel": "both",
-      "startsAt": "2026-08-01",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
-    },
-    {
-      "id": "news-0134aad21dd3",
-      "brand": "Sarar",
-      "title": "Sarar — %30 indirim",
-      "description": "SEÇİLİ CEKET AYAKKABI ÜRÜNLERİNDE %30 İNDİRİM",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2026-07-01",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
+      "firstSeenAt": "2026-12-16"
     },
     {
       "id": "news-339992165c7f",
@@ -190,32 +136,6 @@
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-da68fd3a3505",
-      "brand": "Sarar",
-      "title": "Sarar — 2. ürüne %50 indirim",
-      "description": "Robin Yayla Koleksiyonunda Seçili Ürünlerde Sepette 2. Üründe %50 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2025-12-08",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
-    },
-    {
-      "id": "news-9eed308f1c61",
-      "brand": "Sarar",
-      "title": "Sarar — %50 indirim",
-      "description": "Robin Yayla Koleksiyonunda %50 İndirim",
-      "source": "Sarar",
-      "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
-      "channel": "both",
-      "startsAt": "2025-02-06",
-      "endsAt": "2026-12-31",
-      "firstSeenAt": "2026-11-30"
     },
     {
       "id": "news-13572c59a5ac",
