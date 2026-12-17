@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:40:47+00:00",
+  "generatedAt": "2026-12-17T11:15:13+00:00",
   "discounts": [
     {
       "id": "panel-mavi-secili-yeni-sezon-urunlerinde-50-ye-varan-ind-mxpwhb91",
@@ -120,7 +120,7 @@
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "firstSeenAt": "2026-12-16"
     },
@@ -131,7 +131,7 @@
       "description": "SEÇİLİ KADIN ÜRÜNLERİNDE %50 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31",
@@ -144,7 +144,7 @@
       "description": "3 ve Üzeri Valiz Alımında Sepette %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "startsAt": "2026-12-15",
       "endsAt": "2027-01-31",
@@ -157,7 +157,7 @@
       "description": "Seçili Ürünlerde Sepette %30 İndirim; 2. Üründe Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -170,7 +170,7 @@
       "description": "Sepette Sürpriz %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -183,7 +183,7 @@
       "description": "Anne Penye Ürünlerinde 3 Al 2 Öde Kampanyası",
       "source": "Armine",
       "url": "https://www.armine.com/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -194,7 +194,7 @@
       "description": "Harcama Alt Limiti 5.000 TL ve üzeri alışverişlerde 500 TL indirim sağlar",
       "source": "INTERSPORT",
       "url": "https://www.intersport.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -205,7 +205,7 @@
       "description": "9.000 TL ve üzeri - 1.500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -218,7 +218,7 @@
       "description": "Shea El Balmı 150 ml %20 indirimle 2.020 TL yerine 1.616 TL",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
@@ -231,7 +231,7 @@
       "description": "Sepette Net %50 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "channel": "both",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-07"
@@ -244,7 +244,7 @@
       "source": "McDonald's",
       "url": "https://www.mcdonalds.com.tr/kampanyalar/saat_11-30_secili_burger",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -255,7 +255,7 @@
       "source": "McDonald's",
       "url": "https://www.mcdonalds.com.tr/kampanyalar/saat_11-30_secili_kahvaltilikler",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-11-27"
     },
     {
@@ -266,7 +266,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-2",
       "channel": "both",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-12-05"
     },
     {
@@ -277,7 +277,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-8",
       "channel": "both",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-12-05"
     },
     {
@@ -288,7 +288,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-9",
       "channel": "both",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -299,7 +299,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-6",
       "channel": "both",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-12-05"
     },
     {
@@ -310,7 +310,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-16"
@@ -323,7 +323,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "startsAt": "2026-12-12",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-15"
@@ -336,7 +336,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-16"
@@ -349,7 +349,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31",
       "firstSeenAt": "2026-12-16"
@@ -362,76 +362,21 @@
       "source": "Altınyıldız Classics",
       "url": "https://www.altinyildizclassics.com/magaza-kampanyalari-s",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "startsAt": "2026-12-10",
       "endsAt": "2027-01-30",
       "firstSeenAt": "2026-12-12"
     },
     {
-      "id": "news-42de7c54d168",
+      "id": "news-5fdab7cdec04",
       "brand": "Burger Yiyelim",
-      "title": "Burger Yiyelim — Efsaneler Karması Menü 870 TL",
-      "description": "Efsaneler Karması Menü\nDublex Burger\nCheese Burger\nBüyük Boy Patates\n2 İçecek\n→ 870₺\nBurger Yiyelim önceden haber vermeksizin fiyatlarda değişiklik yapma, kampanyayı dilediği zaman sonlandırma veya kampanya sürecini değiştirme hakkına sahiptir. Belirtilen kampanya sadece belirli restoranlarda ve gel-al serviste geçerlidir. Görseller temsilidir; sunum, fiyat ve kampanyalar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar ürünler tek tek alındığında toplam fiyatıdır. Bu kampanya başka bir kampanya ile birleştirilemez.",
-      "source": "Burger Yiyelim",
-      "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/efsaneler-karmasi-menu",
-      "channel": "instore",
-      "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-27"
-    },
-    {
-      "id": "news-45c3ae320f4d",
-      "brand": "Burger Yiyelim",
-      "title": "Burger Yiyelim — Beraber Yiyelim Menü 790 TL",
-      "description": "Beraber Yiyelim Menü\n2 Tenders\n4 Soğan Halkası\nBüyük Boy Patates\n2 İçecek\n→ 790₺\nBurger Yiyelim önceden haber vermeksizin fiyatlarda değişiklik yapma, kampanyayı dilediği zaman sonlandırma veya kampanya sürecini değiştirme hakkına sahiptir. Belirtilen kampanya sadece belirli restoranlarda ve gel-al serviste geçerlidir. Görseller temsilidir; sunum, fiyat ve kampanyalar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar ürünler tek tek alındığında toplam fiyatıdır. Bu kampanya başka bir kampanya ile birleştirilemez. Fiyatlara KDV dahildir.",
-      "source": "Burger Yiyelim",
-      "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/beraber-yiyelim-menu",
-      "channel": "instore",
-      "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-27"
-    },
-    {
-      "id": "news-52f03ad3f1bc",
-      "brand": "Burger Yiyelim",
-      "title": "Burger Yiyelim — Dört Dörtlük Menü 800 TL",
-      "description": "Dört Dörtlük Menü\nGurme Tavuk Burger\nMedium Cheese Burger\n2 Tenders\n4 Soğan Halkası\nBüyük Boy Patates\nChurros\n2 İçecek\n→ 800₺\nBurger Yiyelim önceden haber vermeksizin fiyatlarda değişiklik yapma, kampanyayı dilediği zaman sonlandırma veya kampanya sürecini değiştirme hakkına sahiptir. Belirtilen kampanya sadece belirli restoranlarda ve gel-al serviste geçerlidir. Görseller temsilidir; sunum, fiyat ve kampanyalar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar ürünler tek tek alındığında toplam fiyatıdır. Bu kampanya başka bir kampanya ile birleştirilemez. Fiyatlara KDV dahildir.",
-      "source": "Burger Yiyelim",
-      "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/dort-dortluk-menu",
-      "channel": "instore",
-      "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-27"
-    },
-    {
-      "id": "news-d3724f5c7ef5",
-      "brand": "Burger Yiyelim",
-      "title": "Burger Yiyelim — Çıtıra Doy Menü 750 TL",
-      "description": "Çıtıra Doy Menü\n2 Gurme Tavuk Burger\nBüyük Boy Patates\n4 Soğan Halkası\n2 Tenders\n2 İçecek\nChurros\n→ 750₺\nBurger Yiyelim önceden haber vermeksizin fiyatlarda değişiklik yapma, kampanyayı dilediği zaman sonlandırma veya kampanya sürecini değiştirme hakkına sahiptir. Belirtilen kampanya sadece belirli restoranlarda ve gel-al serviste geçerlidir. Görseller temsilidir; sunum, fiyat ve kampanyalar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar ürünler tek tek alındığında toplam fiyatıdır. Bu kampanya başka bir kampanya ile birleştirilemez.",
-      "source": "Burger Yiyelim",
-      "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/citira-doy-menu",
-      "channel": "instore",
-      "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-27"
-    },
-    {
-      "id": "news-652460ea716b",
-      "brand": "Burger Yiyelim",
-      "title": "Burger Yiyelim — Tek Kişilik Dev Kadro Menü 395 TL",
-      "description": "Tek Kişilik Dev Kadro Menü\nMedium Cheese Burger\nPatates Kızartması\n2 Tenders\nİçecek\n→ 395₺\nBurger Yiyelim önceden haber vermeksizin fiyatlarda değişiklik yapma, kampanyayı dilediği zaman sonlandırma veya kampanya sürecini değiştirme hakkına sahiptir. Belirtilen kampanya sadece belirli restoranlarda ve gel-al serviste geçerlidir. Görseller temsilidir; sunum, fiyat ve kampanyalar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar ürünler tek tek alındığında toplam fiyatıdır. Bu kampanya başka bir kampanya ile birleştirilemez.",
+      "title": "Burger Yiyelim — Tek Kişilik Dev Kadro Menü 410 TL",
+      "description": "Tek Kişilik Dev Kadro Menü\nMedium Cheese Burger (90 gr)\nPatates Kızartması (200 gr)\n2 Tenders (100 gr)\nİçecek (300 ml)\n410₺\nKampanya, 15.12.2026 itibarıyla seçili Burger Yiyelim restoranlarında ve gel-al servisinde geçerlidir. Diğer kampanyalarla birleştirilemez. Ürün gramajları çiğ ağırlıklarıdır. Görseller temsilidir; sunum ve fiyatlar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar, ürünlerin ayrı ayrı satış fiyatları toplamıdır. Fiyatlara KDV dahildir. Burger Yiyelim, önceden bildirimde bulunmaksızın fiyatları ve kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.",
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/tek-kisilik-dev-kadro",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-27"
-    },
-    {
-      "id": "news-0a4dfb28ade6",
-      "brand": "Burger Yiyelim",
-      "title": "Burger Yiyelim — Seçim Senin Menü 680 TL",
-      "description": "Seçim Senin Menü\nSeçeceğin 2 Burger (İster Medium Burger - İster Gurme Tavuk)\nBüyük Boy Patates\n4 Soğan Halkası\n2 İçecek\n→ 680₺\nBurger Yiyelim önceden haber vermeksizin fiyatlarda değişiklik yapma, kampanyayı dilediği zaman sonlandırma veya kampanya sürecini değiştirme hakkına sahiptir. Belirtilen kampanya sadece belirli restoranlarda ve gel-al serviste geçerlidir. Görseller temsilidir; sunum, fiyat ve kampanyalar restorana göre farklılık gösterebilir. Üstü çizili fiyatlar ürünler tek tek alındığında toplam fiyatıdır. Bu kampanya başka bir kampanya ile birleştirilemez.",
-      "source": "Burger Yiyelim",
-      "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/secim-senin-menu",
-      "channel": "instore",
-      "verifiedAt": "2026-12-16",
-      "firstSeenAt": "2026-11-27"
+      "verifiedAt": "2026-12-17",
+      "firstSeenAt": "2026-12-17"
     },
     {
       "id": "news-0ba5fa2ec8a7",
@@ -441,7 +386,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/mega-gurme-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "firstSeenAt": "2026-11-27"
     }
   ]
