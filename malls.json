@@ -946,6 +946,18 @@
         "lng": 30.3811613
       },
       "logo": "assets/mall_logos/agora-adapazari.png"
+    },
+    {
+      "id": "vega-yalova",
+      "name": "Vega Yalova",
+      "city": "Merkez",
+      "province": "Yalova",
+      "active": true,
+      "location": {
+        "lat": 40.6537632,
+        "lng": 29.2522696
+      },
+      "logo": "assets/mall_logos/vega-yalova.png"
     }
   ]
 }
