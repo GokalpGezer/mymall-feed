@@ -416,7 +416,7 @@
       "id": "gunesli-park",
       "name": "Güneşli Park",
       "city": "Bağcılar",
-      "active": false,
+      "active": true,
       "location": {
         "lat": 41.03224,
         "lng": 28.82442
@@ -958,6 +958,375 @@
         "lng": 29.2522696
       },
       "logo": "assets/mall_logos/vega-yalova.png"
+    },
+    {
+      "id": "adana-optimum",
+      "name": "Adana Optimum",
+      "city": "Yüreğir",
+      "province": "Adana",
+      "active": true,
+      "location": {
+        "lat": 36.9910354,
+        "lng": 35.3405104
+      },
+      "logo": "assets/mall_logos/adana-optimum.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "samsun-piazza",
+      "name": "Samsun Piazza",
+      "city": "Canik",
+      "province": "Samsun",
+      "active": true,
+      "location": {
+        "lat": 41.2763963,
+        "lng": 36.3539016
+      },
+      "logo": "assets/mall_logos/samsun-piazza.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "kahramanmaras-piazza",
+      "name": "Kahramanmaraş Piazza",
+      "city": "Onikişubat",
+      "province": "Kahramanmaraş",
+      "active": true,
+      "location": {
+        "lat": 37.5705305,
+        "lng": 36.9226984
+      },
+      "logo": "assets/mall_logos/kahramanmaras-piazza.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "sanliurfa-piazza",
+      "name": "Şanlıurfa Piazza",
+      "city": "Haliliye",
+      "province": "Şanlıurfa",
+      "active": true,
+      "location": {
+        "lat": 37.1573741,
+        "lng": 38.7808345
+      },
+      "logo": "assets/mall_logos/sanliurfa-piazza.png",
+      "operator": "Rönesans Gayrimenkul"
+    },
+    {
+      "id": "anatolium-bursa",
+      "name": "Anatolium Bursa",
+      "city": "Osmangazi",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.2678666,
+        "lng": 29.0537433
+      },
+      "logo": "assets/mall_logos/anatolium-bursa.png",
+      "operator": "Klépierre"
+    },
+    {
+      "id": "teraspark",
+      "name": "Teraspark",
+      "city": "Merkezefendi",
+      "province": "Denizli",
+      "active": true,
+      "location": {
+        "lat": 37.7597608,
+        "lng": 29.0419947
+      },
+      "logo": "assets/mall_logos/teraspark.png",
+      "operator": "Klépierre"
+    },
+    {
+      "id": "forum-camlik",
+      "name": "Forum Denizli",
+      "city": "Pamukkale",
+      "province": "Denizli",
+      "active": true,
+      "location": {
+        "lat": 37.7535618,
+        "lng": 29.0871968
+      },
+      "logo": "assets/mall_logos/forum-camlik.png",
+      "operator": "Multi Türkiye"
+    },
+    {
+      "id": "forum-aydin",
+      "name": "Forum Aydın",
+      "city": "Efeler",
+      "province": "Aydın",
+      "active": true,
+      "location": {
+        "lat": 37.8467211,
+        "lng": 27.8585337
+      },
+      "logo": "assets/mall_logos/forum-aydin.png",
+      "operator": "Multi Türkiye"
+    },
+    {
+      "id": "agora-izmir",
+      "name": "Agora İzmir",
+      "city": "Balçova",
+      "province": "İzmir",
+      "active": true,
+      "location": {
+        "lat": 38.3949769,
+        "lng": 27.052482
+      },
+      "logo": "assets/mall_logos/agora-izmir.png"
+    },
+    {
+      "id": "korupark",
+      "name": "Korupark",
+      "city": "Osmangazi",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.2497,
+        "lng": 28.9592
+      },
+      "logo": "assets/mall_logos/korupark.png",
+      "operator": "Torunlar GYO"
+    },
+    {
+      "id": "markantalya",
+      "name": "MarkAntalya",
+      "city": "Muratpaşa",
+      "province": "Antalya",
+      "active": true,
+      "location": {
+        "lat": 36.8929,
+        "lng": 30.7036
+      },
+      "logo": "assets/mall_logos/markantalya.png"
+    },
+    {
+      "id": "arcadium",
+      "name": "Arcadium",
+      "city": "Çankaya",
+      "province": "Ankara",
+      "active": true,
+      "location": {
+        "lat": 39.8828,
+        "lng": 32.6857
+      },
+      "logo": "assets/mall_logos/arcadium.png"
+    },
+    {
+      "id": "downtown-bursa",
+      "name": "Downtown Bursa",
+      "city": "Osmangazi",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.22167,
+        "lng": 29.01244
+      },
+      "logo": "assets/mall_logos/downtown-bursa.png"
+    },
+    {
+      "id": "yalova-star",
+      "name": "Yalova Star AVM",
+      "city": "Merkez",
+      "province": "Yalova",
+      "active": true,
+      "location": {
+        "lat": 40.65865,
+        "lng": 29.27731
+      },
+      "logo": "assets/mall_logos/yalova-star.png"
+    },
+    {
+      "id": "minimall-kirklareli",
+      "name": "MiniMALL Kırklareli",
+      "city": "Merkez",
+      "province": "Kırklareli",
+      "active": true,
+      "location": {
+        "lat": 41.72317,
+        "lng": 27.21617
+      },
+      "logo": "assets/mall_logos/minimall-kirklareli.png"
+    },
+    {
+      "id": "minimall-luleburgaz",
+      "name": "MiniMALL Lüleburgaz",
+      "city": "Lüleburgaz",
+      "province": "Kırklareli",
+      "active": true,
+      "location": {
+        "lat": 41.4026,
+        "lng": 27.34495
+      },
+      "logo": "assets/mall_logos/minimall-luleburgaz.png"
+    },
+    {
+      "id": "outlet-center-izmit",
+      "name": "Outlet Center İzmit",
+      "city": "İzmit",
+      "province": "Kocaeli",
+      "active": true,
+      "location": {
+        "lat": 40.75466,
+        "lng": 29.94552
+      },
+      "logo": "assets/mall_logos/outlet-center-izmit.png"
+    },
+    {
+      "id": "ada-avm",
+      "name": "Ada AVM",
+      "city": "Erenler",
+      "province": "Sakarya",
+      "active": true,
+      "location": {
+        "lat": 40.74577,
+        "lng": 30.41358
+      },
+      "logo": "assets/mall_logos/ada-avm.png"
+    },
+    {
+      "id": "inegol-avm",
+      "name": "İnegöl AVM",
+      "city": "İnegöl",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.08563,
+        "lng": 29.51072
+      },
+      "logo": "assets/mall_logos/inegol-avm.png"
+    },
+    {
+      "id": "ozdilekpark-nilufer",
+      "name": "ÖzdilekPark Bursa Nilüfer",
+      "city": "Nilüfer",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.21251,
+        "lng": 28.91822
+      },
+      "logo": "assets/mall_logos/ozdilekpark-nilufer.png"
+    },
+    {
+      "id": "ncity",
+      "name": "NCity",
+      "city": "İzmit",
+      "province": "Kocaeli",
+      "active": true,
+      "location": {
+        "lat": 40.76044,
+        "lng": 29.93408
+      },
+      "logo": "assets/mall_logos/ncity.png"
+    },
+    {
+      "id": "zafer-plaza",
+      "name": "Zafer Plaza",
+      "city": "Osmangazi",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.18757,
+        "lng": 29.05953
+      },
+      "logo": "assets/mall_logos/zafer-plaza.png"
+    },
+    {
+      "id": "podyumpark",
+      "name": "Podyum Park",
+      "city": "Nilüfer",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.22547,
+        "lng": 28.96881
+      },
+      "logo": "assets/mall_logos/podyumpark.png"
+    },
+    {
+      "id": "parkur-bursa",
+      "name": "Parkur Bursa",
+      "city": "Osmangazi",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.24445,
+        "lng": 29.08892
+      },
+      "logo": "assets/mall_logos/parkur-bursa.png"
+    },
+    {
+      "id": "parkora",
+      "name": "Parkora",
+      "city": "Nilüfer",
+      "province": "Bursa",
+      "active": true,
+      "location": {
+        "lat": 40.21075,
+        "lng": 28.99959
+      },
+      "logo": "assets/mall_logos/parkora.png"
+    },
+    {
+      "id": "terracity",
+      "name": "TerraCity",
+      "city": "Muratpaşa",
+      "province": "Antalya",
+      "active": true,
+      "location": {
+        "lat": 36.852484,
+        "lng": 30.757174
+      },
+      "logo": "assets/mall_logos/terracity.png"
+    },
+    {
+      "id": "espark",
+      "name": "Espark",
+      "city": "Tepebaşı",
+      "province": "Eskişehir",
+      "active": true,
+      "location": {
+        "lat": 39.782637,
+        "lng": 30.510494
+      },
+      "logo": "assets/mall_logos/espark.png"
+    },
+    {
+      "id": "primemall-gaziantep",
+      "name": "Primemall Gaziantep",
+      "city": "Şehitkamil",
+      "province": "Gaziantep",
+      "active": true,
+      "location": {
+        "lat": 37.051672,
+        "lng": 37.319993
+      },
+      "logo": "assets/mall_logos/primemall-gaziantep.png"
+    },
+    {
+      "id": "primemall-iskenderun",
+      "name": "Primemall İskenderun",
+      "city": "İskenderun",
+      "province": "Hatay",
+      "active": true,
+      "location": {
+        "lat": 36.575107,
+        "lng": 36.162478
+      },
+      "logo": "assets/mall_logos/primemall-iskenderun.png"
+    },
+    {
+      "id": "van-avm",
+      "name": "Van AVM",
+      "city": "İpekyolu",
+      "province": "Van",
+      "active": true,
+      "location": {
+        "lat": 38.492876,
+        "lng": 43.393869
+      },
+      "logo": "assets/mall_logos/van-avm.png"
     }
   ]
 }
