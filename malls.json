@@ -1327,6 +1327,162 @@
         "lng": 43.393869
       },
       "logo": "assets/mall_logos/van-avm.png"
+    },
+    {
+      "id": "cepa",
+      "name": "Cepa",
+      "city": "Çankaya",
+      "province": "Ankara",
+      "active": true,
+      "location": {
+        "lat": 39.9105466,
+        "lng": 32.7783422
+      },
+      "logo": "assets/mall_logos/cepa.png"
+    },
+    {
+      "id": "sanko-park",
+      "name": "Sanko Park",
+      "city": "Şehitkamil",
+      "province": "Gaziantep",
+      "active": true,
+      "location": {
+        "lat": 37.0630315,
+        "lng": 37.3614231
+      },
+      "logo": "assets/mall_logos/sanko-park.png"
+    },
+    {
+      "id": "m1-konya",
+      "name": "M1 Konya",
+      "city": "Selçuklu",
+      "province": "Konya",
+      "active": true,
+      "location": {
+        "lat": 37.951758,
+        "lng": 32.496213
+      },
+      "logo": "assets/mall_logos/m1-konya.png"
+    },
+    {
+      "id": "m1-adana",
+      "name": "M1 Adana",
+      "city": "Seyhan",
+      "province": "Adana",
+      "active": true,
+      "location": {
+        "lat": 37.01766,
+        "lng": 35.241867
+      },
+      "logo": "assets/mall_logos/m1-adana.png"
+    },
+    {
+      "id": "novada-menemen",
+      "name": "Novada Menemen",
+      "city": "Menemen",
+      "province": "İzmir",
+      "active": true,
+      "location": {
+        "lat": 38.678675,
+        "lng": 27.015165
+      },
+      "logo": "assets/mall_logos/novada-menemen.png"
+    },
+    {
+      "id": "agora-antalya",
+      "name": "Agora Antalya",
+      "city": "Kepez",
+      "province": "Antalya",
+      "active": true,
+      "location": {
+        "lat": 36.9149225,
+        "lng": 30.7722079
+      },
+      "logo": "assets/mall_logos/agora-antalya.png"
+    },
+    {
+      "id": "forum-diyarbakir",
+      "name": "Forum Diyarbakır",
+      "city": "Yenişehir",
+      "province": "Diyarbakır",
+      "active": true,
+      "location": {
+        "lat": 37.9577034,
+        "lng": 40.1834851
+      },
+      "logo": "assets/mall_logos/forum-diyarbakir.png"
+    },
+    {
+      "id": "erasta-antalya",
+      "name": "Erasta Antalya",
+      "city": "Kepez",
+      "province": "Antalya",
+      "active": true,
+      "location": {
+        "lat": 36.906873,
+        "lng": 30.664233
+      },
+      "logo": "assets/mall_logos/erasta-antalya.png"
+    },
+    {
+      "id": "erasta-edirne",
+      "name": "Erasta Edirne",
+      "city": "Merkez",
+      "province": "Edirne",
+      "active": true,
+      "location": {
+        "lat": 41.666558,
+        "lng": 26.571153
+      },
+      "logo": "assets/mall_logos/erasta-edirne.png"
+    },
+    {
+      "id": "erasta-fethiye",
+      "name": "Erasta Fethiye",
+      "city": "Fethiye",
+      "province": "Muğla",
+      "active": true,
+      "location": {
+        "lat": 36.62287,
+        "lng": 29.132085
+      },
+      "logo": "assets/mall_logos/erasta-fethiye.png"
+    },
+    {
+      "id": "mall-of-antalya",
+      "name": "Mall of Antalya & Deepo Outlet",
+      "city": "Kepez",
+      "province": "Antalya",
+      "active": true,
+      "location": {
+        "lat": 36.92197,
+        "lng": 30.78568
+      },
+      "logo": "assets/mall_logos/mall-of-antalya.png"
+    },
+    {
+      "id": "malatya-park",
+      "name": "Malatya Park",
+      "city": "Yeşilyurt",
+      "province": "Malatya",
+      "active": true,
+      "location": {
+        "lat": 38.3491747,
+        "lng": 38.2966427
+      },
+      "logo": "assets/mall_logos/malatya-park.png"
+    },
+    {
+      "id": "forum-mersin",
+      "name": "Forum Mersin",
+      "city": "Yenişehir",
+      "province": "Mersin",
+      "active": true,
+      "location": {
+        "lat": 36.78362,
+        "lng": 34.58956
+      },
+      "logo": "assets/mall_logos/forum-mersin.png"
     }
   ]
 }

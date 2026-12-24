@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:55:01+00:00",
+  "generatedAt": "2026-12-24T11:49:28+00:00",
   "discounts": [
     {
       "id": "panel-mavi-secili-yeni-sezon-urunlerinde-50-ye-varan-ind-mxpwhb91",
@@ -11,7 +11,7 @@
       "url": "https://www.mavi.com/kampanyalar",
       "description": "Havalimanı mağazaları hariç bütün Mavi mağazalarında, seçili Sonbahar-Kış 2026 ürünlerinde. Mağazadaki bitiş tarihi farklı olabilir; stoklarla sınırlı.",
       "startsAt": "2026-12-10",
-      "endsAt": "2027-03-16",
+      "endsAt": "2027-03-16T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:00:37.232Z"
@@ -27,7 +27,7 @@
       "url": "https://www2.hm.com/tr_tr/index.html",
       "description": "Mağazalarda 31 Ocak'a kadar, yalnız seçili ürünlerde. Başka kampanyalarla birleşmez; stoklarla sınırlı.",
       "startsAt": "2026-12-15",
-      "endsAt": "2027-01-31",
+      "endsAt": "2027-01-31T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:00:56.458Z"
@@ -43,7 +43,7 @@
       "url": "https://www.sephora.com.tr/sephora-kampanyalar.html",
       "description": "Sephora Kart üyelerine; yeni kart açanlar da yararlanır. Oran ürüne göre %15 ile %40 arasında, mağazada kasada uygulanır.",
       "startsAt": "2026-12-11",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:00:59.628Z"
@@ -59,7 +59,7 @@
       "url": "https://www.sephora.com.tr/sephora-kampanyalar.html",
       "description": "500 TL ve üzeri alışverişte seçili ürünlerde ürüne göre %20, %30, %40 veya %50. Mağazalarda ve online geçerli.",
       "startsAt": "2026-11-26",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:01:02.871Z"
@@ -75,7 +75,7 @@
       "url": "https://www.arcelik.com.tr/kampanyalar/beyaz-esya-kampanyalari/arcelikten-secili-beyaz-esya-veya-ankastre-set-alimina-klimalarda-yuzde-50-varan-indirim-firsati",
       "description": "Seçili 70 cm ve üzeri buzdolabı, çamaşır, kurutma, bulaşık makinesi ya da ankastre set alımında; %50 indirim 09605 klima modelinde. Arçelik mağazalarında geçerli.",
       "startsAt": "2026-12-16",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:01:22.106Z"
@@ -91,7 +91,7 @@
       "url": "https://www.mudo.com.tr/mobilya-tamamlayicilari-kampanyasi/",
       "description": "Duvar dekorasyonu, aydınlatma, şömine aksesuarı, halı, saksı ve ağaç ürünlerinde 5.000 TL ve üzeri alışverişte. Oyun grubu hariç; başka kampanyayla birleşmez.",
       "startsAt": "2026-11-16",
-      "endsAt": "2027-01-04",
+      "endsAt": "2027-01-04T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:01:25.799Z"
@@ -107,11 +107,603 @@
       "url": "https://www.mudo.com.tr/mobilya-kampanyalari/",
       "description": "50.000 TL ve üzeri mobilya alışverişinde. Başka kampanyayla birleşmez.",
       "startsAt": "2026-11-05",
-      "endsAt": "2027-01-04",
+      "endsAt": "2027-01-04T23:59:59",
       "panel": {
         "kim": "gokalp.gezerr@gmail.com",
         "zaman": "2026-12-16T09:01:29.495Z"
       }
+    },
+    {
+      "id": "panel-arcelik-induksiyon-ocak-20000-tl-2026-12",
+      "title": "Arçelik — Seçili indüksiyon ocaklarda 20.000 TL'ye varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Arçelik",
+      "url": "https://www.arcelik.com.tr/kampanyalar/ankastre-kampanyalari/arcelikten-secili-induksiyon-ocaklarda-indirim-firsatlari",
+      "description": "İndirim tutarı modele göre değişir. Arçelik mağazalarında geçerli; bir kez kullanılır, başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-16",
+      "endsAt": "2026-12-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:15:00.008Z"
+      }
+    },
+    {
+      "id": "panel-arcelik-bulasik-buzdolabi-10000-tl-2026-12",
+      "title": "Arçelik — Bulaşık makinesi ve buzdolabını birlikte alana 10.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Arçelik",
+      "url": "https://www.arcelik.com.tr/kampanyalar/beyaz-esya-kampanyalari/arcelikten-secili-bulasik-makinesi-ve-70-Cm-ve-uzeri-buzdolabi-alimina-indirim",
+      "description": "Seçili bulaşık makinesi ile 70 cm ve üzeri buzdolabı birlikte alındığında; A 100 B modeli kapsam dışı. Arçelik mağazalarında geçerli; bir kez kullanılır, başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-18",
+      "endsAt": "2026-12-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:15:00.016Z"
+      }
+    },
+    {
+      "id": "panel-arcelik-superwash-irontouch-20000-tl-2026-12",
+      "title": "Arçelik — Çamaşır ve kurutma makinesini birlikte alana 20.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Arçelik",
+      "url": "https://www.arcelik.com.tr/kampanyalar/beyaz-esya-kampanyalari/arcelikten-10-kg-superwash-camasir-makinesi-ve-10-kg-irontouch-ai-kurutma-makinesi-birlikte-alimina-20000-tl-indirim-firsati",
+      "description": "10122 SuperWash çamaşır makinesi ile 1012 KMP I IronTouch AI kurutma makinesi birlikte alındığında. Arçelik mağazalarında geçerli; bir kez kullanılır, başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-18",
+      "endsAt": "2026-12-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:15:00.019Z"
+      }
+    },
+    {
+      "id": "panel-sushico-sushi-mood-2026-12",
+      "title": "SushiCo — Salı günleri sushi roll 4 al 3 öde",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "SushiCo",
+      "taslak": "16605f00a3a2",
+      "url": "https://www.sushico.com.tr/tr/kampanyalar/sushi-mood",
+      "description": "En düşük fiyatlı porsiyon ikram edilir. Restoranda, masada geçerli. Sushi setleri, nigiri ve sashimi hariç. M1 Adana şubesinde geçerli değil. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-07",
+      "endsAt": "2027-01-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:37:30.071Z"
+      }
+    },
+    {
+      "id": "panel-sushico-noodle-mood-2026-12",
+      "title": "SushiCo — Çarşamba günleri noodle 3 al 2 öde",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "SushiCo",
+      "taslak": "5ea2e4a4bf54",
+      "url": "https://www.sushico.com.tr/tr/kampanyalar/noodle-mood",
+      "description": "En düşük fiyatlı porsiyon ikram edilir. Restoranda, masada geçerli. M1 Adana şubesinde geçerli değil. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-07",
+      "endsAt": "2027-01-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:37:30.078Z"
+      }
+    },
+    {
+      "id": "panel-sushico-sunday-bunday-2026-12",
+      "title": "SushiCo — Pazar günleri bun 3 al 2 öde",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "SushiCo",
+      "taslak": "06689b83789c",
+      "url": "https://www.sushico.com.tr/tr/kampanyalar/sunday-bunday",
+      "description": "En düşük fiyatlı porsiyon ikram edilir. Restoranda, masada geçerli. Bun Party Pack hariç. M1 Adana şubesinde geçerli değil. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-07",
+      "endsAt": "2027-01-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:37:30.083Z"
+      }
+    },
+    {
+      "id": "panel-sushico-bir-sizden-bir-bizden-2-2026-12",
+      "title": "SushiCo — Hafta içi 15.00–18.00 içeceğin ikincisi ikram",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "SushiCo",
+      "taslak": "67e0a4c027b8",
+      "url": "https://www.sushico.com.tr/tr/kampanyalar/bir-sizden-bir-bizden-2",
+      "description": "Restoranda, masada geçerli. Kanyon ve M1 Adana şubesinde geçerli değil. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-07",
+      "endsAt": "2027-01-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:37:30.088Z"
+      }
+    },
+    {
+      "id": "panel-bosch-ankastre-davlumbaz-hediye-2026-12",
+      "title": "Bosch — Seçili ankastre sette davlumbaz hediye veya 11.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Bosch",
+      "url": "https://www.bosch-home.com.tr/kampanyalar",
+      "description": "Yetkili Bosch mağazalarında geçerli. Seçili fırın, ocak ve davlumbaz setlerinde. Hediye davlumbaz üç model arasından seçilir; istenmezse 11.000 TL indirim uygulanır.",
+      "startsAt": "2026-12-15",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "058e7837f06c",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.159Z"
+      }
+    },
+    {
+      "id": "panel-bosch-ankastre-set-5000-2026-12",
+      "title": "Bosch — Seçili ankastre set alımında 5.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Bosch",
+      "url": "https://www.bosch-home.com.tr/kampanyalar",
+      "description": "Yetkili Bosch mağazalarında geçerli. Seçili ankastre fırın, ocak ve davlumbaz birlikte alındığında.",
+      "startsAt": "2026-12-15",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "1e0a3e8bb817",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.162Z"
+      }
+    },
+    {
+      "id": "panel-bosch-2li-beyaz-esya-5000-2026-12",
+      "title": "Bosch — 2'li beyaz eşya alımında 5.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Bosch",
+      "url": "https://www.bosch-home.com.tr/kampanyalar",
+      "description": "Yetkili Bosch mağazalarında geçerli. Çamaşır, kurutma ve bulaşık makinesi, derin dondurucu ve buzdolabı gruplarında 2'li set alımında.",
+      "startsAt": "2026-12-15",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "f91432cfdab5",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.164Z"
+      }
+    },
+    {
+      "id": "panel-bosch-kurutma-2-urun-10000-2026-12",
+      "title": "Bosch — Kurutma makinesiyle birlikte 2. ürüne 10.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Bosch",
+      "url": "https://www.bosch-home.com.tr/kampanyalar",
+      "description": "Yetkili Bosch mağazalarında geçerli. İkinci ürün çamaşır makinesi, bulaşık makinesi, derin dondurucu veya buzdolabı olabilir.",
+      "startsAt": "2026-12-15",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "14cb64935b0a",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.167Z"
+      }
+    },
+    {
+      "id": "panel-bosch-kurutma-camasir-15000-2026-12",
+      "title": "Bosch — Kurutma ve çamaşır makinesi birlikte alımına 15.000 TL indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Bosch",
+      "url": "https://www.bosch-home.com.tr/kampanyalar",
+      "description": "Yetkili Bosch mağazalarında geçerli. Kurutma makinesi ile 11 kg çamaşır makinesi birlikte alındığında.",
+      "startsAt": "2026-12-15",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "ca53d0e7bd2f",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.170Z"
+      }
+    },
+    {
+      "id": "panel-panco-secili-50-2026-12",
+      "title": "Panço — Seçili ürünlerde %50'ye varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Panço",
+      "url": "https://www.panco.com.tr/kampanyalar",
+      "description": "Panço mağazalarında, seçili ayakkabı, tişört, elbise, gömlek, pantolon ve sweatshirt ürünlerinde.",
+      "endsAt": "2026-12-30T23:59:59",
+      "taslak": "bbc1ab313d4d",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.172Z"
+      }
+    },
+    {
+      "id": "panel-panco-pijama-1-alana-1-2026-12",
+      "title": "Panço — Pijama ve iç giyimde 1 alana 1 hediye",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Panço",
+      "url": "https://www.panco.com.tr/pijama-ve-ic-giyim-urunlerinde-iki-al-bir-ode",
+      "description": "Panço mağazalarında geçerli. Düşük fiyatlı ürün hediye; indirim ilk fiyat üzerinden hesaplanır. Başka kampanyayla birleşmez.",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "36eac6004af5",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.173Z"
+      }
+    },
+    {
+      "id": "panel-panco-bebek-1-alana-1-2026-12",
+      "title": "Panço — Bebek tekstilinde 1 alana 1 hediye",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Panço",
+      "url": "https://www.panco.com.tr/yenidogan-2-al-1-ode",
+      "description": "Panço mağazalarında, seçili bebek tekstil ürünlerinde. Başka kampanyayla birleşmez.",
+      "endsAt": "2027-01-31T23:59:59",
+      "startsAt": "2026-12-17",
+      "taslak": "663e6ce529e6",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.176Z"
+      }
+    },
+    {
+      "id": "panel-panco-kis-50-30-2026-12",
+      "title": "Panço — %50'ye varan indirim, 3 ve üzeri üründe ek %30",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Panço",
+      "url": "https://www.panco.com.tr/3-urun-uzeri-30-indirim",
+      "description": "Panço mağazalarında, seçili tekstil ürünleri ve ayakkabılarda geçerli.",
+      "endsAt": "2027-01-31T23:59:59",
+      "startsAt": "2026-12-22",
+      "taslak": "0ebf3ef5ccb5",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.179Z"
+      }
+    },
+    {
+      "id": "panel-panco-yeni-yil-50-2026-12",
+      "title": "Panço — Yeni yıl koleksiyonunda %50 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Panço",
+      "url": "https://www.panco.com.tr/yeni-yil-indirimli-urunler",
+      "description": "Panço mağazalarında, koleksiyonun seçili ürünlerinde geçerli.",
+      "endsAt": "2027-01-31T23:59:59",
+      "startsAt": "2026-12-18",
+      "taslak": "40b48a1671e4",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.180Z"
+      }
+    },
+    {
+      "id": "panel-mudo-outlet-corap-3-al-2-ode-2026-12",
+      "title": "MUDO — Outlet çoraplarda 3 al 2 öde",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "MUDO",
+      "url": "https://www.mudo.com.tr/corap-3al-2ode/",
+      "description": "Mağazalarda, tüm outlet çoraplarda. En düşük fiyatlı ürün ücretsiz. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-23",
+      "endsAt": "2027-01-04T23:59:59",
+      "taslak": "afb9576b02e1",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.182Z"
+      }
+    },
+    {
+      "id": "panel-mudo-aksesuar-3-al-2-ode-2026-12",
+      "title": "MUDO — Yeni sezon aksesuarda 3 al 2 öde",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "MUDO",
+      "url": "https://www.mudo.com.tr/aksesuar-indirimli-urunler/",
+      "description": "Mağazalarda, Sonbahar-Kış 2026-27 atkı, bere, çorap, eldiven, şapka, kasket, fular ve kemerlerde. Ayakkabı, terlik ve çanta hariç. En düşük fiyatlı ürün ücretsiz. Başka kampanyayla birleşmez.",
+      "startsAt": "2026-12-03",
+      "endsAt": "2027-01-01T23:59:59",
+      "taslak": "59b1bc2a22dc",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T10:44:01.185Z"
+      }
+    },
+    {
+      "id": "panel-cilek-odasi-yatak-hediye-2026-12",
+      "title": "Çilek Odası — Oda takımına yatak hediye",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Çilek Odası",
+      "url": "https://www.cilek.com/pages/kampanya-kosullari",
+      "description": "Koleksiyona göre 60.000 – 100.000 TL ve üzeri tek seferlik alışverişte, takımda en az bir karyola, baza veya ranza olmalı. Alt sınır peşin fiyat üzerinden hesaplanır.",
+      "endsAt": "2026-12-31T23:59:59",
+      "startsAt": "2026-10-06",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.824Z"
+      }
+    },
+    {
+      "id": "panel-zsazsazsu-blue-sofra-50-2026-12",
+      "title": "Zsa Zsa Zsu — Blue Koleksiyonu sofra ürünlerinde %50 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Zsa Zsa Zsu",
+      "url": "https://www.zsazsazsu.com.tr/kampanyalar/",
+      "description": "Başka kampanyayla birleşmez. Mağazada yararlanmak için ticari ileti (ETK) izni vermek gerekir. Stoklarla sınırlı.",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "6483a735c46d",
+      "startsAt": "2026-11-02",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.831Z"
+      }
+    },
+    {
+      "id": "panel-zsazsazsu-giyim-50-2026-12",
+      "title": "Zsa Zsa Zsu — Seçili giyim ürünlerinde %50 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Zsa Zsa Zsu",
+      "url": "https://www.zsazsazsu.com.tr/kampanyalar/",
+      "description": "Mağazada yararlanmak için ticari ileti (ETK) izni vermek gerekir. Stoklarla sınırlı.",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "288bcab1c9cc",
+      "startsAt": "2026-12-08",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.837Z"
+      }
+    },
+    {
+      "id": "panel-zsazsazsu-yilbasi-susu-1-alana-1-2026-12",
+      "title": "Zsa Zsa Zsu — Yılbaşı süslerinde 1 alana 1 hediye",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Zsa Zsa Zsu",
+      "url": "https://www.zsazsazsu.com.tr/kampanyalar/",
+      "description": "Tüm yılbaşı süslerinde. Mağazada yararlanmak için ticari ileti (ETK) izni vermek gerekir. Stoklarla sınırlı.",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "38c3ddcc93e4",
+      "startsAt": "2026-12-08",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.843Z"
+      }
+    },
+    {
+      "id": "panel-zsazsazsu-sofra-mutfak-20-2026-12",
+      "title": "Zsa Zsa Zsu — Sofra, mutfak ve dekoratif aksesuarda %20 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Zsa Zsa Zsu",
+      "url": "https://www.zsazsazsu.com.tr/kampanyalar/",
+      "description": "Sofra ve mutfak, servis ve sunum ürünleri ile dekoratif aksesuarlarda. Mağazada yararlanmak için ticari ileti (ETK) izni vermek gerekir. Stoklarla sınırlı.",
+      "endsAt": "2026-12-27T23:59:59",
+      "taslak": "040df47766ee",
+      "startsAt": "2026-12-10",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.847Z"
+      }
+    },
+    {
+      "id": "panel-zsazsazsu-tum-urunler-20-2026-12",
+      "title": "Zsa Zsa Zsu — Tüm ürünlerde %10, 3.000 TL'den itibaren %20 indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Zsa Zsa Zsu",
+      "url": "https://www.zsazsazsu.com.tr/kampanyalar/",
+      "description": "Mağazada yararlanmak için ticari ileti (ETK) izni vermek gerekir. Stoklarla sınırlı.",
+      "endsAt": "2026-12-31T23:59:59",
+      "taslak": "ab80d7f824ee",
+      "startsAt": "2026-12-07",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.852Z"
+      }
+    },
+    {
+      "id": "panel-toyzz-yilin-yildiz-firsatlari-2026-12",
+      "title": "Toyzz Shop — Seçili oyuncaklarda yıl sonu indirimli fiyatlar",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Toyzz Shop",
+      "url": "https://www.toyzzshop.com/kampanyalar",
+      "description": "\"Yılın Yıldız Fırsatları\" kapsamındaki ürünlerde, havalimanı dışındaki bütün Toyzz Shop mağazalarında. Stoklar mağazaya göre farklı olabilir.",
+      "endsAt": "2027-01-03T23:59:59",
+      "startsAt": "2026-11-27",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.858Z"
+      }
+    },
+    {
+      "id": "panel-toyzz-smile-games-40-2026-12",
+      "title": "Toyzz Shop — Seçili Smile Games kutu oyunlarında %40'a varan indirim",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Toyzz Shop",
+      "url": "https://www.toyzzshop.com/kampanyalar",
+      "description": "Havalimanı dışındaki bütün Toyzz Shop mağazalarında. İndirim oranı oyuna göre değişir; stoklar mağazaya göre farklı olabilir.",
+      "endsAt": "2027-01-03T23:59:59",
+      "startsAt": "2026-10-30",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:14:45.866Z"
+      }
+    },
+    {
+      "id": "panel-atasay-kolye-hediye-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Atasay",
+      "title": "Atasay — Pırlantalı ürün alışverişine gümüş kolye hediye",
+      "description": "Kampanyaya katılan mağazalarda. Alışveriş başına bir kolye verilir; hediye Türkiye genelinde 3.000 adetle sınırlı.",
+      "url": "https://www.atasay.com/kampanyalar",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.010Z"
+      }
+    },
+    {
+      "id": "panel-sneaksup-sezon-sonu-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Sneaks Up",
+      "title": "Sneaks Up — Seçili ürünlerde sezon sonu indirimi",
+      "description": "Mağazalarda geçerli; indirimli fiyat ürünün üzerinde yazar. Stoklarla sınırlı.",
+      "url": "https://www.sneaksup.com/kampanyalar",
+      "startsAt": "2026-12-15",
+      "endsAt": "2027-01-04T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.014Z"
+      }
+    },
+    {
+      "id": "panel-sneaksup-3-al-2-ode-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Sneaks Up",
+      "title": "Sneaks Up — Seçili ürünlerde 3 al 2 öde",
+      "description": "Fiyatı en düşük olan ürün ücretsiz. Mağazalarda geçerli; 3 ve katları şeklindeki alışverişte. Başka kampanyayla birleşmez.",
+      "url": "https://www.sneaksup.com/kampanyalar",
+      "startsAt": "2026-11-30",
+      "endsAt": "2027-01-04T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.019Z"
+      }
+    },
+    {
+      "id": "panel-sneaksup-2-al-1-ode-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Sneaks Up",
+      "title": "Sneaks Up — Seçili ürünlerde 2 al 1 öde",
+      "description": "Fiyatı düşük olan ürün ücretsiz. Mağazalarda geçerli; 2 ve katları şeklindeki alışverişte. Başka kampanyayla birleşmez.",
+      "url": "https://www.sneaksup.com/kampanyalar",
+      "startsAt": "2026-12-23",
+      "endsAt": "2027-01-04T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.021Z"
+      }
+    },
+    {
+      "id": "panel-twist-50-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Twist",
+      "title": "Twist — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Belirli Sonbahar-Kış sezonu ürünlerinde, Twist mağazalarında geçerli. Stoklarla sınırlı.",
+      "url": "https://www.twist.com.tr/kampanyalar",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.023Z"
+      }
+    },
+    {
+      "id": "panel-ipekyol-50-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "İpekyol",
+      "title": "İpekyol — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Belirli Sonbahar-Kış sezonu ürünlerinde, mağazalarda ve outletlerde geçerli. Stoklarla sınırlı.",
+      "url": "https://www.ipekyol.com.tr/kampanyalar",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.026Z"
+      }
+    },
+    {
+      "id": "panel-paribu-cineverse-carsamba-2026-12",
+      "title": "Paribu Cineverse — Çarşamba günleri sinema bileti 160 TL",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Paribu",
+      "url": "https://www.paribucineverse.com/kampanyalar/her-carsamba-sinema-gunu",
+      "description": "2D, MPX ve Starium seanslar 160 TL, 3D seanslar 170 TL. Resmî tatile denk gelen çarşambalar hariç. Acarkent, Atakule, Avlu34, İzmir Park, Manavgat ve Viaport şubelerinde geçerli değil.",
+      "endsAt": "2026-12-31T23:59:59",
+      "startsAt": "2026-01-01",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.029Z"
+      }
+    },
+    {
+      "id": "panel-victorias-secret-60-2026-12",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "brand": "Victoria's Secret",
+      "title": "Victoria's Secret — Seçili ürünlerde %60'a varan indirim",
+      "description": "Seçili mağazalarda geçerli. Bir kişi en fazla 15 ürün alabilir. Stoklarla sınırlı.",
+      "url": "https://www.victoriassecret.com.tr/kampanya-sartlari-ve-kosullari",
+      "startsAt": "2026-12-24",
+      "endsAt": "2027-01-31T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:46:55.383Z"
+      }
+    },
+    {
+      "id": "news-d5b65fbfc2f5",
+      "brand": "Süvari",
+      "title": "Süvari — 4 al 3 öde",
+      "description": "Aksesuarlarda 4 Al 3 Öde",
+      "source": "Süvari",
+      "url": "https://www.suvari.com.tr/kampanyalar",
+      "verifiedAt": "2026-12-24",
+      "channel": "both",
+      "startsAt": "2026-12-16",
+      "endsAt": "2027-01-14T23:59:59",
+      "firstSeenAt": "2026-12-24"
     },
     {
       "id": "news-19ea16381f45",
@@ -120,7 +712,7 @@
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "firstSeenAt": "2026-12-16"
     },
@@ -131,10 +723,10 @@
       "description": "SEÇİLİ KADIN ÜRÜNLERİNDE %50 İNDİRİM",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "startsAt": "2026-10-16",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-11-26"
     },
     {
@@ -144,10 +736,10 @@
       "description": "3 ve Üzeri Valiz Alımında Sepette %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "startsAt": "2026-12-15",
-      "endsAt": "2027-01-31",
+      "endsAt": "2027-01-31T23:59:59",
       "firstSeenAt": "2026-12-16"
     },
     {
@@ -157,10 +749,10 @@
       "description": "Seçili Ürünlerde Sepette %30 İndirim; 2. Üründe Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -170,10 +762,10 @@
       "description": "Sepette Sürpriz %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -183,18 +775,7 @@
       "description": "Anne Penye Ürünlerinde 3 Al 2 Öde Kampanyası",
       "source": "Armine",
       "url": "https://www.armine.com/kampanyalar",
-      "verifiedAt": "2026-12-23",
-      "channel": "both",
-      "firstSeenAt": "2026-11-26"
-    },
-    {
-      "id": "news-3e34a21a788d",
-      "brand": "INTERSPORT",
-      "title": "INTERSPORT — 500 TL indirim",
-      "description": "Harcama Alt Limiti 5.000 TL ve üzeri alışverişlerde 500 TL indirim sağlar",
-      "source": "INTERSPORT",
-      "url": "https://www.intersport.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -205,10 +786,10 @@
       "description": "9.000 TL ve üzeri - 1.500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-02"
     },
     {
@@ -218,10 +799,10 @@
       "description": "Shea El Balmı 150 ml %20 indirimle 2.020 TL yerine 1.616 TL",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-15"
     },
     {
@@ -231,9 +812,9 @@
       "description": "Sepette Net %50 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-07"
     },
     {
@@ -243,9 +824,9 @@
       "description": "Sepette Ek %20 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "channel": "both",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-21"
     },
     {
@@ -256,9 +837,9 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-16"
     },
     {
@@ -269,9 +850,9 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "startsAt": "2026-12-12",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-15"
     },
     {
@@ -282,9 +863,9 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-16"
     },
     {
@@ -295,9 +876,9 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-16"
     },
     {
@@ -308,9 +889,9 @@
       "source": "Altınyıldız Classics",
       "url": "https://www.altinyildizclassics.com/magaza-kampanyalari-s",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "startsAt": "2026-12-10",
-      "endsAt": "2027-01-30",
+      "endsAt": "2027-01-30T23:59:59",
       "firstSeenAt": "2026-12-12"
     },
     {
@@ -321,7 +902,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/tek-kisilik-dev-kadro",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "firstSeenAt": "2026-12-17"
     },
     {
@@ -332,7 +913,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/mega-gurme-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "firstSeenAt": "2026-12-18"
     },
     {

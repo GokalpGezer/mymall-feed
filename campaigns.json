@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:44:35+00:00",
+  "generatedAt": "2026-12-24T11:41:05+00:00",
   "campaigns": [
     {
       "id": "atirus-karaca-kapanis",
@@ -10,7 +10,7 @@
       "kind": "discount",
       "isPaid": false,
       "startsAt": "2026-11-24",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-11-24",
       "panel": {
         "kim": "Gökalp Gezer",
@@ -27,7 +27,7 @@
       "kind": "discount",
       "isPaid": false,
       "startsAt": "2026-11-24",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-11-24",
       "panel": {
         "kim": "Gökalp Gezer",
@@ -44,13 +44,127 @@
       "kind": "discount",
       "isPaid": false,
       "startsAt": "2026-11-24",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-11-24",
       "panel": {
         "kim": "Gökalp Gezer",
         "zaman": "2026-11-24T11:48:53.000Z"
       },
       "imageSource": "https://veri.mally.tr/kampanya/atirus/saat-deposu-kapanis.jpg"
+    },
+    {
+      "id": "panel-capitol-yeni-yilin-ilk-eseri-2026",
+      "mallId": "capitol",
+      "kind": "event",
+      "isPaid": false,
+      "title": "Yeni Yılın İlk Eseri Senden: Yılbaşı Atölyeleri",
+      "description": "26 Aralık Cumartesi seramik bardak altlığı, 27 Aralık Pazar yılbaşı ağaç süsü atölyesi; seanslar 14.00 ve 15.00. Atölye kaydı danışmadan yapılır. Yılbaşı treni 12.00-19.00, yeni yıl korteji 26 Aralık 12.30, 13.30 ve 14.30.",
+      "image": "https://veri.mally.tr/gorsel/b505b8af0ae5a54d932d.webp",
+      "url": "https://www.capitol.com.tr/tr/etkinlikler/",
+      "startsAt": "2026-12-12",
+      "endsAt": "2026-12-27",
+      "firstSeen": "2026-12-24",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T09:41:18.000Z"
+      },
+      "imageSource": "https://www.capitol.com.tr/media/moypk10a/takvim_800x800.jpg"
+    },
+    {
+      "id": "panel-levis-sezon-sonu-istinye-park",
+      "mallId": "istinye-park",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "title": "Levi's — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Sezon sonu indirimi bu AVM'deki Levi's mağazasında da geçerli. Başka indirimle birleşmez. Stoklarla sınırlı.",
+      "url": "https://www.levis.com.tr/online/kampanyalar",
+      "startsAt": "2026-12-11",
+      "endsAt": "2027-01-10T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.033Z"
+      }
+    },
+    {
+      "id": "panel-levis-sezon-sonu-zorlu-center",
+      "mallId": "zorlu-center",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "title": "Levi's — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Sezon sonu indirimi bu AVM'deki Levi's mağazasında da geçerli. Başka indirimle birleşmez. Stoklarla sınırlı.",
+      "url": "https://www.levis.com.tr/online/kampanyalar",
+      "startsAt": "2026-12-11",
+      "endsAt": "2027-01-10T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.037Z"
+      }
+    },
+    {
+      "id": "panel-levis-sezon-sonu-emaar-square",
+      "mallId": "emaar-square",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "title": "Levi's — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Sezon sonu indirimi bu AVM'deki Levi's mağazasında da geçerli. Başka indirimle birleşmez. Stoklarla sınırlı.",
+      "url": "https://www.levis.com.tr/online/kampanyalar",
+      "startsAt": "2026-12-11",
+      "endsAt": "2027-01-10T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.041Z"
+      }
+    },
+    {
+      "id": "panel-levis-sezon-sonu-koru-florya",
+      "mallId": "koru-florya",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "title": "Levi's — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Sezon sonu indirimi bu AVM'deki Levi's mağazasında da geçerli. Başka indirimle birleşmez. Stoklarla sınırlı.",
+      "url": "https://www.levis.com.tr/online/kampanyalar",
+      "startsAt": "2026-12-11",
+      "endsAt": "2027-01-10T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.044Z"
+      }
+    },
+    {
+      "id": "panel-levis-sezon-sonu-hilltown",
+      "mallId": "hilltown",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "title": "Levi's — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Sezon sonu indirimi bu AVM'deki Levi's mağazasında da geçerli. Başka indirimle birleşmez. Stoklarla sınırlı.",
+      "url": "https://www.levis.com.tr/online/kampanyalar",
+      "startsAt": "2026-12-11",
+      "endsAt": "2027-01-10T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.048Z"
+      }
+    },
+    {
+      "id": "panel-levis-sezon-sonu-istanbul-cevahir",
+      "mallId": "istanbul-cevahir",
+      "kind": "discount",
+      "isPaid": false,
+      "firstSeen": "2026-12-24",
+      "title": "Levi's — Seçili ürünlerde %50'ye varan indirim",
+      "description": "Sezon sonu indirimi bu AVM'deki Levi's mağazasında da geçerli. Başka indirimle birleşmez. Stoklarla sınırlı.",
+      "url": "https://www.levis.com.tr/online/kampanyalar",
+      "startsAt": "2026-12-11",
+      "endsAt": "2027-01-10T23:59:59",
+      "panel": {
+        "kim": "Elle ekleme (onaylı)",
+        "zaman": "2026-12-24T11:30:28.052Z"
+      }
     },
     {
       "id": "yilbasi-alisveris-ve-tasarim-gunleri-2026-2",
@@ -66,8 +180,8 @@
       "sourcePage": "https://www.tepenautilus.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/23042b4f1e3d640b2359.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00"
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00"
     },
     {
       "id": "aralik-ayinda-tepe-nautilus",
@@ -82,8 +196,8 @@
       "sourcePage": "https://www.tepenautilus.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/82800cdee0f10f53f385.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00",
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00",
       "afisOkundu": "https://www.tepenautilus.com/uploads/5419b4903d65c907bb5e67dea02d9a1c.jpg",
       "afisTarihi": [
         "2026-12-19",
@@ -106,8 +220,8 @@
       "sourcePage": "https://akbati.com/etkinlikler/",
       "image": "https://veri.mally.tr/gorsel/72d3f364c112d5268b2a.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00",
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00",
       "imageSource": "https://akbati.com/wp-content/uploads/2026/12/Akbati-yeni-yil-pazari.webp"
     },
     {
@@ -124,8 +238,8 @@
       "sourcePage": "https://akbati.com/etkinlikler/",
       "image": "https://veri.mally.tr/gorsel/4ada85cac1e6c10507fa.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00",
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00",
       "imageSource": "https://akbati.com/wp-content/uploads/2026/12/Akbati-yeni-yil-korteji.webp"
     },
     {
@@ -135,14 +249,14 @@
       "isPaid": false,
       "url": "https://akbati.com/kampanyalar/akbatida-yilbasi-heyecani/",
       "startsAt": "2026-12-10",
-      "endsAt": "2027-01-15",
+      "endsAt": "2027-01-15T23:59:59",
       "description": "Akbatı’da Yılbaşı Heyecanı\n2026-12-10 - 2027-01-15\nTüm Kampanyalar\n2 Fiat Topolino’dan Birini Kazanma Şansı!\n10 Aralık 2026-15 Ocak 2027 tarihleri arasında aynı gün ve tek seferde yapacağın her 2.000 TL’lik alışverişe 1 çekiliş hakkı kazan, 2 adet Fiat Topolino’dan birini kazanma şansı yakala!\nAKBATI AVM KAMPANYASI – YASAL METİN\nBu kampanya; Milli Piyango İdaresi’nin 03.12.2026 tarih ve E-24951361-255.01.02-101666 sayılı izni ile Akiş Gayrimenkul Yatırım Ortaklığı A.Ş. tarafından 10.12.2026 (10.00)- 15.01.2027 (22.00) tarihleri arasında AKBATI AVM’de düzenlenmektedir. İstanbul ilinde bulunan Akbatı AVM içindeki mağazalardan tek seferde 2.000.-TL ve katları tutarında (her 2.000.-TL’ye 1 çekiliş hakkı) alışveriş yaparak iOS veya Android işletim sistemli akıllı telefonlarına ücretsiz olarak indirdikleri “Akbatı AVM” uygulamasına girip ad-soyad-adres, e-posta ve gsm no bilgileri ile birlikte üye olduktan sonra alışveriş fiş/faturasının fotoğrafını (fiş/faturanın tamamının görünmesi ve fotoğrafın net olması gerekmektedir) yükleyen bireysel müşterilere sistem içinde kayıt ve kontrolü yapılıp onaylandıktan sonra çekiliş hakkı verilecektir. Kampanya bitiş tarihi 15.01.2027 (saat:22.00) olup “Akbatı AVM” uygulamasına fiş/fatura girilmesi kampanya süresince her gün 24 saat kesintisizdir ve sisteme son fiş/fatura gönderme tarihi 17.01.2027(saat:23.59)’dir. Akbatı AVM içerisinde bulunan döviz bürosu işlemleri, bankalardan/atm’lerden ve otoparktan alınan makbuzlar, şans-talih oyunları harcamaları, tütün ve tütün mamulleri ve alkollü içecek alımları, mobil/sabit telefon ve internet fatura ödemeleri ve taahhütlü telefon/cihaz alışverişleri, TL/dakika yüklemeleri, düşük işçilikli altın, ziynet altın(tam, yarım, çeyrek, gram, külçe çeşitleri) alışverişleri, eczane-ilaç, sgk ödemeleri, e-pin ödemeleri, ürün değişim fiş/faturaları, yemek kartları, gift kart/hediye çeki, puan ile yapılan alışverişler ve Tobacco Shop Mağazası dahil değildir. Telefon operatörleri mağazalarından satın alınan ürünlerde, ödemeleri operatör faturalarına eklenerek yapılan alışverişler kampanyaya dahil edilemez. ”Akbatı AVM” uygulamasına girilen üyelik bilgilerinin doğruluğu ve yeterliliğinin ispatı ile fiş/faturanın okunabilir, sağlam, yıpranmamış ve yüklenmesine uygun şekilde saklanması katılımcının sorumluluğundadır. Katılımcının fiş/fatura no ve tarih-ad-soyad ve gsm no bilgileri dışında diğer bilgileri eksik olsa dahi çekilişe dahil edilecektir. Kampanya bireysel tüketicilere yöneliktir. Tüketici ismi ile fatura üzerindeki isim aynı olmalıdır. Farklı isimlerdeki faturalar ile işlem yapılamaz. Kampanya tarihleri arasında alışverişlerini iptal veya iade eden tüketicilerin çekiliş hakları iptal edilecektir. Akbatı AVM’de bulunan markaların internet sitelerinden yapılan alışverişler (ürün teslimatı Akbatı AVM mağazalarından yapılmış olsa dahi) ve Migros Hemen ve Migros Sanal Market online alışveriş fiş/faturaları kampanyaya dahil edilemez. Çekiliş; 23.01.2027 tarihinde saat: 11.00’da, Umut Çekiliş ve Tanıtım Hizmetleri Tic. Ltd. Şti. Merkez Mah. İzzetpaşa Sk. Ay-Han İş Merkezi No:14 D.29 Şişli-İstanbul adresinde, noter huzurunda ve dileyen herkesin katılımına açık olarak yapılacak olup, 2 adet; FİAT TOPOLINO 6kW 8HP – 5,5kWh Otomatik 2026 model (adedi:629.900,00 TL) ikramiyesi verilecektir. Bir kişi birden fazla ikramiye kazanamaz. Duyurulardaki görselleri ile verilecek ikramiyelerin renk ve özellikleri farklılık gösterebilir. Çekiliş sonuçları 28.01.2027 tarihli Birgün Gazetesi’nde duyurulacaktır. Adres bilgileri bulunan asil ve yedek talihlilere taahhütlü posta yolu ile tebligat yapılacaktır. Postada meydana gelecek gecikmelerden kampanya düzenleyici ve çekiliş ajansı sorumlu değildir. Katılımcının ikramiye kazanması durumunda, adres bilgileri eksik veya bilinmiyor ise gazetede yapılan ilan tebliğ için yeterlidir. İkramiye kazanan asil talihlilerin 12.02.2027 ve yedek talihlilerin 27.02.2027 tarihine kadar kimlikleri, ikramiye kazandıkları fiş/fatura ve iletişim bilgileri ile info@umutcekilis.com mail adresine başvurmaları gereklidir. Başvuruda bulunarak sonrasında talep edilecek belgeleri, belirtilen tarihlere kadar eksiksiz olarak teslim etmeyen talihli ikramiyesini teslim alamaz. Belirtilen tarihlere kadar başvuruda bulunma sorumluluğu talihlilere aittir. Türkiye’de ikamet eden yabancı uyruklu kişilerin ikramiye kazanmaları halinde ikametgah tezkeresi ibrazı zorunludur. İkramiye son teslim tarihi 28.02.2027. İkramiye tesliminde, fiş/fatura ibrazı zorunludur. Fiş/faturanın okunabilir şekilde muhafaza edilmesi katılımcının sorumluluğundadır. Mali değeri olmayan belgeler, bilgi fişi, sipariş fişi, sevk irsaliyesi, tahsilat makbuzu, seyahat acentelerinin verdiği voucher, ürün değişim fiş/faturaları geçerli değildir. Fiş/faturanın görsel olarak ibrazı zorunludur. İskonto, indirim, promosyon, ödül, puan uygulanan faturalarda, indirim sonrası tutar esas alınır ve dip toplama göre çekiliş hakkı verilir. Sisteme yüklenen fiş/faturalar değerlendirilerek aynı fiş/fatura ile yapılan mükerrer katılımlar elenerek ilk gönderilen fiş/fatura dikkate alınacak olup yükleme reddedilirse, bu durum sebebi ile birlikte uygulama içerisinden tüketiciye bildirilir. Tüm katılımlar için ayrıştırma ve fiş/fatura kontrolleri yapıldıktan sonra başarısız katılım yapanlara “Başarısız Katılım” bilgisi ve başarılı katılım yapanlara ise “Başarılı Katılım” bilgisi ile birlikte katılım sıra numarası bilgisi (ilk başarılı katılıma 1’den başlayarak takip eder sıra numarası verilecektir) tüketiciye uygulama içinden bildirilecektir. Tüketici; “Akbatı AVM” uygulaması üyelik hesabını dilediği zaman kontrol edebilir ve katılım haklarını görebilir. Akbatı AVM” uygulaması, kullanıcının katılımlarını ayrıntılı şekilde inceleyerek, kötü niyetli ve usulsüz katılım tespiti halinde kullanıcılardan alışveriş fişinin/faturasının orijinalini posta yoluyla talep edebilir, kullanıcıyı uyarabilir, üyeliği askıya alabilir ve lüzumu halinde kazanılan çekiliş hakkını iptal edebilir. Kazanılan hak devredilemez, nakde çevrilemez, değiştirilemez. 18 yaşından küçükler ile Akbatı AVM içerisinde yer alan mağaza sahipleri, mağaza çalışanları, Akbatı AVM’ye hizmet veren taşeron firma personelleri, her türlü tüzel kişiler ve şahıs şirketleri dahil her türlü şirketler, Akiş Gayrimenkul Yatırım Ortaklığı A.Ş, Akyaşam Yönetim Hizmetleri A.Ş. ve Umut Çekiliş ve Tanıtım Hizmetleri Tic. Ltd. Şti. çalışanları kampanyaya katılamaz. Katılmış ve kazanmış olsalar bile ikramiyeleri verilmez. İkramiyeye konu olan eşya ve/veya hizmetin bedeli içinde bulunan ÖTV ve KDV dışındaki diğer yasal yükümlülük, vergi ve harcamalar talihliler tarafından ödenir. Katılımcıların, kampanyaya katılım amacıyla paylaştıkları kişisel veriler; 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında, kampanya sürecinin yürütülmesi, çekilişin gerçekleştirilmesi, kazananların belirlenmesi, ödüllerin teslimi ve yasal yükümlülüklerin yerine getirilmesi amacıyla Akiş Gayrimenkul Yatırım Ortaklığı A.Ş. tarafından işlenecek, saklanacak ve gerektiğinde yetkili kamu kurumları ve çekiliş firması ile paylaşılabilecektir. Katılımcılar, kampanyaya katılmakla birlikte kişisel verilerinin bu amaçlarla işlenmesine açık rıza verdiklerini peşinen kabul etmiş sayılır. Kampanya için detaylı bilgi, koşullar ve yükümlülüklerin devamı için lütfen “Akbatı AVM” uygulamasındaki koşulları ve yükümlülükleri okuyunuz. Bu çekilişe katılan herkes, yukarıdaki şartları kabul etmiş sayılır.",
       "title": "Akbatı’da Yılbaşı Heyecanı",
       "sourcePage": "https://akbati.com/kampanyalar/",
       "image": "https://veri.mally.tr/gorsel/1e0e9ed0c3865f5fee8d.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00",
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00",
       "afisOkundu": "https://akbati.com/wp-content/uploads/2026/12/Akbati-Yilbasi-Arac-Kampanyasi-–-490x428-1.webp",
       "afisTarihi": [
         "2026-12-10",
@@ -161,8 +275,8 @@
       "sourcePage": "https://akbati.com/kampanyalar/",
       "image": "https://veri.mally.tr/gorsel/d3b3d0ba5fc8d72fcc64.webp",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00",
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00",
       "afisOkundu": "https://akbati.com/wp-content/uploads/2026/07/mobil-firsatlar-akbatidaa.webp",
       "imageSource": "https://akbati.com/wp-content/uploads/2026/07/mobil-firsatlar-akbatidaa.webp"
     },
@@ -282,8 +396,8 @@
       "sourcePage": "https://www.starcity.com.tr/kategori/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/b95393ba530c5dbf156c.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T08:19:47+00:00",
-      "lastCheckedAt": "2026-12-23T08:19:47+00:00",
+      "lastSeen": "2026-12-24T08:07:13+00:00",
+      "lastCheckedAt": "2026-12-24T08:07:13+00:00",
       "tags": [
         "kitap",
         "sahne-etkinlik"
@@ -300,8 +414,8 @@
       "image": "https://veri.mally.tr/gorsel/93a6fea1528313518d82.webp",
       "url": "https://maltepeparkavm.com/tr/etkinlikler-kampanyalar/maltepe-park-ta-gun-erken-doguyor",
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://maltepeparkavm.com/storage/maltepeparkavm/event/May2026/gun-erken-doguyor-1280x720px.jpg",
       "imageSource": "https://maltepeparkavm.com/storage/maltepeparkavm/event/May2026/gun-erken-doguyor-1280x720px.jpg"
     },
@@ -318,8 +432,8 @@
       "startsAt": "2026-12-12",
       "endsAt": "2027-01-03",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "cocuk-eglence",
         "sanat-hobi"
@@ -339,8 +453,8 @@
       "startsAt": "2026-12-04",
       "endsAt": "2027-01-03",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -357,8 +471,8 @@
       "description": "Yılbaşına yönelik DJ ve kortej performanslar Maltepe Park'ta!",
       "url": "https://maltepeparkavm.com/tr/etkinlikler-kampanyalar/yilbasi-dj-ve-kortej-etkinligi",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://maltepeparkavm.com/storage/maltepeparkavm/event/December2026/maltepe-park-kortej-1280x720px.webp",
       "afisTarihi": [
         "2026-12-19",
@@ -385,8 +499,8 @@
       "startsAt": "2026-12-04",
       "endsAt": "2027-01-03",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://maltepeparkavm.com/storage/maltepeparkavm/event/December2026/yilbasi-maltepe-park-1280x720px-3.webp"
     },
     {
@@ -402,8 +516,8 @@
       "endsAt": "2026-12-27",
       "description": "27 Aralık",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sanat-hobi"
       ],
@@ -422,8 +536,8 @@
       "endsAt": "2026-12-31",
       "description": "31Aralık",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "makyaj"
       ],
@@ -442,8 +556,8 @@
       "endsAt": "2026-12-26",
       "description": "26 Aralık",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sanat-hobi"
       ],
@@ -462,8 +576,8 @@
       "endsAt": "2026-12-26",
       "description": "26 Aralık",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://kozzyavm.com/storage/kozzyavm/event/December2026/kozzy-trio-1280x720px.webp"
     },
     {
@@ -478,8 +592,8 @@
       "startsAt": "2026-12-17",
       "endsAt": "2027-01-03",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -496,8 +610,8 @@
       "url": "https://kozzyavm.com/tr/etkinlikler-kampanyalar/i-yilige-sende-bir-i-lmek-at",
       "startsAt": "2026-10-08",
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://kozzyavm.com/storage/kozzyavm/event/October2026/losev-dijital-1280x720px.webp",
       "afisTarihi": [
         "2026-10-08",
@@ -505,27 +619,6 @@
       ],
       "endsAt": "2026-12-31",
       "imageSource": "https://kozzyavm.com/storage/kozzyavm/event/October2026/losev-dijital-1280x720px.webp"
-    },
-    {
-      "id": "kis-evi-atolyesi",
-      "mallId": "hilltown",
-      "title": "Kış Evi Atölyesi 23 Aralık Çarşamba günü Hilltown Habitat'ta.",
-      "kind": "event",
-      "isPaid": false,
-      "aktifListe": true,
-      "image": "https://veri.mally.tr/gorsel/8fcdf60368b9409e4ebd.webp",
-      "description": "Kış Evi Atölyesi ile çocuklarımız hem keyifli vakit geçirecek, hem de 2026'dan bir anı ile eve dönecek.*Atölye ücretsiz ve çocuklara yöneliktir.",
-      "url": "https://hilltownkucukyali.com/tr/etkinlikler-kampanyalar/kis-evi-atolyesi",
-      "startsAt": "2026-12-23",
-      "endsAt": "2026-12-23",
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "tags": [
-        "sanat-hobi",
-        "cocuk-eglence"
-      ],
-      "imageSource": "https://hilltownkucukyali.com/storage/hilltownkucukyali/event/December2026/adsiz-tasarim-5.jpg"
     },
     {
       "id": "k-pop-dans-atolyesi",
@@ -540,8 +633,8 @@
       "startsAt": "2026-12-13",
       "endsAt": "2026-12-27",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik",
         "sanat-hobi",
@@ -562,8 +655,8 @@
       "opensAt": "2026-12-26",
       "endsAt": "2026-12-26",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik",
         "muzik"
@@ -581,8 +674,8 @@
       "description": "Çiftlik Macerası ve Kırmızı Balık Denizaltı Müzikali Hilltown Seyirlik Sahne’de! Seans gün ve saatleri için 0(535) 255 5855 no'lu telefondan iletişime geçebilirsiniz!",
       "url": "https://hilltownkucukyali.com/tr/etkinlikler-kampanyalar/hilltown-seyirlik-sahne-1",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://hilltownkucukyali.com/storage/hilltownkucukyali/event/November2025/kirmizi-balik-ciftlik-macerasi.jpeg",
       "tags": [
         "sahne-etkinlik",
@@ -601,8 +694,8 @@
       "description": "Ceviz Adam Müzikali ve Neşeli Yapılar Müzikali Hilltown Seyirlik Sahne’de! Seans gün ve saatleri için 0(535) 255 5855 no'lu telefondan iletişime geçebilirsiniz!",
       "url": "https://hilltownkucukyali.com/tr/etkinlikler-kampanyalar/hilltown-seyirlik-sahne",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://hilltownkucukyali.com/storage/hilltownkucukyali/event/November2025/ceviz-adam-neseli-yapilar-muzikali.jpeg",
       "tags": [
         "sahne-etkinlik",
@@ -623,8 +716,8 @@
       "startsAt": "2026-12-18",
       "endsAt": "2027-01-03",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://izmiroptimum.com/storage/izmiroptimum/event/November2026/yilbasi-festivali-izmir-optimum-1280x720px.webp"
     },
     {
@@ -640,8 +733,8 @@
       "startsAt": "2026-12-23",
       "endsAt": "2026-12-31",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://optimumankara.com/storage/optimumankara/event/December2026/ankaraoptimum-yilbas-i-pazari-1280x720-kopya.webp"
     },
     {
@@ -655,8 +748,8 @@
       "description": "Sinema Çarşamba indirimleri ile sınırsız eğlence seni bekliyor!",
       "url": "https://optimumankara.com/tr/etkinlikler-kampanyalar/sinema-carsamba-i-ndirimi",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://optimumankara.com/storage/optimumankara/event/December2026/ankara-optimum-sinema-1280x720px.webp",
       "tags": [
         "sinema"
@@ -676,8 +769,8 @@
       "opensAt": "2026-12-31",
       "endsAt": "2026-12-31",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sinema"
       ],
@@ -695,8 +788,8 @@
       "startsAt": "2026-12-18",
       "endsAt": "2027-01-03",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://adanaoptimum.com/storage/adanaoptimum/event/November2026/adana-optimum-yilbasi-1280x720.webp"
     },
     {
@@ -712,8 +805,8 @@
       "startsAt": "2026-12-19",
       "endsAt": "2026-12-27",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sanat-hobi"
       ],
@@ -732,8 +825,8 @@
       "startsAt": "2026-12-19",
       "endsAt": "2026-12-31",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -752,8 +845,8 @@
       "startsAt": "2026-12-15",
       "endsAt": "2027-01-06",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://kahramanmaraspiazza.com/storage/kahramanmaraspiazza/event/December2026/piazza-yoresel-gunler-1280x720px.webp"
     },
     {
@@ -769,9 +862,30 @@
       "startsAt": "2026-12-11",
       "endsAt": "2026-12-27",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://sanliurfapiazza.com/storage/sanliurfapiazza/event/December2026/piazza-depo-gunleri-1280x720px.jpg"
+    },
+    {
+      "id": "src-dc05ce8629c2192b35",
+      "mallId": "tekira",
+      "kind": "discount",
+      "title": "Tüm Ürünlerde Geçerli Hediye Çeki",
+      "url": "https://www.tekira.com.tr/tr/firsatlar#collapseIrzcYFIwdb",
+      "sourcePage": "https://www.tekira.com.tr/tr/firsatlar",
+      "store": "Toyzz Shop",
+      "image": "https://veri.mally.tr/gorsel/c962dd39820329131fca.webp",
+      "startsAt": "2026-12-24",
+      "endsAt": "2027-01-03T23:59:59",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "afisOkundu": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/ada9c45a-28de-43cf-8e0b-9d528ae1996d.jpeg?1798100553990?1798100553990",
+      "afisTarihi": [
+        "2026-12-24",
+        "2027-01-03"
+      ],
+      "imageSource": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/ada9c45a-28de-43cf-8e0b-9d528ae1996d.jpeg?1798100553990?1798100553990"
     },
     {
       "id": "src-89fa7201cbae55b3ee",
@@ -784,10 +898,10 @@
       "store": "Tekira AVM",
       "image": "https://veri.mally.tr/gorsel/65f12d6239ed35f1da3a.webp",
       "startsAt": "2026-12-21",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/7ee39988-d294-4ae7-8803-21afc39a39ab.jpeg?1797834806721?1797834806721",
       "afisTarihi": [
         "2026-12-21",
@@ -805,10 +919,10 @@
       "store": "Saat & Saat",
       "image": "https://veri.mally.tr/gorsel/50c59353f87e9d59b13a.webp",
       "startsAt": "2026-12-10",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/c8806b69-ddd4-491f-8ddb-39d9f424d59f.jpeg?1796886939612?1796886939612",
       "imageSource": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/c8806b69-ddd4-491f-8ddb-39d9f424d59f.jpeg?1796886939612?1796886939612"
     },
@@ -822,10 +936,10 @@
       "store": "D&R",
       "image": "https://veri.mally.tr/gorsel/dd6380052b3070ea38e0.webp",
       "startsAt": "2026-11-27",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/b0c9f519-f8bb-4f4f-b435-8e58c39dc2fe.jpeg?1795760496160?1795760496160",
       "afisTarihi": [
         "2026-12-31",
@@ -843,10 +957,10 @@
       "store": "Pandora",
       "image": "https://veri.mally.tr/gorsel/68cc352f562b5bf78e0c.webp",
       "startsAt": "2026-10-16",
-      "endsAt": "2027-01-16",
+      "endsAt": "2027-01-16T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/6a731952-cb42-4da2-8e43-3813fba330c0.jpeg?1792150422597?1792150422597",
       "imageSource": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/6a731952-cb42-4da2-8e43-3813fba330c0.jpeg?1792150422597?1792150422597"
     },
@@ -861,10 +975,10 @@
       "store": "Teras Park",
       "image": "https://veri.mally.tr/gorsel/f61712b37eddaf07efca.webp",
       "startsAt": "2026-12-21",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/klepierre/images/promotion/promotion_image/main/3edc00ce-4f0a-4179-a7e9-9f1357c9059a.jpeg?1797837816629?1797837816629",
       "afisTarihi": [
         "2026-12-21",
@@ -886,8 +1000,8 @@
       "sourcePage": "https://forumaydin.com.tr/etkinlik-firsat",
       "image": "https://veri.mally.tr/gorsel/5766069f2ee234441ec0.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://forum-one.knscdn.com/images/promotion/promotion_image_tr/main/a3896a61-064d-4390-b96c-28627cafe8fe.jpeg?1790845661921?1790845661921"
     },
     {
@@ -900,10 +1014,10 @@
       "description": "Öğrenci Sinema Kampanyası\nArmada’dan Her Pazar Öğrenci Sinema Biletine Yemek Kuponu Hediye!\nArmada Paribu Cineverse’den her Pazar öğrenci sinema alana Yiyecek Katında geçerli 300 TL yemek kuponu hediye.\nKampanya Kuralları:\nBu kampanya sadece Paribu Cineverse Armada’dan Pazar günü alınan öğrenci biletleri için geçerlidir.\nKatılımcılar öğrenci sinema biletini (fiş / fatura veya internet bileti görüntüsünü) danışma noktasına ibraz etmek zorundadır.\nVerilecek olan kupon Armada yiyecek katında bulunan markalarda haftanın her günü kullanılabilir.\nYemek kuponları üzerinde geçerli olan marka bilgisi ve son kullanma tarihi yer almaktadır.\nVerilen kuponlar belirli mağazalarda geçerlidir. Kupon üzerinde tek marka bilgisi yer almaktadır.\nHer mağazanın stoğu farklılık göstermekte ve her hafta farklı markalar belirlenmektedir.\nKuponlar sistemden otomatik olarak verilmektedir herhangi bir değişiklik yapılamaz.\nKampanyada verilen kuponlar stoklarla sınırlıdır.\nKuponlar nakit paraya çevrilemez ve alışveriş sonrası para üstü verilemez.\nYemek kuponları kasa sistemindeki farklılıklar nedeniyle kupon bedeli üzeri para veya kredi kartı ile tamamlanamaz.\nArmada Alışveriş Merkezi kampanya kurallarında ve içeriğinde değişiklik yapma hakkını saklı tutar.",
       "image": "https://veri.mally.tr/gorsel/007d5a0ba9587eaf5a3b.webp",
       "startsAt": "2025-12-30",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/event/event_image/main/3cad3c38-43e0-4b6a-8670-f05477f709d1.jpeg?1767084112519?1767084112519",
       "imageSource": "https://armada.fra1.digitaloceanspaces.com/images/event/event_image/main/3cad3c38-43e0-4b6a-8670-f05477f709d1.jpeg?1767084112519?1767084112519"
     },
@@ -917,10 +1031,10 @@
       "description": "Mısırlı\nMısırlı Armada'da Sonbahar Kış koleksiyonu seçili ürünlerde net %30 indirim fırsatını kaçırmayın. Üstelik tüm yeni sezon ürünlerinde 10.000 TL alışverişinize 2.000 TL indirim sizinle! Armada 1 Kat 1",
       "image": "https://veri.mally.tr/gorsel/435c1628ae1c4eae073a.webp",
       "startsAt": "2026-11-02",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/ffe8197b-f600-484c-8a1a-dbf6a045c227.jpeg?1793611167860?1793611167860",
       "imageSource": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/ffe8197b-f600-484c-8a1a-dbf6a045c227.jpeg?1793611167860?1793611167860"
     },
@@ -934,10 +1048,10 @@
       "description": "Lita Ayakkabı\nLita Armada'da bot ve çizmelerde %50 net indirim fırsatını kaçırmayın! Armada 2 Zemin Kat",
       "image": "https://veri.mally.tr/gorsel/59cead8fc09b09359cf2.webp",
       "startsAt": "2026-11-30",
-      "endsAt": "2026-12-30",
+      "endsAt": "2026-12-30T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/003fffaf-b72e-4f97-996f-473a8fda0b42.jpeg?1796037014509?1796037014509",
       "imageSource": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/003fffaf-b72e-4f97-996f-473a8fda0b42.jpeg?1796037014509?1796037014509"
     },
@@ -951,10 +1065,10 @@
       "description": "Ipekyol\nIpekyol Armada'da seçili ürünlerde geçerli %50 indirim fırsatını kaçırmayın! Armada 1 Zemin Kat",
       "image": "https://veri.mally.tr/gorsel/988084b4c9da107b25ab.webp",
       "startsAt": "2026-12-02",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/ed9e0e39-042c-4800-acc2-cd484d660fd9.jpeg?1796199844835?1796199844835",
       "afisTarihi": [
         "2026-12-01",
@@ -972,10 +1086,10 @@
       "description": "Twist\nTwist Armada'da seçili ürünlerde geçerli %50'ye varan indirim fırsatını kaçırmayın! Armada 1 Zemin Kat",
       "image": "https://veri.mally.tr/gorsel/2295ed23a20edf228e8d.webp",
       "startsAt": "2026-12-02",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/3b6c584f-67a0-443b-85fb-363b9d181d34.jpeg?1796199873302?1796199873302",
       "afisTarihi": [
         "2026-12-01",
@@ -993,12 +1107,29 @@
       "description": "Gant\nGant Armada'da yeni sezon ürünlerinde geçerli indirim fırsatlarını kaçırmayın! Armada 1 Zemin Kat",
       "image": "https://veri.mally.tr/gorsel/6d20926363a4b2528e40.webp",
       "startsAt": "2026-12-18",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/a0e432ad-e481-49ea-96ff-e9fde42807c8.jpeg?1797593598957?1797593598957",
       "imageSource": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/a0e432ad-e481-49ea-96ff-e9fde42807c8.jpeg?1797593598957?1797593598957"
+    },
+    {
+      "id": "src-7b8adc0d63c4c65e58",
+      "mallId": "armada",
+      "kind": "discount",
+      "title": "GAP",
+      "url": "https://www.armadaavm.com.tr/firsatlar/gap-qgg6iqz2vmr",
+      "sourcePage": "https://www.armadaavm.com.tr/firsatlar",
+      "description": "GAP\nGAP Armada'da tüm ürünlerde 2 adet ve üzeri alışverişinize %25 az ödeme fırsatını kaçırmayın! Armada 1 Kat 2",
+      "image": "https://veri.mally.tr/gorsel/bb0594bd89baa9a23dfe.webp",
+      "startsAt": "2026-12-24",
+      "endsAt": "2027-01-01T23:59:59",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "afisOkundu": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/bef2e162-84e7-4237-8443-cf6be51b03e5.jpeg?1798104119619?1798104119619",
+      "imageSource": "https://armada.fra1.digitaloceanspaces.com/images/promotion/promotion_image/main/bef2e162-84e7-4237-8443-cf6be51b03e5.jpeg?1798104119619?1798104119619"
     },
     {
       "id": "src-9f9f4c95ccdb5199b1",
@@ -1012,9 +1143,24 @@
       "startsAt": "2026-12-26",
       "endsAt": "2026-12-27",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://agoraadapazari.com/storage/media/106/media_aa19bad0-cfb1-45b2-8728-93f72bf290a7.png"
+    },
+    {
+      "id": "src-79a337c8fd1b520472",
+      "mallId": "inegol-avm",
+      "kind": "event",
+      "title": "Çarkı Çevir Hediyeleri Kazan",
+      "url": "https://inegolavm.com.tr/etkinlikler/carki-cevir-hediyeleri-kazan/",
+      "sourcePage": "https://inegolavm.com.tr/etkinlikler/",
+      "image": "https://veri.mally.tr/gorsel/21592aa175de720a314c.webp",
+      "startsAt": "2026-12-24",
+      "endsAt": "2026-12-26",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23T18:45:02+00:00",
+      "lastCheckedAt": "2026-12-23T18:45:02+00:00",
+      "imageSource": "http://inegolavm.com.tr/wp-content/uploads/2026/12/cark-etkinlik-kampanyasi.jpg"
     },
     {
       "id": "src-2b7c1c35904a99cd85",
@@ -1026,10 +1172,10 @@
       "description": "Pazartesi, Salı, Çarşamba ve Perşembe günleri sinema bileti 250 TL. Diğer günler tam bilet 350 TL, indirimli bilet 300 TL.",
       "image": "https://veri.mally.tr/gorsel/40ae9b75c8125c399507.webp",
       "startsAt": "2026-12-13",
-      "endsAt": "2027-03-31",
+      "endsAt": "2027-03-31T23:59:59",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://cdn.ncityavm.com/WhatsApp%20Image%202026-12-14%20at%2012.16.20.jpeg",
       "imageSource": "https://cdn.ncityavm.com/WhatsApp%20Image%202026-12-14%20at%2012.16.20.jpeg"
     },
@@ -1044,8 +1190,8 @@
       "image": "https://veri.mally.tr/gorsel/66503cd649a494a44648.webp",
       "endsAt": "2026-12-28",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "oyuncak"
       ],
@@ -1063,8 +1209,8 @@
       "startsAt": "2026-11-28",
       "endsAt": "2026-12-27",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "kitap"
       ],
@@ -1079,12 +1225,435 @@
       "sourcePage": "https://primemallgaziantep.com.tr/tr/etkinlikler-kampanyalar",
       "description": "Yıl sonuna kadar aynı gün içerisinde toplamda 5.000 TL ve üzeri alışveriş yap, yıldız kazan, hediye çekini kaçırma !\nhergün\nSaat: 10.00-22.00\nYer: Danışma",
       "image": "https://veri.mally.tr/gorsel/dec98c5fa68f8919e40a.webp",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://primemallgaziantep.com.tr/storage/primemallgaziantep/event/August2026/1080x1350.jpg",
       "imageSource": "https://primemallgaziantep.com.tr/storage/primemallgaziantep/event/August2026/1080x1350.jpg"
+    },
+    {
+      "id": "src-ff790c1205f57196e7",
+      "mallId": "cepa",
+      "kind": "event",
+      "title": "Soğuk Havalarda Sıcak Bir Müzik Molası",
+      "url": "https://cepaavm.com.tr/etkinlik/soguk-havalarda-sicak-bir-muzik-molasi/",
+      "sourcePage": "https://cepaavm.com.tr/etkinlik/",
+      "publishedAt": "2026-12-03",
+      "image": "https://veri.mally.tr/gorsel/61a4ff73d42a858448ae.webp",
+      "startsAt": "2026-12-03",
+      "endsAt": "2026-12-31",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "muzik"
+      ],
+      "imageSource": "https://cepaavm.com.tr/wp-content/uploads/2026/12/1080x1350.webp"
+    },
+    {
+      "id": "src-ecee6423f97f374baf",
+      "mallId": "cepa",
+      "kind": "discount",
+      "title": "Wonderluma Yılbaşı Köyü",
+      "url": "https://cepaavm.com.tr/kampanya/wonderluma-yilbasi-koyu/",
+      "sourcePage": "https://cepaavm.com.tr/kampanya/",
+      "description": "WONDERLUMA KAMPANYA KOŞULLARI\n(5 – 31 ARALIK 2026)\nKampanyaya sadece Cepadakazan.com’a üyeliği olan kayıtlı müşteriler katılabilir.\nMüşteri CEPA üyesi değilse Cepadakazan.com sitesinden üye kaydı oluşturmak zorundadır.\nKampanya dâhilinde, 05 Aralık – 31 aralık 2026 tarihlerinde, CEPA Alışveriş Merkezi içerisindeki mağazalardan, kiosk ve stantlardan (Bauhaus, Migros, telefon mobil/sabit ve internet fatura ödemeleri, taahhütlü telefon alışverişleri, TL/dakika yüklemeleri, ürün değişim fiş/faturaları, işçiliksiz altın ziynet altın (tam yarım çeyrek gram v.b.) alışverişleri, şans ve talih oyunları harcamaları, Banka ATM lerinden alınan her türlü makbuz döviz bürosu alım satım fişleri, tütün ve tütün mamülleri, alkollü içecek harcamaları ve tobacco shoplardan, gift card/kurumsal hediye çeki veya puan ile yapılan harcamalar, seyahat acentelerinin verdiği ödeme belgeleri (voucher), CEPA AVM’de bulunan markaların internet sitelerinden ürün teslimatı Cepa AVM mağazalarından yapılmış olsa dahi yapılan alışverişler hariç), aynı gün içerisinde, aynı veya farklı en fazla 2 (iki) mağazadan toplamda 3.000 TL ve üzeri alışveriş yapan htpps://cepadakazan.com/ internet sitesinden yeni kayıt olan veya kayıtlı Cepa üyesi, elektronik veri giriş bankolarından fiş/faturalarını, (Setur, ETS Tur’ ve Jolly Tur’ dan faturalarını getiren) Cepa üyelerine, (3.000 TL’yi geçen katlarına bakılmaksızın) hergün ilk gelen 50 kişiye ‘Wonderluma Yılbaşı Köyü 1 adet giriş bileti” hediye edilecektir.\nAynı gün içerisinde aynı veya farklı 2 (iki) mağazadan toplamda en fazla 2 (iki) adet fiş/fatura geçerlidir. Kampanyaya aynı kişi en fazla 1 (bir) kez katılabilir.\nDanışma noktasına fiş/fatura ile gelen Cepa üyeleri, (üye olmayanların üyelik işlemi yapıldıktan sonra) alışveriş tarihi ile aynı gün işlemini onaylattıktan sonra hediyelerini danışma noktasından ilk gelen 50 kişi içinde olmak kaydı ile teslim alabilirler. Alışveriş tarihinden farklı günde hediye veya ikinci kez aynı kişiye hediye verilmez.\nCEPA AVM’de bulunan markaların internet sitelerinden yapılan alışverişler kampanya için geçerli değildir.\nCEPA AVM’de bulunan markaların internet sitelerinden yapılan alışverişler (sipariş edilen ürün teslimatı Cepa AVM mağazalarından yapılmış olsa dahi) kampanyaya dahil edilemez.\nCEPA Alışveriş Merkezi içerisinde yer alan Sigorta Acentelerinde poliçe ödeyen adına bakılmaksızın, adına poliçe düzenlenen ruhsat sahipleri hediyeye hak kazanacaktır.\nMali değeri olmayan belgeler, bilgi fişi, sipariş fişi, tahsilat makbuzu, seyahat acentelerinin verdiği ödeme belgeleri (voucher) geçerli değildir E-arşiv faturalarının fotokopi çıktısı ve kredi kartı slip belgesi ibrazı zorunludur. Fiş/fatura teslim etmeyen müşteri hediye talep edemez.\nFatura üzerinde düzeltme yapılmış olanlar işleme alınmaz. Bu faturaların iptal edilip yenisi düzenlenmelidir. Ödeme kısmında iade, değişim ve hediye çeki gibi ibarelerin olmaması gerekir. E-arşiv faturaların ödeme belgesi Kredi kartı sliplerindeki post ID nin CEPA AVM deki mağazaya kayıtlı olması şartı aranır. Eğer ödeme nakit ise ödemenin mağazadan alındığına dair makbuz veya fatura üzerinde CEPA şubesi kodu/kaşesi olmalıdır.\nIskonto, indirim, promosyon, uygulanan faturalarda, indirim sonrası ödenen tutar esas alınır ve bu tutara göre çekiliş hakkı verilir.\nTüm alışverişe konu faturalar, ilgili Cepa üyesi adına düzenlenmiş olmalıdır. Farklı isimlerdeki faturalara işlem yapılmaz.\nÜrün iadesi ile yapılmış alışverişler, hediyeye hak kazandırmaz.\nHiçbir hediye bir başkası ile değiştirilemez CEPA AVM deki başka kampanya ile birleştirilemez, devredilemez ve karşılığında para talep edilemez.\nKampanyaya Cepa AVM yönetimi, Cepa AVM Mağaza çalışanları, Tepe Güvenlik ve Sodexo çalışanları ve bu çalışanların birinci derece akrabaları, şahıs firmaları ve tüzel kişiler ve sermaye şirketleri ile 18 yaşından küçükler katılamaz.\nHediyeler stoklarla sınırlı olup, “Wonderluma Yılbaşı Köyü 1 adet Giriş Bileti” olarak verilmektedir. Stok adedi günlük 50 (elli) toplam 1.350 (Binüçyüzelli) adettir. (Stoklar bittiğinde kampanya sona erer.)\nKampanya, her gün için günlük stok adedi olan 50 adetin bitmesi durumunda o gün için sona erecektir.\nTüm haklar Cepa Celebcioğlu Proje Yönetim A.Ş. adına Cepa Alışveriş Merkezi’nde saklıdır.\nKampanya ile ilgili Cepa Celebcioğlu Proje Yönetimi AŞ. önceden haber vermeksizin kampanya koşullarında değişiklik yapma ve/veya kampanyayı iptal etme haklarını saklı tutar.\nKampanyaya katılanlar bu koşulları kabul etmiş sayılırlar.",
+      "publishedAt": "2026-12-07",
+      "image": "https://veri.mally.tr/gorsel/56b206296d095613fe4e.webp",
+      "startsAt": "2026-12-05",
+      "endsAt": "2026-12-31T23:59:59",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "afisOkundu": "https://cepaavm.com.tr/wp-content/uploads/2026/12/1200x1200-01.jpg.jpeg",
+      "afisTarihi": [
+        "2026-12-05",
+        "2026-12-31"
+      ],
+      "imageSource": "https://cepaavm.com.tr/wp-content/uploads/2026/12/1200x1200-01.jpg.jpeg"
+    },
+    {
+      "id": "src-2f247728025e0f45fb",
+      "mallId": "forum-diyarbakir",
+      "kind": "discount",
+      "title": "Çarkıfelek Kampanyası",
+      "url": "https://forumdiyarbakir.com/etkinlikler/",
+      "sourcePage": "https://forumdiyarbakir.com/etkinlikler/",
+      "description": "27 Aralık, saat 14:00\n21–25 Aralık tarihleri arasında giyim, yeme-içme, oyun ve sinema alışverişlerini danışma noktasında kaydettir. En çok alışveriş yapan ilk 100 misafirimiz arasında yerini al, 27 Aralık’ta Çarkıfelek’i çevirerek birbirinden güzel hediyeler kazanma şansı yakala!",
+      "image": "https://veri.mally.tr/gorsel/8b84b9deaed0940265e2.webp",
+      "startsAt": "2026-12-21",
+      "endsAt": "2026-12-27T23:59:59",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "afisOkundu": "https://forumdiyarbakir.com/dacegug/2026/12/78bc55da-9787-4604-a9d4-52ca7338f211.jpeg",
+      "afisTarihi": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "imageSource": "https://forumdiyarbakir.com/dacegug/2026/12/78bc55da-9787-4604-a9d4-52ca7338f211.jpeg"
+    },
+    {
+      "id": "src-85fae379911db75951",
+      "mallId": "forum-diyarbakir",
+      "kind": "event",
+      "title": "Rafadan Tayfa Gordion",
+      "url": "https://forumdiyarbakir.com/etkinlikler/",
+      "sourcePage": "https://forumdiyarbakir.com/etkinlikler/",
+      "description": "Saat: 13:00-16:00\nMinik ziyaretçilerimizi eğlence dolu bir maceraya davet ediyoruz!\nRafadan Tayfa Gordion; eğlenceli sahne performansı, renkli karakterleri ve interaktif anlarıyla 2 Ocak'ta Forum Diyarbakır’da!\nBol kahkaha, bol eğlence ve unutulmaz anılar için buluşalım!\nTarih: 2 Ocak",
+      "image": "https://veri.mally.tr/gorsel/241c651be4c25afeca42.webp",
+      "startsAt": "2027-01-02",
+      "endsAt": "2027-01-02",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://forumdiyarbakir.com/dacegug/2026/12/FORUM_DIYARBAKIR_X_1080x1080.jpg"
+    },
+    {
+      "id": "src-1fbaac6101861cd1c7",
+      "mallId": "forum-mersin",
+      "kind": "event",
+      "title": "Yeni yılın büyüsü Forum Mersin’de!",
+      "url": "https://forummersin.com/kampanyalar-etkinlikler",
+      "sourcePage": "https://forummersin.com/kampanyalar-etkinlikler",
+      "description": "1–31 Aralık tarihleri boyunca Yılbaşı Çarşısı’nda birbirinden güzel hediyeler, eğlenceli etkinlikler, müzik, özel tasarım stantları ve lezzetlerle dolu anlar seni bekliyor!",
+      "image": "https://veri.mally.tr/gorsel/efe808029fa0e2565443.webp",
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-30",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "muzik"
+      ],
+      "imageSource": "https://forummersin.com/uploads/yeni-yilin-buyusu-forum-mersin-de-tr.webp?v=1795855898"
+    },
+    {
+      "id": "src-2309ba6717b6eb15b1",
+      "mallId": "erasta-antalya",
+      "kind": "event",
+      "title": "Erasta’da yılbaşı heyecanı başlıyor!",
+      "url": "https://erastaantalya.com/kampanyalar-etkinlikler/detay/etkinlik/yilbasi-noelbaba",
+      "sourcePage": "https://erastaantalya.com/kampanyalar-etkinlikler",
+      "description": "Noel Anne ve Noel Baba, birbirinden güzel hediyelerle çocuklarımızın yüzünü güldürmek için Erasta’da! 🎁\n📅 31 Aralık Perşembe\n🕑 14.00\nSevdiklerinizle birlikte bu eğlenceli ve sürprizlerle dolu anlara ortak olmak için sizleri Erasta’ya bekliyoruz! ❤️\n*Etkinlik stoklarla sınırlıdır.\nÜcretsiz\n0-8 Yaş arası tüm minik misafirlerimiz ücretsiz şekilde katılabilir",
+      "publishedAt": "2026-12-21",
+      "image": "https://veri.mally.tr/gorsel/3606ee7beedf080e3e4e.webp",
+      "startsAt": "2026-12-31",
+      "endsAt": "2026-12-31",
+      "isPaid": false,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "cocuk-eglence"
+      ],
+      "imageSource": "https://erastaantalya.com/uploads/general/88eb10ed-bae8-4ab8-895f-0e715b5c0f4d.webp"
+    },
+    {
+      "id": "src-f6bcfd1ddd2ce1b5c0",
+      "mallId": "erasta-antalya",
+      "kind": "event",
+      "title": "Yılbaşı Elfleri Erasta Antalya'ya Geliyor!",
+      "url": "https://erastaantalya.com/kampanyalar-etkinlikler/detay/etkinlik/yilbasielfgosterisi",
+      "sourcePage": "https://erastaantalya.com/kampanyalar-etkinlikler",
+      "description": "Tahtabacaklar, jonglörler, akrobatlar ve ışık gösterileriyle yılbaşı coşkusunu hep birlikte yaşayalım. Elflerle tanışmak ve ailenizle eğlenceli bir pazar geçirmek için sizi de bekliyoruz! ❤️\n📅 26-27 Aralık\n🕒 14.00 • 16.00 • 18.00\n📍 Erasta Antalya AVM",
+      "publishedAt": "2026-12-04",
+      "image": "https://veri.mally.tr/gorsel/afc4efb0b2db4782d2d3.webp",
+      "startsAt": "2026-12-26",
+      "endsAt": "2026-12-27",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://erastaantalya.com/uploads/general/03e52270-3b6f-4067-b707-9f35bfbf8494.webp"
+    },
+    {
+      "id": "src-29ab4512eb1fd906a4",
+      "mallId": "erasta-fethiye",
+      "kind": "event",
+      "title": "Yeni Yıl Işıltısı ve Alışverişin Keyfi Erasta'da!",
+      "url": "https://erastafethiye.com/kampanyalar-etkinlikler/detay/etkinlik/yeni-yil-hediyelik-esya-festivali",
+      "sourcePage": "https://erastafethiye.com/kampanyalar-etkinlikler",
+      "description": "Yeni yılın heyecanı, birbirinden güzel hediyelikler ve alışveriş keyfi Erasta Fethiye'de seni bekliyor! Yeni yıl coşkusunu yaşamak ve sevdiklerine en güzel hediyeleri seçmek için Erasta'ya davetlisin.\nYeni yılın büyülü atmosferi Erasta Fethiye'de!\nBirbirinden özel hediyelik eşya stantları, sevdiklerin için hediye alternatifleri, keyifli alışveriş fırsatları ve lezzetli mola seçenekleriyle yeni yıl heyecanını Erasta'da yaşa.\nYeni yıl ruhunu doyasıya hissetmek, sevdiklerine en güzel hediyeleri seçmek ve alışverişin keyfini çıkarmak için seni Erasta Fethiye'ye bekliyoruz!\nYeni yılın mutluluğu ve ışıltısı Erasta'da seni bekliyor!",
+      "publishedAt": "2026-12-21",
+      "image": "https://veri.mally.tr/gorsel/bf21f4f970510c4b6836.webp",
+      "startsAt": "2026-12-18",
+      "endsAt": "2027-01-03",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "imageSource": "https://erastafethiye.com/uploads/general/481bc4a7-3b31-47fa-9172-90abf4070ebb.webp"
+    },
+    {
+      "id": "src-faa6dfaeea3c2ea907",
+      "mallId": "erasta-edirne",
+      "kind": "event",
+      "title": "Panda Organizasyon Yıl Başı Festivali",
+      "url": "https://erastaedirne.com/kampanyalar-etkinlikler/detay/etkinlik/panda-organizasyon",
+      "sourcePage": "https://erastaedirne.com/kampanyalar-etkinlikler",
+      "description": "Yeni yıla birbirinden güzel etkinliklerle giriyoruz\nYılın en özel zamanında birbirinden güzel etkinlikler ve gösteriler sizi bekliyor",
+      "publishedAt": "2026-12-21",
+      "image": "https://veri.mally.tr/gorsel/b1f990096af246c7f4de.webp",
+      "startsAt": "2026-12-11",
+      "endsAt": "2026-12-30",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://erastaedirne.com/uploads/general/a758a8c8-4be3-41a1-9094-607b5649c8bf.webp"
+    },
+    {
+      "id": "src-9b11a17801547b09e7",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Ejderha ve Prenses Çocuk Tiyatrosu MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/ejderha-ve-prenses-20270103",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 03 Ocak 2027 15:00, 31 Ocak 2027 15:00\nPeki, her ejderha korkutucu, her prenses kurtarılmayı bekleyen biri midir? Ya masallar bildiğimiz gibi değilse?",
+      "image": "https://veri.mally.tr/gorsel/6af48e55141c5ca3c610.webp",
+      "startsAt": "2027-01-03",
+      "endsAt": "2027-01-31",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik",
+        "cocuk-eglence"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/ejderha-ve-prenses-cocuk-tiyatrosu-moa-sahnede.png"
+    },
+    {
+      "id": "src-fda6a4b00016cd6ee5",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Doğaçlama Komedya Antre Komedi Gösterisi MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/dogaclama-komedya-antre-20261103",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 05 Ocak 2027 20:00, 19 Ocak 2027 20:00\nUzun Hikaye",
+      "image": "https://veri.mally.tr/gorsel/b56301c2d657f9499925.webp",
+      "startsAt": "2027-01-05",
+      "endsAt": "2027-01-19",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/dogaclama-komedya-antre-komedi-gosterisi-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-80b913e065ede85a9f",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Evdeki Yabancı Komedi Gösterisi MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/evdeki-yabanci-20261209",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 06 Ocak 2027 20:00, 13 Ocak 2027 20:00, 22 Ocak 2027 20:00\nBu evde herkesin anlatacak bir hikâyesi var!",
+      "image": "https://veri.mally.tr/gorsel/6ca99f93e6183d74ce1b.webp",
+      "startsAt": "2027-01-06",
+      "endsAt": "2027-01-22",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/evdeki-yabanci-komedi-gosterisi-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-48a56f11bc78ae705c",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Uyanış Komedi Gösterisi MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/uyanis-20261113",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 08 Ocak 2027 20:00\nAntre Sahne’den yeni komedi; Uyanış!",
+      "image": "https://veri.mally.tr/gorsel/de825ce5d5ec41642b71.webp",
+      "startsAt": "2027-01-08",
+      "endsAt": "2027-01-08",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/uyanis-komedi-gosterisi-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-c0dc57ca6cb4d7b167",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Şair Evlenmesi Komedi Gösterisi MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/sair-evlenmesi-20261108",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 10 Ocak 2027 18:00, 24 Ocak 2027 18:00\nTürk tiyatrosunun öncü eserlerinden Şair Evlenmesi, bu kez Antre Sahne’nin atölye oyuncuları tarafından sahneye taşınıyor!",
+      "image": "https://veri.mally.tr/gorsel/cad59652da5d41698221.webp",
+      "startsAt": "2027-01-10",
+      "endsAt": "2027-01-24",
+      "isPaid": true,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik",
+        "sanat-hobi"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/sair-evlenmesi-komedi-gosterisi-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-c7876bcc3917148d58",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Hansel ile Gretel'in Eğlenceli Hikayesi Çocuk Tiyatrosu MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/hansel-ile-gretelin-eglenceli-hikayesi-20270110",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 10 Ocak 2027 15:00\nHansel ve Gretel, ormanda sorumluluk ve görev bilincini keşfediyor.",
+      "image": "https://veri.mally.tr/gorsel/11322df1d2fc397f7b92.webp",
+      "startsAt": "2027-01-10",
+      "endsAt": "2027-01-10",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik",
+        "cocuk-eglence"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/hansel-ile-gretelin-eglenceli-hikayesi-cocuk-tiyatrosu-moa-sahnede-1.jpg"
+    },
+    {
+      "id": "src-51a2a0330736f514d3",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Pamuk Prenses ve Yedi Cüceler Çocuk Tiyatrosu MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/pamuk-prenses-ve-yedi-cuceler-20261115",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 17 Ocak 2027 15:00\nÜç kafadar masalcının yorumu ile macera dolu bir yolculuk bizleri bekliyor.",
+      "image": "https://veri.mally.tr/gorsel/6e2db9ffcce9c3589a9b.webp",
+      "startsAt": "2027-01-17",
+      "endsAt": "2027-01-17",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik",
+        "cocuk-eglence"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/pamuk-prenses-ve-yedi-cuceler-cocuk-tiyatrosu-moa-sahnede.png"
+    },
+    {
+      "id": "src-72930ae44fe5efb6ad",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Gizemli Bir Cinayet Tiyatro Oyunu MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/gizemli-bir-cinayet-20261120",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 12 Ocak 2027 20:00, 20 Ocak 2027 20:00\nŞüphelilerin geçmişlerini ve olayların görünmeyen bağlantılarını araştıran ikili; kendilerini giderek büyüyen bir gizemin içinde bulur.",
+      "image": "https://veri.mally.tr/gorsel/41bfe029ecd7a59f019e.webp",
+      "startsAt": "2027-01-12",
+      "endsAt": "2027-01-20",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/gizemli-bir-cinayet-tiyatro-oyunu-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-a4d916e4cf90ab0efa",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Espresso ve Eskiler Tiyatro Oyunu MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/espresso-ve-eskiler-20261105",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 07 Ocak 2027 20:00, 14 Ocak 2027 20:00, 21 Ocak 2027 20:00, 28 Ocak 2027 20:00\nBir çiftin, ikinci el eşyalarla dolu ve sadece espresso sunan nostaljik bir kafede geçen trajikomik hesaplaşması sizleri bekliyor.",
+      "image": "https://veri.mally.tr/gorsel/83715b137548c1e73216.webp",
+      "startsAt": "2027-01-07",
+      "endsAt": "2027-01-28",
+      "isPaid": true,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/espresso-ve-eskiler-tiyatro-oyunu-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-f59ce504527c32c0f4",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Şanslı Çocuk Tiyatrosu MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/sansli-20261206",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 24 Ocak 2027 15:00\nUzaklarda, bir yerlerde; dağların tepelerin ardında huzurlu bir şekilde yaşayan köylüler, Şanslı ile tanışırlar.",
+      "image": "https://veri.mally.tr/gorsel/cfc8eec56edeb55b91cc.webp",
+      "startsAt": "2027-01-24",
+      "endsAt": "2027-01-24",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik",
+        "cocuk-eglence"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/sansli-cocuk-tiyatrosu-moa-sahnede-1.jpg"
+    },
+    {
+      "id": "src-2055d924085e6e4807",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Şöhretli İşler Komedi Gösterisi MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/sohretli-isler-20261210",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 09 Ocak 2027 20:00, 16 Ocak 2027 20:00, 26 Ocak 2027 20:00\nŞöhret Dünyasının ışıltısına hazır mısınız?",
+      "image": "https://veri.mally.tr/gorsel/34a5c85a51a607e5edcc.webp",
+      "startsAt": "2027-01-09",
+      "endsAt": "2027-01-26",
+      "isPaid": true,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/sohretli-isler-komedi-gosterisi-moa-sahnede.jpg"
+    },
+    {
+      "id": "src-fbb61aae46f3b95945",
+      "mallId": "mall-of-antalya",
+      "kind": "event",
+      "title": "Bir İhtimal Daha Var Komedi Gösterisi MOA Sahne'de!",
+      "url": "https://www.mallofantalya.com.tr/TR/bir-ihtimal-daha-var-20261212",
+      "sourcePage": "https://www.mallofantalya.com.tr/TR/etkinlikler",
+      "description": "Gösterim: 15 Ocak 2027 20:00, 27 Ocak 2027 20:00\nÇünkü her hikâyenin anlatılmamış bir tarafı vardır!",
+      "image": "https://veri.mally.tr/gorsel/d93acfec412517d95541.webp",
+      "startsAt": "2027-01-15",
+      "endsAt": "2027-01-27",
+      "isPaid": true,
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://www.mallofantalya.com.tr/content/upload/images/large/bir-ihtimal-daha-var-tiyatro-oyunu-moa-sahnede.jpg"
     },
     {
       "id": "src-993a6990021962506a",
@@ -1099,8 +1668,8 @@
       "startsAt": "2026-12-26",
       "endsAt": "2026-12-31",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "cocuk-eglence",
         "muzik"
@@ -1118,8 +1687,8 @@
       "publishedAt": "2026-12-09",
       "image": "https://veri.mally.tr/gorsel/e74a37bc4b2c27b5e806.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://outletcenter.com.tr/wp-content/uploads/2026/12/31-aralik-2026-persembe-yilbasi-web.jpg",
       "imageSource": "https://outletcenter.com.tr/wp-content/uploads/2026/12/31-aralik-2026-persembe-yilbasi-web.jpg"
     },
@@ -1135,8 +1704,8 @@
       "startsAt": "2026-11-01",
       "endsAt": "2027-03-01",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://kentmeydani.com/wp-content/uploads/2026/10/33.png",
       "imageSource": "https://kentmeydani.com/wp-content/uploads/2026/10/33.png"
     },
@@ -1151,8 +1720,8 @@
       "image": "https://veri.mally.tr/gorsel/dcd1fa8ec366098316bb.webp",
       "publishedAt": "2026-12-03",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://www.flyinn.com.tr/resimler/orta/1080x1350socialpost_2448.jpg",
       "afisTarihi": [
         "2026-12-06",
@@ -1178,8 +1747,8 @@
       "startsAt": "2026-10-16",
       "endsAt": "2027-01-17",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://s3.gursoygrup.com.tr/venezia/resimler/etkinlik_ve_kampanyalar/slider_vespa.jpg",
       "afisTarihi": [
         "2026-10-16",
@@ -1201,8 +1770,8 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/b00385aeb6a50f46284c.webp",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "muzik",
         "sahne-etkinlik",
@@ -1219,13 +1788,13 @@
       "description": "YENİ YIL ŞANS ÇARKI KAMPANYASI\nKATILIM VE KUPON KULLANIM KOŞULLARI\n21 Aralık 2026 – 15 Ocak 2027\nKampanya hakkında\nMall of İstanbul App’e özel Yeni Yıl Şans Çarkı, 21 Aralık 2026 – 15 Ocak 2027 tarihleri arasında geçerlidir. Çarkı çevirerek kampanyaya katılan markalarda kullanabileceğiniz dijital indirim kuponu fırsatından yararlanabilirsiniz.\nKampanyaya nasıl katılırım?\nMall of İstanbul App’i indirip üyeliğinizi tamamlayın.\nKampanyaya 18 yaş ve üzeri üyeler katılabilir.\nÇarkı çevirmek için alışveriş yapmanız veya ücret ödemeniz gerekmez.\nKampanya süresince her üyenin yalnızca bir kez çarkı çevirme hakkı vardır.\nKuponlar markaların belirlediği adetlerle sınırlıdır. Kuponlar tükenirse yeni katılımlar durdurulur ve uygulama üzerinden bilgilendirme yapılır. Önceden edinilmiş kuponlar geçerlidir ve kullanılabilir.\nKatılımcı markalar ve indirim koşulları\nMarka\nMinimum alışveriş tutarı\nİndirim tutarı\nMarkaya özel koşullar\nBrandeyes\n10.000 TL\n2.000 TL\nYalnızca güneş gözlüklerinde; diğer kampanya ve indirimlerle birleştirilemez.\nZsa Zsa Zsu\n5.000 TL\n1.000 TL\nGenel kupon koşulları geçerlidir.\nPorland\n5.000 TL\n1.000 TL\nGenel kupon koşulları geçerlidir.\nZen Pırlanta\n10.000 TL\n2.000 TL\nGenel kupon koşulları geçerlidir.\nNeslihan Canpolat\n5.000 TL\n1.000 TL\nİndirimli ürünler hariçtir.\nAdidas\n10.000 TL\n2.000 TL\nGenel kupon koşulları geçerlidir.\nYargıcı\n10.000 TL\n2.000 TL\nGenel kupon koşulları geçerlidir.\nBeymen Beauty Studio (BBS)\n10.000 TL\n2.000 TL\nYalnızca kozmetik alışverişlerinde kullanılabilir. Diğer kampanyalarla birleştirilemez. Ürün stoklarıyla sınırlıdır.\nKuponumu nasıl kullanırım?\nÇarkı çevirdikten sonra size tanımlanan indirim kuponunu Mall of İstanbul App’teki “Kuponlarım” bölümünden görüntüleyebilirsiniz.\nKuponunuzu yalnızca üzerinde belirtilen markanın Mall of İstanbul mağazasında, kampanya koşullarına uygun tek bir alışverişinizde kullanabilirsiniz. Belirtilen indirim oranından yararlanabilmeniz için alışveriş tutarınızın, markanın belirlediği minimum alışveriş tutarına ulaşması gerekmektedir.\nÖdeme işlemi tamamlanmadan önce kupon kodunuzu mağaza kasasında gösterin. Her kupon tek kullanımlıktır.\nKuponlar, ilgili mağazanın çalışma saatleri içinde 15 Ocak 2027 dâhil kullanılabilir. Süresi dolan kuponlar kullanılamaz.\nKuponlar nakde çevrilemez, başkasına devredilemez, başka kuponla değiştirilemez ve geçmiş alışverişlerde kullanılamaz.\nMarkaların ürün, stok ve diğer kampanyalarla birleştirme koşullarını yukarıdaki tablodan inceleyebilirsiniz. İade ve değişim işlemlerinde ilgili mağazanın iade ve değişim koşulları ile yürürlükteki tüketici mevzuatı hükümleri geçerlidir.\nBilmeniz gerekenler\nSahte veya tekrarlanan üyelik, kuponun izinsiz çoğaltılması ya da uygulamanın kötüye kullanılması durumunda ilgili katılım ve kupon geçersiz sayılabilir.\nZorunlu teknik veya operasyonel durumlarda kampanya koşulları değişebilir, kampanya durdurulabilir veya sona erdirilebilir. Güncellemeler uygulama üzerinden duyurulur. Geçerli şekilde edinilmiş kuponlara ilişkin haklarınız korunur.\nKampanya koşullarını katılmadan önce uygulamada inceleyebilirsiniz. Kampanyaya katılım, reklam ve pazarlama izni veya ticari elektronik ileti onayı anlamına gelmez.\nKişisel verilerinizin nasıl işlendiğine ilişkin bilgilere Mall of İstanbul App’te yer alan aydınlatma metninden ulaşabilirsiniz.\nKampanyaya veya kupon kullanımına ilişkin sorularınız için Mall of İstanbul danışma birimine başvurabilir ya da 0212 801 10 00 numaralı hattı arayabilirsiniz.",
       "publishedAt": "2026-12-21",
       "startsAt": "2026-12-21",
-      "endsAt": "2027-01-15",
+      "endsAt": "2027-01-15T23:59:59",
       "title": "Yeni Yılda Şansın Hediyeye Dönüşsün",
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/63d57c83b62f1d288e2c.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/cd5cb3a5-7d5e-4ef5-8021-1b135b1c875f.jpeg?1797853966951?1797853966951",
       "afisTarihi": [
         "2027-01-15",
@@ -1244,8 +1813,8 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/55facbc6dbdf986e6056.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/d9567194-e8ab-41d6-b413-085dc69d2dd4.jpeg?1797229835540?1797229835540",
       "imageSource": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/d9567194-e8ab-41d6-b413-085dc69d2dd4.jpeg?1797229835540?1797229835540"
     },
@@ -1261,8 +1830,8 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/04ffc08aca4f84629ad0.webp",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/3e70f6d7-a487-415b-af67-bc913bc67a7c.jpeg?1796889443317?1796889443317",
       "imageSource": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/3e70f6d7-a487-415b-af67-bc913bc67a7c.jpeg?1796889443317?1796889443317"
     },
@@ -1277,8 +1846,8 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/fc5b975ec0c031370fac.webp",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/2b7ee455-0a38-4c34-91e8-074417d2fcaf.jpeg?1796805460035?1796805460035",
       "imageSource": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/2b7ee455-0a38-4c34-91e8-074417d2fcaf.jpeg?1796805460035?1796805460035"
     },
@@ -1294,8 +1863,8 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/149988da7114fa99b520.webp",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/cf107311-e6f5-4309-b708-73e4ce700dee.jpeg?1796642531675?1796642531675",
       "imageSource": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/cf107311-e6f5-4309-b708-73e4ce700dee.jpeg?1796642531675?1796642531675"
     },
@@ -1310,8 +1879,8 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/d91690826b3d707fecd4.webp",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/f12f2073-7668-4cb5-aabf-4f53352bab48.jpeg?1796019242458?1796019242458",
       "imageSource": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/f12f2073-7668-4cb5-aabf-4f53352bab48.jpeg?1796019242458?1796019242458"
     },
@@ -1326,15 +1895,15 @@
       "sourcePage": "https://www.mallofistanbul.com.tr/firsatlar",
       "image": "https://veri.mally.tr/gorsel/5dceee74682343da5d3f.webp",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/5c4485fd-11ef-47e3-88e4-3162a8b421e7.jpeg?1793371206356?1793371206356",
       "afisTarihi": [
         "2026-12-31",
         "2026-12-31"
       ],
       "opensAt": "2026-12-31",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "imageSource": "https://media.mallframe.com/mall-of-istanbul/images/promotion/promotion_listing_image_tr/main/5c4485fd-11ef-47e3-88e4-3162a8b421e7.jpeg?1793371206356?1793371206356"
     },
     {
@@ -1348,8 +1917,8 @@
       "sourcePage": "https://www.akmerkez.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/dd4fc406c1d0ff545cc5.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://akis-gyo.s3.eu-central-1.amazonaws.com/images/event/event_image/main/5a7d864e-60bb-4b7c-931d-a45f7c883b9d.jpeg?1797408744091?1797408744091",
       "afisTarihi": [
         "2026-12-05",
@@ -1370,8 +1939,8 @@
       "sourcePage": "https://www.akmerkez.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/70bf26a8d76a250c02aa.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://akis-gyo.s3.eu-central-1.amazonaws.com/images/event/event_image/main/1a1b291f-d54d-41ac-9a4e-64817fbc8dd2.jpeg?1797834424100?1797834424100",
       "afisTarihi": [
         "2026-12-17",
@@ -1392,8 +1961,8 @@
       "sourcePage": "https://www.vadistanbul.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/e6141b65182c3659812b.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/vadi-istanbul/images/event_image/BkDEUrIWXx-main.jpeg?1797834288042",
       "afisTarihi": [
         "2026-12-25",
@@ -1414,8 +1983,8 @@
       "sourcePage": "https://www.vadistanbul.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/1b0dd51b59c176e24e45.webp",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://media.mallframe.com/vadi-istanbul/images/event_image/B1rSDN_0Gl-main.jpeg?1794815805631",
       "afisTarihi": [
         "2026-11-20",
@@ -1442,8 +2011,8 @@
       "sourcePage": "https://www.watergarden.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/b421e032e7baaaf25a8e.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://citypartners.fra1.digitaloceanspaces.com/images/event/event_image_cover_tr/main/7dcd0cae-ef97-43ef-a054-74ebb9bedbed.jpeg?1797836653980?1797836653980"
     },
     {
@@ -1460,8 +2029,8 @@
       "sourcePage": "https://www.metropolistanbul.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/d200eec71640ad46efd3.webp",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://citypartners.fra1.digitaloceanspaces.com/images/event/event_image_cover_tr/main/b5867699-9d89-4bb8-8160-110c59fa2815.jpeg?1794826433454?1794826433454"
     },
     {
@@ -1476,29 +2045,10 @@
       "sourcePage": "https://www.metropolistanbul.com/firsatlarimiz",
       "image": "https://veri.mally.tr/gorsel/35b182113591c204da08.webp",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://citypartners.fra1.digitaloceanspaces.com/images/offer/offer_image_cover_tr/main/837dfd86-e175-4842-994c-ff5b025b2c3e.jpeg?1797231559699?1797231559699",
       "imageSource": "https://citypartners.fra1.digitaloceanspaces.com/images/offer/offer_image_cover_tr/main/837dfd86-e175-4842-994c-ff5b025b2c3e.jpeg?1797231559699?1797231559699"
-    },
-    {
-      "id": "dasdas-fazla-merak-quiz-night",
-      "mallId": "metropol-istanbul",
-      "kind": "event",
-      "isPaid": true,
-      "url": "https://www.dasdas.com.tr/event/fazla-merak-quiz-night",
-      "title": "Fazla Merak - Quiz Night",
-      "startsAt": "2026-12-23",
-      "endsAt": "2026-12-23",
-      "description": "DasDas Ataşehir / Alternatif Sahne · 20:30",
-      "image": "https://veri.mally.tr/gorsel/62939bfe2d1cf31715ac.webp",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "tags": [
-        "sahne-etkinlik"
-      ],
-      "imageSource": "https://firebasestorage.googleapis.com/v0/b/dasdas-demo-2.firebasestorage.app/o/media%2Fprocessed%2Fmedia-1796207655271-fazla-merak-quiz-night-etkinlik-hero-gorseli-600x600%2Fv1%2Fsharp-v1.2%2Fcontent-card%2F1796207655803-fazla-merak-quiz-night-etkinlik-hero-gorseli-600x600-_320w.jpg?alt=media&token=a5235fe7-aa3e-458d-9700-e147c8236423"
     },
     {
       "id": "dasdas-intihar-dukkani-yilbasi-ozel-gosterim",
@@ -1511,8 +2061,8 @@
       "endsAt": "2026-12-24",
       "description": "DasDas Ataşehir / Açık Sahne · 20:00",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ]
@@ -1528,8 +2078,8 @@
       "endsAt": "2026-12-26",
       "description": "DasDas Ataşehir / Alternatif Sahne · 19:00",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ]
@@ -1546,8 +2096,8 @@
       "description": "DasDas Ataşehir / Sahne · 20:30",
       "image": "https://veri.mally.tr/gorsel/1c6ecb580714490d43b3.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -1565,8 +2115,8 @@
       "description": "DasDas Ataşehir / Alternatif Sahne · 13:00",
       "image": "https://veri.mally.tr/gorsel/6622b9d19769e101dbba.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sanat-hobi",
         "sahne-etkinlik"
@@ -1585,8 +2135,8 @@
       "description": "DasDas Ataşehir / Açık Sahne · 18:00",
       "image": "https://veri.mally.tr/gorsel/2ab3f300da894dd1c1e1.webp",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -1604,8 +2154,8 @@
       "description": "DasDas Ataşehir / Alternatif Sahne · 21:00",
       "image": "https://veri.mally.tr/gorsel/df98e41d0c4e9853c409.webp",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -1623,12 +2173,31 @@
       "description": "DasDas Ataşehir / Açık Sahne · 20:00",
       "image": "https://veri.mally.tr/gorsel/c8505b82a42846635478.webp",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
       "imageSource": "https://firebasestorage.googleapis.com/v0/b/dasdas-demo-2.firebasestorage.app/o/media%2Fprocessed%2Fmedia-1791192075415-keske-600x600%2Fv1%2Fsharp-v1.2%2Fhero-desktop%2F1791192076041-keske-600x600_600w.jpg?alt=media&token=0236d723-2297-476a-9555-6e932ac27327"
+    },
+    {
+      "id": "dasdas-aksak-deliryum",
+      "mallId": "metropol-istanbul",
+      "kind": "event",
+      "isPaid": true,
+      "url": "https://www.dasdas.com.tr/event/aksak-deliryum",
+      "title": "Aksak Deliryum",
+      "startsAt": "2027-01-07",
+      "endsAt": "2027-01-07",
+      "description": "DasDas Ataşehir / Açık Sahne · 20:00",
+      "image": "https://veri.mally.tr/gorsel/e22b7c5c2d9078ca2099.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sahne-etkinlik"
+      ],
+      "imageSource": "https://firebasestorage.googleapis.com/v0/b/dasdas-demo-2.firebasestorage.app/o/media%2Fprocessed%2Fmedia-1795109279163-aksak-deliryum-etkinlik-hero-gorseli-600x600%2Fv1%2Fsharp-v1.2%2Fcontent-card%2F1795109280589-aksak-deliryum-etkinlik-hero-gorseli-600x600-_320w.jpg?alt=media&token=c7b3fa04-a6b6-4ebe-8d16-4abe90ee12dd"
     },
     {
       "id": "word-kart-kampanyasi",
@@ -1644,8 +2213,8 @@
       "sourcePage": "https://www.kanyon.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/fb776a2ca420309d6c95.webp",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://kanyon.fra1.digitaloceanspaces.com/images/event/event_kanyon_list_image_tr/main/2851e44b-fce9-44c8-b5ef-fe333f8062a9.webp?1796973433330?1796973433330"
     },
     {
@@ -1662,8 +2231,8 @@
       "sourcePage": "https://www.kanyon.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/d10a38a992232f2d5624.webp",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://kanyon.fra1.digitaloceanspaces.com/images/event/event_kanyon_list_image_tr/main/83492ca8-cf98-4593-8b39-4e4a4eb45e16.webp?1797246828200?1797246828201"
     },
     {
@@ -1680,8 +2249,8 @@
       "sourcePage": "https://www.kanyon.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/4ac52d97c27a52088dd8.webp",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sanat-hobi",
         "muzik"
@@ -1702,8 +2271,8 @@
       "sourcePage": "https://www.kanyon.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/93abfe8d4a36aa60951d.webp",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://kanyon.fra1.digitaloceanspaces.com/images/event/event_kanyon_list_image_tr/main/255a73ac-0fd9-46e8-a55f-6a788d8ad6c2.webp?1796278968397?1796278968397"
     },
     {
@@ -1720,8 +2289,8 @@
       "sourcePage": "https://www.kanyon.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/e8a700bf5faf8424a2e2.webp",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://kanyon.fra1.digitaloceanspaces.com/images/event/event_kanyon_list_image_tr/main/865b4f96-4a42-4b4a-b0d4-2e177a6ab321.webp?1796128850465?1796128850465"
     },
     {
@@ -1738,8 +2307,8 @@
       "sourcePage": "https://istanbulcevahir.com/etkinlikler/",
       "image": "https://veri.mally.tr/gorsel/70f9b497b00bb9a7f0f0.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -1754,8 +2323,8 @@
       "title": "Vialand AVM Garaj Günleri",
       "image": "https://veri.mally.tr/gorsel/1484957769c42ade718d.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://trs3.cloudspark.com.tr/online/img/mall-page/events-campaigns-pages/garaj-gunleri-1000x1000-151226.jpeg?w=750&q=100",
       "afisTarihi": [
         "2026-12-19",
@@ -1774,8 +2343,8 @@
       "title": "iPhone Duo, iPhone 18 Pro Max ve PlayStation 5 Çekilişi!",
       "image": "https://veri.mally.tr/gorsel/cab21bae489ed54afcb3.webp",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://trs3.cloudspark.com.tr/online/img/mall-page/events-campaigns-pages/yilbasi-campaign-1000x1000-301126.jpeg?w=750&q=100",
       "afisTarihi": [
         "2026-12-01",
@@ -1799,14 +2368,51 @@
       "sourcePage": "https://forumistanbul.com.tr/etkinlik-firsat",
       "image": "https://veri.mally.tr/gorsel/ced99be262cbf055526f.webp",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "muzik",
         "cocuk-eglence",
         "sahne-etkinlik"
       ],
       "imageSource": "https://forum-one.knscdn.com/images/event/event_image/main/a725b652-30de-4129-b00e-d3a59dd07325.jpeg?1795186948303?1795186948303"
+    },
+    {
+      "id": "yuz-boyama-glitter-etkinligi",
+      "mallId": "first-avenue",
+      "kind": "event",
+      "isPaid": false,
+      "url": "https://www.firstavenue.com.tr/etkinlik-detay-sayfasi/yuz-boyama-glitter-etkinligi",
+      "endsAt": "2026-12-31",
+      "title": "Yüz Boyama Glitter Etkinliği",
+      "sourcePage": "https://www.firstavenue.com.tr/etkinlikler",
+      "image": "https://veri.mally.tr/gorsel/0ee00d210453aa87cdb0.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sanat-hobi",
+        "cocuk-eglence"
+      ],
+      "imageSource": "https://www.firstavenue.com.tr/img/f/73da3f4ae8c64377bfcfcde6f5ecda53/yuz-boyama-glitter-etkinligi.jpg?f=auto&v=3"
+    },
+    {
+      "id": "gezici-akordeon-ve-gitar-dinletisi",
+      "mallId": "first-avenue",
+      "kind": "event",
+      "isPaid": false,
+      "url": "https://www.firstavenue.com.tr/etkinlik-detay-sayfasi/gezici-akordeon-ve-gitar-dinletisi",
+      "endsAt": "2026-12-31",
+      "title": "Gezici Akordeon ve Gitar Dinletisi",
+      "sourcePage": "https://www.firstavenue.com.tr/etkinlikler",
+      "image": "https://veri.mally.tr/gorsel/cd3a3d5f92ebf3dac5c8.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "muzik"
+      ],
+      "imageSource": "https://www.firstavenue.com.tr/img/f/fde581ccf19f40c68bbc044f37cc5eca/gezici-akordeon-ve-gitar-dinletisi.jpg?f=auto&v=3"
     },
     {
       "id": "yeni-yil-heyecani-first-avenue-de-2026",
@@ -1819,9 +2425,57 @@
       "sourcePage": "https://www.firstavenue.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/8e163b44596f99a32a77.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.firstavenue.com.tr/img/f/b81deff83b704e4f95a34f3d7a7e6e84/2-yeni-yil-heyecani-first-avenue-de-2026.jpg?f=auto&v=3"
+    },
+    {
+      "id": "kar-kuresi-atolyesi",
+      "mallId": "first-avenue",
+      "kind": "event",
+      "isPaid": false,
+      "url": "https://www.firstavenue.com.tr/etkinlik-detay-sayfasi/kar-kuresi-atolyesi",
+      "endsAt": "2026-12-27",
+      "title": "Kar Küresi Atölyesi",
+      "sourcePage": "https://www.firstavenue.com.tr/etkinlikler",
+      "image": "https://veri.mally.tr/gorsel/ec0076ca5daeb491b18b.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sanat-hobi"
+      ],
+      "imageSource": "https://www.firstavenue.com.tr/img/f/f349673cff7f40b98231b3b3158cad00/kar-kuresi-atolyesi.jpg?f=auto&v=3"
+    },
+    {
+      "id": "elf-bandosu",
+      "mallId": "first-avenue",
+      "kind": "event",
+      "isPaid": false,
+      "url": "https://www.firstavenue.com.tr/etkinlik-detay-sayfasi/elf-bandosu",
+      "endsAt": "2026-12-26",
+      "title": "Elf Bandosu",
+      "sourcePage": "https://www.firstavenue.com.tr/etkinlikler",
+      "image": "https://veri.mally.tr/gorsel/94ca7a1231251f7ad287.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "imageSource": "https://www.firstavenue.com.tr/img/f/8447adb83bf94440919ea2ea79c8a9e6/elf-bandosu.jpg?f=auto&v=3"
+    },
+    {
+      "id": "bubble-head-fotograf-etkinligi",
+      "mallId": "first-avenue",
+      "kind": "event",
+      "isPaid": false,
+      "url": "https://www.firstavenue.com.tr/etkinlik-detay-sayfasi/bubble-head-fotograf-etkinligi",
+      "endsAt": "2026-12-26",
+      "title": "Bubble Head Fotoğraf Etkinliği",
+      "sourcePage": "https://www.firstavenue.com.tr/etkinlikler",
+      "image": "https://veri.mally.tr/gorsel/7e7834c31099212ec802.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "imageSource": "https://www.firstavenue.com.tr/img/f/16d38fa7ef3f4f869bc7b650ac0c0fd6/bubble-head-fotograf-etkinligi.jpg?f=auto&v=3"
     },
     {
       "id": "tum-rustic-tabaklarda-4-al-3-ode-evidea",
@@ -1833,9 +2487,9 @@
       "sourcePage": "https://www.firstavenue.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/e832c1c3203764913b66.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "endsAt": "2027-01-29",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "endsAt": "2027-01-29T23:59:59",
       "imageSource": "https://www.firstavenue.com.tr/img/f/e8736e9078224e38b834fa32607e33a2/2-tum-rustic-tabaklarda-4-al-3-ode.jpg?f=auto&v=3"
     },
     {
@@ -1848,9 +2502,9 @@
       "sourcePage": "https://www.firstavenue.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/d51ccf661a049eab0290.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "endsAt": "2027-01-05",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "endsAt": "2027-01-05T23:59:59",
       "imageSource": "https://www.firstavenue.com.tr/img/f/0c004799cd334f948d4046c2bf69256f/2-sezon-ortasi-indirimi-love-my-body.jpg?f=auto&v=3"
     },
     {
@@ -1863,9 +2517,9 @@
       "sourcePage": "https://www.firstavenue.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/d51ccf661a049eab0290.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "endsAt": "2027-01-04",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "endsAt": "2027-01-04T23:59:59",
       "imageSource": "https://www.firstavenue.com.tr/img/f/0c004799cd334f948d4046c2bf69256f/2-sezon-ortasi-indirimi-love-my-body.jpg?f=auto&v=3"
     },
     {
@@ -1878,9 +2532,9 @@
       "sourcePage": "https://www.firstavenue.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/fdf6426d00628dd96f8a.webp",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "endsAt": "2027-01-04",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "endsAt": "2027-01-04T23:59:59",
       "imageSource": "https://www.firstavenue.com.tr/img/f/f41290e157b949eb9ad16794d979819b/2-secili-pastacilik-gereclerinde-25e-varan-indirim-evidea.jpg?f=auto&v=3"
     },
     {
@@ -1896,8 +2550,8 @@
       "sourcePage": "https://www.istmarinaavm.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/750381e9792493b54ed1.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.istmarinaavm.com/storage/activity/premium-markali-garaj-gunleri.jpg"
     },
     {
@@ -1913,8 +2567,8 @@
       "sourcePage": "https://www.zorlucenter.com.tr/avm/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/01f5a35985947e09ba86.webp",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -1933,8 +2587,8 @@
       "sourcePage": "https://www.zorlucenter.com.tr/avm/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/07809d0a881d48bbd614.webp",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik",
         "muzik"
@@ -1954,8 +2608,8 @@
       "sourcePage": "https://www.zorlucenter.com.tr/avm/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/decbfe85ef2b8490396b.webp",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "oyuncak",
         "sanat-hobi"
@@ -1975,8 +2629,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/0ef1933b1f498560043a.webp",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik",
         "muzik"
@@ -1996,8 +2650,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/20fac4a21a76dfe8f737.webp",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -2016,8 +2670,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/c6906196ceb070415a93.webp",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "cocuk-eglence"
       ],
@@ -2036,8 +2690,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/9c57428c4f5acc8fe014.webp",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/1f78e99b-304b-49f7-ab1c-cae1c2bccb5b"
     },
     {
@@ -2053,8 +2707,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/08662b4425de7c05ff79.webp",
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/4121f186-9d3d-4b5f-a957-379308c8b165"
     },
     {
@@ -2070,8 +2724,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/1d0203fd96f23c0cd293.webp",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "muzik",
         "sahne-etkinlik"
@@ -2083,16 +2737,16 @@
       "mallId": "zorlu-center",
       "kind": "event",
       "isPaid": true,
-      "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=5682d13c-a885-4b1d-aebd-55a7597fc282",
+      "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-vol-2?p=cf0e6521-2095-478a-833c-c5aad4719681",
       "description": "Yeni yıl ruhu Dear New Year Vol.2 ile Zorlu PSM’ye dönüyor!",
-      "startsAt": "2026-12-23",
+      "startsAt": "2026-12-24",
       "endsAt": "2026-12-30",
       "title": "DEAR NEW YEAR VOL. 2",
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/3dbbffeb0b0696000473.webp",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/63d3a3f3-6ce1-414f-a065-26b9ba52ebab"
     },
     {
@@ -2100,34 +2754,17 @@
       "mallId": "zorlu-center",
       "kind": "event",
       "isPaid": true,
-      "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-konuralp?p=0cca8024-459b-499c-912a-ac7264957c22",
+      "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-konuralp?p=6986976a-5bc3-4090-9794-afa9572ca697",
       "description": "4–30 Aralık tarihleri arasında Zorlu PSM ve Hybrid iş birliğiyle, Modundayız katkılarıyla Zorlu PSM’de gerçekleşecek Dear New Year Vol.2, yeni yıl ruhunu birbirinden renkli etkinlikler ve keyifli deneyimlerle bir araya getiriyor!",
-      "startsAt": "2026-12-23",
+      "startsAt": "2026-12-24",
       "endsAt": "2026-12-30",
       "title": "DEAR NEW YEAR: KONURALP",
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/0494c7e12e8b5ddefe08.webp",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/1b6a538e-33b4-4f4c-90c5-ba87a88a6f5a"
-    },
-    {
-      "id": "ibrahim-selim-ile-foton-gitti",
-      "mallId": "zorlu-center",
-      "kind": "event",
-      "isPaid": true,
-      "url": "https://www.zorlupsm.com/etkinlikler/ibrahim-selim-ile-foton-gitti?p=515c2cc7-064d-4517-8468-beb8226708c3",
-      "description": "﻿İbrahim Selim ile Foton Gitti, Zorlu PSM touché by N Kolay’da seyirciyle buluşuyor!",
-      "startsAt": "2026-12-23",
-      "endsAt": "2026-12-23",
-      "title": "İBRAHİM SELİM İLE FOTON GİTTİ",
-      "sourcePage": "https://www.zorlupsm.com/",
-      "image": "https://veri.mally.tr/gorsel/98914caa537e42ec9a13.webp",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/ad57c5c1-90bb-4cc5-af95-44dab41276a7"
     },
     {
       "id": "the-nutcracker-findikkiran-balesi-state-ballet-of-georgia",
@@ -2142,8 +2779,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/9065f312a8323a80cd55.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "muzik",
         "sahne-etkinlik"
@@ -2163,8 +2800,8 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/0c79ea64339e085420b4.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/9109d88f-dcad-4b7d-a441-9f3a284eb217"
     },
     {
@@ -2180,12 +2817,32 @@
       "sourcePage": "https://www.zorlupsm.com/",
       "image": "https://veri.mally.tr/gorsel/c1302bfca99cd3a4d2b4.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
       "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/49a73fae-fe48-4cf4-bfe2-3a71056524c5"
+    },
+    {
+      "id": "keshe-atelier-ile-taki-tasarim-atolyesi",
+      "mallId": "zorlu-center",
+      "kind": "event",
+      "isPaid": true,
+      "url": "https://www.zorlupsm.com/etkinlikler/keshe-atelier-ile-taki-tasarim-atolyesi?p=09078efd-abb8-49b6-acb5-61ff255d7f6d",
+      "description": "Kendi takını tasarla, atölyeden takıp çık! ✨",
+      "startsAt": "2026-12-25",
+      "endsAt": "2026-12-25",
+      "title": "KESHE ATELIER İLE TAKI TASARIM ATÖLYESİ",
+      "sourcePage": "https://www.zorlupsm.com/",
+      "image": "https://veri.mally.tr/gorsel/f90037aaae6bfaaf5a46.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sanat-hobi"
+      ],
+      "imageSource": "https://www.zorlupsm.com/medium/Activity/Image/d9def9ab-f28b-4fd5-b006-6d61d487baf1"
     },
     {
       "id": "source-abe31782e643e3fa65",
@@ -2197,8 +2854,8 @@
       "sourcePage": "https://www.viaport.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/aa0ee5ecdbde8664cf80.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://kampanya.viaportmarina.com/media/campaigns/web/ac8eb16a-2343-4169-9981-fe913f06b46d.webp",
       "imageSource": "https://kampanya.viaportmarina.com/media/campaigns/web/ac8eb16a-2343-4169-9981-fe913f06b46d.webp"
     },
@@ -2212,15 +2869,15 @@
       "sourcePage": "https://www.viaport.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/c0ab3a650828746ee63b.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://kampanya.viaportmarina.com/media/campaigns/web/4ba7e16b-1b6d-401c-b742-7c3fb58c59dd.webp",
       "afisTarihi": [
         "2026-12-18",
         "2027-01-10"
       ],
       "startsAt": "2026-12-18",
-      "endsAt": "2027-01-10",
+      "endsAt": "2027-01-10T23:59:59",
       "imageSource": "https://kampanya.viaportmarina.com/media/campaigns/web/4ba7e16b-1b6d-401c-b742-7c3fb58c59dd.webp"
     },
     {
@@ -2233,31 +2890,10 @@
       "sourcePage": "https://www.viaport.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/ce1fbb82e8da18bebade.webp",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://kampanya.viaportmarina.com/media/campaigns/web/6ac40f20-2dc0-4c4e-90ca-069c5af66c7d.webp",
       "imageSource": "https://kampanya.viaportmarina.com/media/campaigns/web/6ac40f20-2dc0-4c4e-90ca-069c5af66c7d.webp"
-    },
-    {
-      "id": "source-1798f61414504f2074",
-      "mallId": "viaport-asia",
-      "kind": "discount",
-      "title": "GANT kampanyası",
-      "url": "https://www.viaport.com.tr/kampanyalar",
-      "isPaid": false,
-      "sourcePage": "https://www.viaport.com.tr/kampanyalar",
-      "image": "https://veri.mally.tr/gorsel/a968256e342dce41650c.webp",
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
-      "afisOkundu": "https://kampanya.viaportmarina.com/media/campaigns/web/f59c666f-2fd2-4220-a280-70ab76a479a1.webp",
-      "afisTarihi": [
-        "2026-12-07",
-        "2027-02-28"
-      ],
-      "startsAt": "2026-12-07",
-      "endsAt": "2027-02-28",
-      "imageSource": "https://kampanya.viaportmarina.com/media/campaigns/web/f59c666f-2fd2-4220-a280-70ab76a479a1.webp"
     },
     {
       "id": "forum-wishland-ile-yeni-yilin-buyusu-basliyor",
@@ -2272,9 +2908,52 @@
       "sourcePage": "https://www.marmaraforum.com.tr/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/4281f52b616bb7912595.webp",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://www.marmaraforum.com.tr/Images/Photos/10a458f8-15ee-4310-be21-246bfe1f3ee2.jpg?v=aJJ8yqcpDzpYY-fVoqiNiLVxcM5JNNqIT-1-BZQOcHs"
+    },
+    {
+      "id": "toyzz-shopta-buyuk-firsat",
+      "mallId": "marmara-forum",
+      "kind": "discount",
+      "isPaid": false,
+      "url": "https://www.marmaraforum.com.tr/kampanyalar/kampanya/69/toyzz-shopta-buyuk-firsat/",
+      "description": "TOYZZ SHOP'TA BÜYÜK KAMPANYA TÜM ÜRÜNLERDE GEÇERLİ 2000 TL VE ÜZERİ ALIŞVERİŞLERDE 500 TL, 3000 TL VE ÜZERİ ALIŞVERİŞLERDE 1000 TL DEĞERİNDE HEDİYE ÇEKİ KAMPANYASI TOYZZ SHOP'TA. HEDİYE ÇEKLERİ 3 OCAK 2027 TARİHİNE KADAR KAZANILDIKLARI MAĞAZADA VE YALNIZCA O MAĞAZADAKİ TÜM ÜRÜNLERDE GEÇERLİDİR",
+      "endsAt": "2027-01-03T23:59:59",
+      "title": "TOYZZ SHOP'TA BÜYÜK FIRSAT!",
+      "sourcePage": "https://www.marmaraforum.com.tr/kampanyalar",
+      "image": "https://veri.mally.tr/gorsel/32e9f362923bd714b2d2.webp",
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "afisOkundu": "https://www.marmaraforum.com.tr/Images/Photos/fd6a3296-58ae-4c56-8113-21306f50911a.jpg?v=hI69DPpxoqF4SVtBLyY56me0R1DDcIChymh6GuFT6lg",
+      "afisTarihi": [
+        "2027-01-03",
+        "2027-01-03"
+      ],
+      "imageSource": "https://www.marmaraforum.com.tr/Images/Photos/fd6a3296-58ae-4c56-8113-21306f50911a.jpg?v=hI69DPpxoqF4SVtBLyY56me0R1DDcIChymh6GuFT6lg"
+    },
+    {
+      "id": "lacosteda-25-indirim",
+      "mallId": "marmara-forum",
+      "kind": "discount",
+      "isPaid": false,
+      "url": "https://www.marmaraforum.com.tr/kampanyalar/kampanya/68/lacosteda-25-indirim/",
+      "description": "Seçili ürünlerde %25 NET indirim.\nİndirim,seçili ürünlerde 18.12.2026-31.12.2027 tarihleri arasında geçerlidir.",
+      "startsAt": "2026-12-18",
+      "endsAt": "2027-01-31T23:59:59",
+      "title": "LACOSTE'DA %25 İNDİRİM!",
+      "sourcePage": "https://www.marmaraforum.com.tr/kampanyalar",
+      "image": "https://veri.mally.tr/gorsel/841d3e9469788e09a7bf.webp",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "afisOkundu": "https://www.marmaraforum.com.tr/Images/Photos/cf228895-d4db-4529-ab80-6a5fbe9702a5.jpg?v=kQ0UlFpm9g7FLfVJxpdjGoALuO-jtOUOaok3Naml_RQ",
+      "afisTarihi": [
+        "2026-12-18",
+        "2027-01-31"
+      ],
+      "imageSource": "https://www.marmaraforum.com.tr/Images/Photos/cf228895-d4db-4529-ab80-6a5fbe9702a5.jpg?v=kQ0UlFpm9g7FLfVJxpdjGoALuO-jtOUOaok3Naml_RQ"
     },
     {
       "id": "saatvesaatte-yeni-yil-firsatlari-basladi",
@@ -2287,8 +2966,8 @@
       "sourcePage": "https://www.marmaraforum.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/44ad8b9075435f4d0294.webp",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://www.marmaraforum.com.tr/Images/Photos/da4033f1-df3e-4b62-b45e-32f73a5fc3ef.JPG?v=dYaaqm76rzNNaa7QdgqTWz-uHX0UoFBphN5yeb3RxXM",
       "imageSource": "https://www.marmaraforum.com.tr/Images/Photos/da4033f1-df3e-4b62-b45e-32f73a5fc3ef.JPG?v=dYaaqm76rzNNaa7QdgqTWz-uHX0UoFBphN5yeb3RxXM"
     },
@@ -2300,13 +2979,13 @@
       "url": "https://www.marmaraforum.com.tr/kampanyalar/kampanya/59/kipde-40-indirim/",
       "description": "Bu kampanya 5 Kasım - 31 Aralık 2026 tarihleri arasında KİP mağazalarında KİP markalı 2 ve üzeri takım elbise, ceket, dış giyim alışverişlerinde geçerlidir. KİP mağazalarında uygulanan diğer indirim, kampanya, hediye çeki uygulamaları ile birleştirilemez. Kip değişiklik yapma hakkını saklı tutar.",
       "startsAt": "2026-11-05",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "title": "KIP'de %40 İNDİRİM!",
       "sourcePage": "https://www.marmaraforum.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/d7158ed851aaab9b6302.webp",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://www.marmaraforum.com.tr/Images/Photos/55439fa7-a8fb-4c67-89fb-f649ff06e389.jpg?v=MOo0eOmTrTGlH66TPEum2DPtqB0jCEls_4zdl9muNfw",
       "afisTarihi": [
         "2026-11-05",
@@ -2325,8 +3004,8 @@
       "sourcePage": "https://www.marmaraforum.com.tr/kampanyalar",
       "image": "https://veri.mally.tr/gorsel/5e1749b2ef28a48945a4.webp",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://www.marmaraforum.com.tr/Images/Photos/2ae6d675-4321-433f-8c31-14597c60e5ce.jpeg?v=oRZzAKvskil2GPw1CiP2lTu5QwA0Vo6pRulDGO0uNlY",
       "imageSource": "https://www.marmaraforum.com.tr/Images/Photos/2ae6d675-4321-433f-8c31-14597c60e5ce.jpeg?v=oRZzAKvskil2GPw1CiP2lTu5QwA0Vo6pRulDGO0uNlY"
     },
@@ -2343,8 +3022,8 @@
       "sourcePage": "https://anatolium-marmara.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/97439c7f136b6e21a01c.webp",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "muzik",
         "sahne-etkinlik"
@@ -2364,8 +3043,8 @@
       "sourcePage": "https://anatolium-marmara.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/7fd1999779ce367c49e9.webp",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://anatolium-marmara.com/uploads/etkinlik/dijital_1080-1350_poxt.jpg"
     },
     {
@@ -2381,8 +3060,8 @@
       "sourcePage": "https://anatolium-marmara.com/etkinlikler",
       "image": "https://veri.mally.tr/gorsel/eaf30ffc0160890688fa.webp",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://anatolium-marmara.com/uploads/etkinlik/1080x1350_(post).jpg"
     },
     {
@@ -2396,8 +3075,8 @@
       "description": "Her Pazartesi ve Çarşamba Neomarin Cinema'da biletler 160₺",
       "image": "https://veri.mally.tr/gorsel/6a09f9048c2a0dcb1281.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/mrmz0xzhak14h7.png",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/mrmz0xzhak14h7.png"
     },
@@ -2412,8 +3091,8 @@
       "description": "Gülümseten Cuma: Karışık düzine doughnut 840 TL. Cuma günleri, kampanyaya katılan mağazalarda geçerlidir.",
       "image": "https://veri.mally.tr/gorsel/6289f07f5f977a51dd74.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/krispy-kreme-gulumseten-cuma.jpeg",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/krispy-kreme-gulumseten-cuma.jpeg"
     },
@@ -2428,8 +3107,8 @@
       "description": "Jean gruplarında 1 alana 2.'si %20 indirim.",
       "image": "https://veri.mally.tr/gorsel/4c3fb05c46888015114f.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/ltb-ikinci-20.jpeg",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/ltb-ikinci-20.jpeg"
     },
@@ -2444,8 +3123,8 @@
       "description": "Vücut ve saç koleksiyonunda 3 al 2 öde. Seçili ürünlerde geçerli, stoklarla sınırlıdır.",
       "image": "https://veri.mally.tr/gorsel/389f3b726969a3a4c78b.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/mad-3al2ode.jpeg",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/mad-3al2ode.jpeg"
     },
@@ -2460,8 +3139,8 @@
       "description": "S23 Pro Max 512 GB ve S19 Max Pro S Edge'de 1 alana 1 bedava. 10.000 TL üzeri alışverişte, 12 ay %0 faiz.",
       "image": "https://veri.mally.tr/gorsel/7affbd864b4eb591f35c.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/reeder-1alana1bedava.jpeg",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/reeder-1alana1bedava.jpeg"
     },
@@ -2476,8 +3155,8 @@
       "description": "Sandviç veya kruvasan siparişine çay ya da filtre kahve hediye. Her gün 14.00'a kadar geçerli.",
       "image": "https://veri.mally.tr/gorsel/0242fb9655bc70411b0e.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/theco-yiyecek.jpeg",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/theco-yiyecek.jpeg"
     },
@@ -2492,8 +3171,8 @@
       "description": "Tüm ürünlerde ikincisi %50 indirimli.",
       "image": "https://veri.mally.tr/gorsel/1eb852fea4ff8cbf2930.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/mad-yuzde-elli.png",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/mad-yuzde-elli.png"
     },
@@ -2508,8 +3187,8 @@
       "description": "Bahçe günleri: Tüm bahçe ürünlerinde %50'ye varan indirim.",
       "image": "https://veri.mally.tr/gorsel/7957c10c0827bb3d472a.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/jysk-kampanya.png",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/jysk-kampanya.png"
     },
@@ -2524,8 +3203,8 @@
       "description": "Sebo Active Clear gözenek sıkılaştırıcı arındırıcı tonik özel deneme fiyatı 419,90 TL.",
       "image": "https://veri.mally.tr/gorsel/1d3256f2d12cb1e9a711.webp",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/yvesrocher.png",
       "imageSource": "https://storage.googleapis.com/metalsac-neomarin-assets/neomarin/campaigns/yvesrocher.png"
     },
@@ -2539,15 +3218,15 @@
       "sourcePage": "https://pelicanmall.com.tr/kampanyalar.php",
       "image": "https://veri.mally.tr/gorsel/f1515618ac14609bc819.webp",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "afisOkundu": "https://pelicanmall.com.tr/admin/upload/1864-1080x1080.png",
       "afisTarihi": [
         "2026-11-01",
         "2026-12-31"
       ],
       "startsAt": "2026-11-01",
-      "endsAt": "2026-12-31",
+      "endsAt": "2026-12-31T23:59:59",
       "imageSource": "https://pelicanmall.com.tr/admin/upload/1864-1080x1080.png"
     },
     {
@@ -2563,8 +3242,8 @@
       "endsAt": "2027-01-10",
       "description": "Cadde Katı - Merkez Meydan",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sahne-etkinlik"
       ],
@@ -2583,8 +3262,8 @@
       "endsAt": "2026-12-27",
       "description": "Oyun Arenası: Boyner Önü - Görev Alanı 1: Sephora Karşı Koridor - Görev Alanı 2: Shark Ninja Karşısı",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "imageSource": "https://istanbulalisverismerkezi.com/Image/Proxy?url=api%2Ffileupload%2Ffile-upload%2Fget-file%2F514b42ea-075b-448f-a5b2-4dd46efd7aed"
     },
     {
@@ -2600,12 +3279,32 @@
       "endsAt": "2027-01-24",
       "description": "Zemin Kat - Greyder Önü",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-23T11:44:35+00:00",
-      "lastCheckedAt": "2026-12-23T11:44:35+00:00",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
       "tags": [
         "sanat-hobi"
       ],
       "imageSource": "https://istanbulalisverismerkezi.com/Image/Proxy?url=api%2Ffileupload%2Ffile-upload%2Fget-file%2F0db12506-a5e8-409e-ac32-ad526430b04c"
+    },
+    {
+      "id": "source-bfd69317a12a46c77f",
+      "mallId": "istanbul-avm",
+      "kind": "event",
+      "title": "İstanbul ile Konuşuyorum Dijital Sergisi",
+      "url": "https://istanbulalisverismerkezi.com/etkinlik/istanbul-ile-konusuyorum",
+      "isPaid": false,
+      "sourcePage": "https://istanbulalisverismerkezi.com/etkinlikler?lang=tr",
+      "image": "https://veri.mally.tr/gorsel/48f42ea3ae268f2473c3.webp",
+      "startsAt": "2026-10-21",
+      "endsAt": "2026-12-28",
+      "description": "Cadde Katı - Stefanel Yanı",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-12-24T11:41:05+00:00",
+      "lastCheckedAt": "2026-12-24T11:41:05+00:00",
+      "tags": [
+        "sanat-hobi"
+      ],
+      "imageSource": "https://istanbulalisverismerkezi.com/Image/Proxy?url=api%2Ffileupload%2Ffile-upload%2Fget-file%2F726be302-8f02-4a6c-963f-3359b2b22e07"
     }
   ]
 }
