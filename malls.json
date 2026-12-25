@@ -1483,6 +1483,54 @@
         "lng": 34.58956
       },
       "logo": "assets/mall_logos/forum-mersin.png"
+    },
+    {
+      "id": "forum-kayseri",
+      "name": "Forum Kayseri",
+      "city": "Melikgazi",
+      "province": "Kayseri",
+      "active": true,
+      "location": {
+        "lat": 38.7228988,
+        "lng": 35.4969865
+      },
+      "logo": "assets/mall_logos/forum-kayseri.png"
+    },
+    {
+      "id": "acity",
+      "name": "ACity",
+      "city": "Yenimahalle",
+      "province": "Ankara",
+      "active": true,
+      "location": {
+        "lat": 39.9463688,
+        "lng": 32.7620875
+      },
+      "logo": "assets/mall_logos/acity.png"
+    },
+    {
+      "id": "ankamall",
+      "name": "ANKAmall",
+      "city": "Yenimahalle",
+      "province": "Ankara",
+      "active": true,
+      "location": {
+        "lat": 39.9512444,
+        "lng": 32.8315117
+      },
+      "logo": "assets/mall_logos/ankamall.png"
+    },
+    {
+      "id": "kulesite",
+      "name": "Kulesite",
+      "city": "Selçuklu",
+      "province": "Konya",
+      "active": true,
+      "location": {
+        "lat": 37.8895709,
+        "lng": 32.4934521
+      },
+      "logo": "assets/mall_logos/kulesite.png"
     }
   ]
 }
