@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:19:56+00:00",
+  "generatedAt": "2026-12-26T04:27:54+00:00",
   "discounts": [
     {
       "id": "panel-mavi-secili-yeni-sezon-urunlerinde-50-ye-varan-ind-mxpwhb91",
@@ -868,13 +868,25 @@
       }
     },
     {
+      "id": "gratis-stores-60-20261225",
+      "brand": "Gratis",
+      "title": "Gratis — %60 indirim",
+      "source": "Gratis",
+      "url": "https://www.gratis.com/kampanyalar",
+      "channel": "both",
+      "condition": "Gratis mağazalarında 25–26 Aralık; kapsam: Herkese Efsane",
+      "startsAt": "2026-12-26",
+      "endsAt": "2026-12-26T23:59:59",
+      "verifiedAt": "2026-12-26"
+    },
+    {
       "id": "news-d5b65fbfc2f5",
       "brand": "Süvari",
       "title": "Süvari — 4 al 3 öde",
       "description": "Aksesuarlarda 4 Al 3 Öde",
       "source": "Süvari",
       "url": "https://www.suvari.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-12-16",
       "endsAt": "2027-01-14T23:59:59",
@@ -887,7 +899,7 @@
       "description": "2026 Seçili Erkek Ürünlerinde %30 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "firstSeenAt": "2026-12-16"
     },
@@ -898,7 +910,7 @@
       "description": "Seçili Kadın Ürünlerinde %50 İndirim",
       "source": "Sarar",
       "url": "https://www.sarar.com/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-10-16",
       "endsAt": "2026-12-31T23:59:59",
@@ -911,7 +923,7 @@
       "description": "3 ve Üzeri Valiz Alımında Sepette %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-12-15",
       "endsAt": "2027-01-31T23:59:59",
@@ -924,7 +936,7 @@
       "description": "Seçili Ürünlerde Sepette %30 İndirim; 2. Üründe Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31T23:59:59",
@@ -937,7 +949,7 @@
       "description": "Sepette Sürpriz %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31T23:59:59",
@@ -950,35 +962,48 @@
       "description": "Anne Penye Ürünlerinde 3 Al 2 Öde Kampanyası",
       "source": "Armine",
       "url": "https://www.armine.com/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
     {
-      "id": "news-1eb8dcdeaff8",
+      "id": "news-67210152ebc9",
       "brand": "L'Occitane",
       "title": "L'Occitane — 1.500 TL indirim",
       "description": "9.000 TL ve üzeri - 1.500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31T23:59:59",
-      "firstSeenAt": "2026-12-02"
+      "endsAt": "2027-01-03T23:59:59",
+      "firstSeenAt": "2026-12-26"
     },
     {
-      "id": "news-c17a2035003c",
+      "id": "news-91de8041f18b",
       "brand": "L'Occitane",
       "title": "L'Occitane — %20 indirim",
       "description": "Shea El Balmı 150 ml %20 indirimle 2.020 TL yerine 1.616 TL",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "startsAt": "2026-12-01",
-      "endsAt": "2026-12-31T23:59:59",
-      "firstSeenAt": "2026-12-15"
+      "endsAt": "2027-01-03T23:59:59",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "news-972a4a4ca7a0",
+      "brand": "L'Occitane",
+      "title": "L'Occitane — %15 indirim",
+      "description": "Immortelle Divine Yaşlanma Karşıtı El Kremi 75 ml %15 indirimle 2.020 TL yerine 1.717 TL",
+      "source": "L'Occitane",
+      "url": "https://www.loccitane.com.tr/pages/kampanyalar",
+      "verifiedAt": "2026-12-26",
+      "channel": "both",
+      "startsAt": "2026-12-25",
+      "endsAt": "2027-01-03T23:59:59",
+      "firstSeenAt": "2026-12-26"
     },
     {
       "id": "news-78d9efdc8bb9",
@@ -987,7 +1012,7 @@
       "description": "Sepette Net %50 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-07"
@@ -999,36 +1024,62 @@
       "description": "Sepette Ek %20 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "channel": "both",
       "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-21"
     },
     {
-      "id": "news-45d6c984f935",
+      "id": "news-4dc0af53a1b0",
+      "brand": "Yargıcı",
+      "title": "Yargıcı — %50 indirim",
+      "description": "Sonbahar/Kış Kadın Koleksiyonu'nda 2 Ürün ve Üzeri Alışverişlerde %50 İndirim\nKampanya Tarihleri\nKampanya, 24 - 27 Aralık tarihleri arasında geçerlidir.\nKampanya Detayları\nKampanya, Sonbahar/Kış Kadın Giyim, Bijuteri, Saç Aksesuarları, Ayakkabı, Çanta ve Erkek ürünlerinde geçerlidir. Farklı kampanyalarla birleştirilemez. Kampanyaya Premium Essentials, Homeworks ve Kadın Aksesuar Koleksiyonları dahil değildir. Hediye çeki alımlarında geçerli değildir. Kampanya, Yargıcı mağazalarında ve online satış kanallarında geçerlidir. Stoklarla sınırlıdır. Yargıcı Konfeksiyon İhracat ve Tic. A.Ş., kampanya koşullarında değişiklik yapma hakkını saklı tutar. Detaylı bilgi için mağazalarımızı ziyaret edebilir ya da müşteri hizmetleri ile iletişime geçebilirsiniz.\nKampanyalı Ürünleri Keşfetmek İçin Tıkla.",
+      "source": "Yargıcı",
+      "url": "https://www.yargici.com/kampanya-detaylari-5",
+      "channel": "both",
+      "verifiedAt": "2026-12-26",
+      "startsAt": "2026-12-24",
+      "endsAt": "2026-12-27T23:59:59",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "news-06fcca7126f0",
       "brand": "Yargıcı",
       "title": "Yargıcı — %50'ye varan indirim",
-      "description": "Yeni Sezon Sonbahar/Kış Homeworks Koleksiyonu’nda %50'ye Varan İndirim\nKampanya Tarihleri\nKampanya 22 Aralık – 31 Ocak tarihleri arasında geçerlidir.\nKampanya Detayları\nKampanya Sonbahar/Kış Homeworks Koleksiyonu ürünleri için geçerlidir. Kampanyaya Premium Essentials Koleksiyonu dahil değildir. Hediye çeki alımlarında geçerli değildir. Farklı kampanyalarla birleştirilemez. Kampanya, Yargıcı mağazalarında ve online satış kanallarında geçerlidir. Stoklarla sınırlıdır. Yargıcı Konfeksiyon İhracat ve Tic. A.Ş., kampanya koşullarında değişiklik yapma hakkını saklı tutar. Detaylı bilgi için mağazalarımızı ziyaret edebilir ya da müşteri hizmetleri ile iletişime geçebilirsiniz.\nKampanyalı Ürünleri Keşfetmek İçin Tıkla.",
+      "description": "Sonbahar/Kış Homeworks Koleksiyonu’nda %50'ye Varan İndirim\nKampanya Tarihleri\nKampanya 22 Aralık – 31 Ocak tarihleri arasında geçerlidir.\nKampanya Detayları\nKampanya seçili Sonbahar/Kış Homeworks Koleksiyonu ürünleri için geçerlidir. Hediye çeki alımlarında geçerli değildir. Farklı kampanyalarla birleştirilemez. Kampanya, Yargıcı mağazalarında ve online satış kanallarında geçerlidir. Stoklarla sınırlıdır. Yargıcı Konfeksiyon İhracat ve Tic. A.Ş., kampanya koşullarında değişiklik yapma hakkını saklı tutar. Detaylı bilgi için mağazalarımızı ziyaret edebilir ya da müşteri hizmetleri ile iletişime geçebilirsiniz.\nKampanyalı Ürünleri Keşfetmek İçin Tıkla.",
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-2",
       "channel": "both",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-22",
       "endsAt": "2027-01-31T23:59:59",
-      "firstSeenAt": "2026-12-25"
+      "firstSeenAt": "2026-12-26"
     },
     {
-      "id": "news-b2b63d51b323",
+      "id": "news-ee46a029bee6",
       "brand": "Yargıcı",
       "title": "Yargıcı — %50 indirim",
-      "description": "Yeni Sezon Sonbahar/Kış Erkek Koleksiyonu’nda %50 İndirim\nKampanya Tarihleri\nKampanya 22 Aralık – 5 Ocak tarihleri arasında geçerlidir.\nKampanya Detayları\nKampanya Sonbahar/Kış Erkek Koleksiyonu ürünleri için geçerlidir. Kampanyaya Premium Essentials ve Homeworks Koleksiyonları dahil değildir. Hediye çeki alımlarında geçerli değildir. Farklı kampanyalarla birleştirilemez. Kampanya, Yargıcı mağazalarında ve online satış kanallarında geçerlidir. Stoklarla sınırlıdır. Yargıcı Konfeksiyon İhracat ve Tic. A.Ş., kampanya koşullarında değişiklik yapma hakkını saklı tutar. Detaylı bilgi için mağazalarımızı ziyaret edebilir ya da müşteri hizmetleri ile iletişime geçebilirsiniz.\nKampanyalı Ürünleri Keşfetmek İçin Tıkla.",
+      "description": "Sonbahar/Kış Erkek Koleksiyonu’nda %50 İndirim\nKampanya Tarihleri\nKampanya 22 Aralık – 5 Ocak tarihleri arasında geçerlidir.\nKampanya Detayları\nKampanya Sonbahar/Kış Erkek Koleksiyonu ürünleri için geçerlidir. Kampanyaya Premium Essentials ve Homeworks Koleksiyonları dahil değildir. Hediye çeki alımlarında geçerli değildir. Farklı kampanyalarla birleştirilemez. Kampanya, Yargıcı mağazalarında ve online satış kanallarında geçerlidir. Stoklarla sınırlıdır. Yargıcı Konfeksiyon İhracat ve Tic. A.Ş., kampanya koşullarında değişiklik yapma hakkını saklı tutar. Detaylı bilgi için mağazalarımızı ziyaret edebilir ya da müşteri hizmetleri ile iletişime geçebilirsiniz.\nKampanyalı Ürünleri Keşfetmek İçin Tıkla.",
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-8",
       "channel": "both",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-22",
       "endsAt": "2027-01-05T23:59:59",
-      "firstSeenAt": "2026-12-25"
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "news-cff3d0b3e091",
+      "brand": "Yargıcı",
+      "title": "Yargıcı — %30 indirim",
+      "description": "Premium Essentials Koleksiyonu’nda Seçili Ürünlerde %30 İndirim\nKampanya Tarihleri\nKampanya 01 Aralık - 04 Ocak tarihleri arasında geçerlidir.\nKampanya Detayları\nKampanya seçili Premium Essentials ürünlerinde geçerlidir. Farklı kampanyalarla birleştirilemez.Hediye çeki alımlarında geçerli değildir. Farklı kampanyalarla birleştirilemez. Kampanya, Yargıcı mağazalarında ve online satış kanallarında geçerlidir. Stoklarla sınırlıdır. Yargıcı Konfeksiyon İhracat ve Tic. A.Ş., kampanya koşullarında değişiklik yapma hakkını saklı tutar. Detaylı bilgi için mağazalarımızı ziyaret edebilir ya da müşteri hizmetleri ile iletişime geçebilirsiniz.\nKampanyalı Ürünleri Keşfetmek İçin Tıkla.",
+      "source": "Yargıcı",
+      "url": "https://www.yargici.com/kampanya-detaylari-4",
+      "channel": "both",
+      "verifiedAt": "2026-12-26",
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-01-04T23:59:59",
+      "firstSeenAt": "2026-12-26"
     },
     {
       "id": "news-cfed9a494e28",
@@ -1038,7 +1089,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-9",
       "channel": "both",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-22",
       "endsAt": "2027-01-05T23:59:59",
       "firstSeenAt": "2026-12-25"
@@ -1051,7 +1102,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-6",
       "channel": "both",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-05",
       "endsAt": "2027-01-04T23:59:59",
       "firstSeenAt": "2026-12-25"
@@ -1064,7 +1115,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-16"
@@ -1077,7 +1128,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-12",
       "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-15"
@@ -1090,7 +1141,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-16"
@@ -1103,7 +1154,7 @@
       "source": "Siemens",
       "url": "https://www.siemens-home.bsh-group.com/tr/kampanyalar",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-01",
       "endsAt": "2026-12-31T23:59:59",
       "firstSeenAt": "2026-12-16"
@@ -1116,7 +1167,7 @@
       "source": "Altınyıldız Classics",
       "url": "https://www.altinyildizclassics.com/magaza-kampanyalari-s",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "startsAt": "2026-12-10",
       "endsAt": "2027-01-30T23:59:59",
       "firstSeenAt": "2026-12-12"
@@ -1129,7 +1180,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/tek-kisilik-dev-kadro",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "firstSeenAt": "2026-12-17"
     },
     {
@@ -1140,7 +1191,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/mega-gurme-menu",
       "channel": "instore",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-26",
       "firstSeenAt": "2026-12-18"
     },
     {

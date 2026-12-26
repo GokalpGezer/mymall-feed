@@ -860,6 +860,28 @@
       "logo": "assets/mall_logos/atlaspark.png"
     },
     {
+      "id": "galataport-istanbul",
+      "name": "Galataport İstanbul",
+      "city": "Beyoğlu",
+      "active": true,
+      "location": {
+        "lat": 41.0262,
+        "lng": 28.9822
+      },
+      "logo": "assets/mall_logos/galataport-istanbul.png"
+    },
+    {
+      "id": "tersane-istanbul",
+      "name": "Tersane İstanbul",
+      "city": "Beyoğlu",
+      "active": true,
+      "location": {
+        "lat": 41.0363,
+        "lng": 28.95609
+      },
+      "logo": "assets/mall_logos/tersane-istanbul.png"
+    },
+    {
       "id": "tekira",
       "name": "Tekira",
       "city": "Süleymanpaşa",
