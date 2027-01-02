@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:24:23+00:00",
+  "generatedAt": "2027-01-02T04:27:06+00:00",
   "discounts": [
     {
       "id": "panel-mavi-secili-yeni-sezon-urunlerinde-50-ye-varan-ind-mxpwhb91",
@@ -874,7 +874,7 @@
       "description": "Aksesuarlarda 4 Al 3 Öde",
       "source": "Süvari",
       "url": "https://www.suvari.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-16",
       "endsAt": "2027-01-14T23:59:59",
@@ -887,7 +887,7 @@
       "description": "AKSESUAR  2 AL 1 ÖDE",
       "source": "D'S Damat",
       "url": "https://www.dsdamat.com/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "firstSeenAt": "2026-12-31"
     },
@@ -898,7 +898,7 @@
       "description": "3 ve Üzeri Valiz Alımında Sepette %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-15",
       "endsAt": "2027-01-31T23:59:59",
@@ -911,7 +911,7 @@
       "description": "Seçili Ürünlerde Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-31T23:59:59",
@@ -924,7 +924,7 @@
       "description": "Sepette Sürpriz %20 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-31T23:59:59",
@@ -937,7 +937,7 @@
       "description": "2. Üründe Sepette %30 İndirim",
       "source": "Samsonite",
       "url": "https://www.samsonite.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-04T23:59:59",
@@ -950,7 +950,7 @@
       "description": "Anne Penye Ürünlerinde 3 Al 2 Öde Kampanyası",
       "source": "Armine",
       "url": "https://www.armine.com/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "firstSeenAt": "2026-11-26"
     },
@@ -961,7 +961,7 @@
       "description": "9.000 TL ve üzeri - 1.500 TL indirim",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-03T23:59:59",
@@ -974,7 +974,7 @@
       "description": "Shea El Balmı 150 ml %20 indirimle 2.020 TL yerine 1.616 TL",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-03T23:59:59",
@@ -987,7 +987,7 @@
       "description": "Immortelle Divine Yaşlanma Karşıtı El Kremi 75 ml %15 indirimle 2.020 TL yerine 1.717 TL",
       "source": "L'Occitane",
       "url": "https://www.loccitane.com.tr/pages/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "startsAt": "2026-12-25",
       "endsAt": "2027-01-03T23:59:59",
@@ -1000,7 +1000,7 @@
       "description": "Seçili Notebooklarla Birlikte MICROSOFT Office 365 %40 İndirimli",
       "source": "Media Markt",
       "url": "https://www.mediamarkt.com.tr/tr/campaign/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "instore",
       "firstSeenAt": "2026-12-30"
     },
@@ -1011,7 +1011,7 @@
       "description": "Sepette Net %50 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "endsAt": "2027-01-04T23:59:59",
       "firstSeenAt": "2027-01-01"
@@ -1023,7 +1023,7 @@
       "description": "Sepette Ek %20 İndirim",
       "source": "Chakra",
       "url": "https://www.chakra.com.tr/kampanyalar",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "channel": "both",
       "endsAt": "2027-01-04T23:59:59",
       "firstSeenAt": "2027-01-01"
@@ -1036,7 +1036,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-5",
       "channel": "both",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "firstSeenAt": "2026-12-29"
     },
     {
@@ -1047,7 +1047,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-2",
       "channel": "both",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "startsAt": "2026-12-22",
       "endsAt": "2027-01-31T23:59:59",
       "firstSeenAt": "2026-12-26"
@@ -1060,7 +1060,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-8",
       "channel": "both",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "startsAt": "2026-12-22",
       "endsAt": "2027-01-05T23:59:59",
       "firstSeenAt": "2026-12-26"
@@ -1073,7 +1073,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-4",
       "channel": "both",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "startsAt": "2026-12-01",
       "endsAt": "2027-01-04T23:59:59",
       "firstSeenAt": "2026-12-26"
@@ -1086,7 +1086,7 @@
       "source": "Yargıcı",
       "url": "https://www.yargici.com/kampanya-detaylari-6",
       "channel": "both",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "startsAt": "2026-12-05",
       "endsAt": "2027-01-04T23:59:59",
       "firstSeenAt": "2026-12-25"
@@ -1099,7 +1099,7 @@
       "source": "Altınyıldız Classics",
       "url": "https://www.altinyildizclassics.com/magaza-kampanyalari-s",
       "channel": "instore",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "startsAt": "2026-12-10",
       "endsAt": "2027-01-30T23:59:59",
       "firstSeenAt": "2026-12-12"
@@ -1112,7 +1112,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/tek-kisilik-dev-kadro",
       "channel": "instore",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "firstSeenAt": "2026-12-17"
     },
     {
@@ -1123,7 +1123,7 @@
       "source": "Burger Yiyelim",
       "url": "https://www.burgeryiyelim.com/kampanyalar/restoran-kampanyalari/mega-gurme-menu",
       "channel": "instore",
-      "verifiedAt": "2027-01-01",
+      "verifiedAt": "2027-01-02",
       "firstSeenAt": "2026-12-18"
     },
     {
